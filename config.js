@@ -25,5 +25,9 @@ window.CONFIG = {
   whatsapp: "12016799969",
 
   // Página del programa Evolución (para la comparación)
-  evolucion: "https://www.mindfulbymonica.com/evolucion/"
+  evolucion: "https://www.mindfulbymonica.com/evolucion/",
+
+  // ¿Mostrar la comparación IMPULSO vs Evolución y el enlace en el pie?
+  // false mientras Evolución no esté lista. Cambia a true para mostrarla.
+  mostrarEvolucion: false
 };
