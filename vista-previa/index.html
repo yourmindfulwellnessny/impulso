@@ -808,6 +808,52 @@ footer a:hover{color:#f6e3f3}
 /* v8: reserva solo con el formulario, centrado */
 .book-sec .bk-grid{grid-template-columns:1fr!important;max-width:680px;margin-inline:auto}
 
+/* v9: cierre de venta */
+.book-sec{background:var(--soft)!important;padding-block:72px}
+.close-card{display:grid;grid-template-columns:1fr 1.15fr;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -50px rgba(143,63,134,.55);border:1px solid var(--soft-2)}
+.close-photo{margin:0;position:relative;min-height:560px}
+.close-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 20%}
+.close-form{padding:44px 46px;display:flex;flex-direction:column;justify-content:center}
+.close-form .ttl{font:700 clamp(1.9rem,3vw,2.5rem)/1.1 var(--serif);color:var(--brand);margin:0 0 6px}
+.close-form .form{gap:14px;margin-top:14px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f-row>*{min-width:0}
+.close-form .fl{font:800 .8rem var(--sans);color:var(--deep);margin-bottom:7px}
+.close-form .opt{font-weight:400;color:var(--muted)}
+.close-form textarea{min-height:58px}
+.close-form .seg2 label{padding:7px 12px;font-size:.82rem}
+.btn.big{padding-block:16px;font-size:1.05rem;margin-top:4px}
+.close-form .small{margin-top:0}
+.inv{margin-top:22px;border-top:1px solid var(--soft-2);padding-top:16px}
+.inv summary{display:flex;justify-content:center;gap:6px;align-items:center;border:1.5px solid var(--soft-2);border-radius:40px;padding:12px 18px;font:800 .92rem var(--sans);color:var(--deep);transition:border-color .3s,background .3s}
+.inv summary:hover{border-color:var(--brand-2);background:var(--soft)}
+.inv summary span,.inv summary::after{color:var(--brand)!important}
+.price{padding-top:20px;text-align:left}
+.p-head{text-align:center;padding-bottom:16px}
+.price .amount{font:700 2.8rem/1 var(--serif);color:var(--brand)}
+.price .per{margin-top:4px}
+.pay-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pay-opt{border:1px solid var(--soft-2);border-radius:18px;padding:18px;background:var(--paper);display:flex;flex-direction:column;gap:10px}
+.pay-opt.zelle{margin:0;border-top:1px solid var(--soft-2)}
+.pay-k{font:800 .7rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--brand)}
+.pay-opt p{font-size:.9rem;color:var(--muted);margin:0;text-align:left}
+.pay-opt .small{text-align:left}
+.pay-opt .code{justify-content:flex-start;margin:0}
+.pay-opt img{width:120px;margin:4px 0 0;border-radius:10px}
+.z-form{margin-top:16px!important;border-top:1px dashed var(--soft-2);padding-top:16px}
+.f-row3{grid-template-columns:1fr 1fr auto;align-items:end}
+.f-pref{grid-template-columns:auto 1fr;gap:22px}
+.pay-opt .btn{justify-content:center;white-space:nowrap}
+.f-row3 .btn{padding-block:12px;white-space:nowrap}
+@media (max-width:900px){
+  .close-card{grid-template-columns:1fr}
+  .close-photo{min-height:0;aspect-ratio:3/2}
+  .close-form{padding:28px 22px 30px}
+}
+@media (max-width:560px){
+  .f-row,.pay-grid,.f-row3{grid-template-columns:1fr}
+}
+
 </style>
 </head>
 <body class="no-js">
@@ -1155,57 +1201,78 @@ footer a:hover{color:#f6e3f3}
 <!-- 8. RESERVA -->
 <section class="book-sec" id="agenda">
   <div class="wrap">
-    <div class="bk-grid">
-      <div class="card reveal d1">
-        <div class="ttl" data-en="Save your spot">Reserva tu lugar</div>
+    <div class="close-card reveal">
+      <figure class="close-photo">
+        <img src="assets/historia/05-sosten-800.webp" alt="La misma mujer anotando sus próximos pasos en su agenda." data-en-alt="The same woman writing her next steps in her planner." loading="lazy">
+      </figure>
+      <div class="close-form">
+        <h2 class="ttl" data-en="Save your spot">Reserva tu lugar</h2>
         <div id="cal-on" hidden>
           <a class="btn lav full cal-btn" id="btn-cal" href="#" target="_blank" rel="noopener"><span data-en="See available times">Ver horarios disponibles</span> <span class="arr">→</span></a>
-          <p class="small" data-en="Mónica’s Google Calendar opens. Pick a day and time, and the invite lands in your inbox.">Se abre el calendario de Mónica en Google Calendar. Eliges día y hora, y te llega la invitación a tu correo.</p>
-          <div class="or" data-en="or leave your info and we’ll text you">o déjanos tus datos y te escribimos</div>
+          <div class="or" data-en="or leave your info">o déjanos tus datos</div>
         </div>
         <form class="form" id="cita-form" autocomplete="on">
-          <label for="c-nombre"><span data-en="Your name">Tu nombre</span><input id="c-nombre" name="nombre" required autocomplete="name" placeholder="¿Cómo te llamas?" data-en-ph="What’s your name?"></label>
-          <label for="c-tel"><span data-en="Your WhatsApp">Tu WhatsApp</span><input id="c-tel" name="telefono" type="tel" required autocomplete="tel" inputmode="tel" placeholder="(201) 000-0000"></label>
-          <label for="c-proy"><span data-en="What would you like to work on? &lt;span style=&amp;quot;font-weight:400;color:var(--muted)&amp;quot;&gt;(optional)&lt;/span&gt;">¿Qué te gustaría trabajar? <span style="font-weight:400;color:var(--muted)">(opcional)</span></span><textarea id="c-proy" name="proyecto" placeholder="Un negocio, una meta, un hábito…" data-en-ph="A business, a goal, a habit…"></textarea></label>
-          <div class="fl" id="lbl-mod" data-en="How would you like to meet?">¿Cómo prefieres?</div>
-          <div class="seg2" role="radiogroup" aria-labelledby="lbl-mod">
-            <input type="radio" name="modalidad" id="m1" value="Virtual" checked><label for="m1" data-en="Online">Virtual</label>
-            <input type="radio" name="modalidad" id="m2" value="En persona"><label for="m2" data-en="In person">En persona</label>
+          <div class="f-row">
+            <label for="c-nombre"><span data-en="Your name">Tu nombre</span><input id="c-nombre" name="nombre" required autocomplete="name" placeholder="¿Cómo te llamas?" data-en-ph="What’s your name?"></label>
+            <label for="c-tel"><span data-en="Your WhatsApp">Tu WhatsApp</span><input id="c-tel" name="telefono" type="tel" required autocomplete="tel" inputmode="tel" placeholder="(201) 000-0000"></label>
           </div>
-          <div class="fl" id="lbl-hor" data-en="What time works best?">¿Qué horario te queda mejor?</div>
-          <div class="seg2" role="radiogroup" aria-labelledby="lbl-hor">
-            <input type="radio" name="horario" id="h1" value="Mañana" checked><label for="h1" data-en="Morning">Mañana</label>
-            <input type="radio" name="horario" id="h2" value="Tarde"><label for="h2" data-en="Afternoon">Tarde</label>
-            <input type="radio" name="horario" id="h3" value="Noche"><label for="h3" data-en="Evening">Noche</label>
-            <input type="radio" name="horario" id="h4" value="Fin de semana"><label for="h4" data-en="Weekend">Fin de semana</label>
+          <label for="c-proy"><span data-en="What would you like to work on? &lt;span class=&amp;quot;opt&amp;quot;&gt;(optional)&lt;/span&gt;">¿Qué te gustaría trabajar? <span class="opt">(opcional)</span></span><textarea id="c-proy" name="proyecto" rows="2" placeholder="Un negocio, una meta, un hábito…" data-en-ph="A business, a goal, a habit…"></textarea></label>
+          <div class="f-row f-pref">
+            <div>
+              <div class="fl" id="lbl-mod" data-en="How would you like to meet?">¿Cómo prefieres?</div>
+              <div class="seg2" role="radiogroup" aria-labelledby="lbl-mod">
+                <input type="radio" name="modalidad" id="m1" value="Virtual" checked><label for="m1" data-en="Online">Virtual</label>
+                <input type="radio" name="modalidad" id="m2" value="En persona"><label for="m2" data-en="In person">En persona</label>
+              </div>
+            </div>
+            <div>
+              <div class="fl" id="lbl-hor" data-en="Best time for you?">¿Qué horario prefieres?</div>
+              <div class="seg2" role="radiogroup" aria-labelledby="lbl-hor">
+                <input type="radio" name="horario" id="h1" value="Mañana" checked><label for="h1" data-en="Morning">Mañana</label>
+                <input type="radio" name="horario" id="h2" value="Tarde"><label for="h2" data-en="Afternoon">Tarde</label>
+                <input type="radio" name="horario" id="h3" value="Noche"><label for="h3" data-en="Evening">Noche</label>
+                <input type="radio" name="horario" id="h4" value="Fin de semana"><label for="h4" data-en="Weekend">Fin de semana</label>
+              </div>
+            </div>
           </div>
-          <button class="btn lav full" type="submit" style="margin-top:6px"><span data-en="Save my spot">Reservar mi lugar</span> <span class="arr">→</span></button>
+          <button class="btn lav full big" type="submit"><span data-en="Save my spot">Reservar mi lugar</span> <span class="arr">→</span></button>
+          <p class="small" data-en="WhatsApp opens with your info ready, and we’ll confirm your spot.">Se abre WhatsApp con tus datos listos y te confirmamos tu lugar.</p>
         </form>
-        <p class="small" data-en="WhatsApp opens with your info ready to send, and we’ll confirm your spot.">Se abre WhatsApp con tus datos listos para enviar y te confirmamos tu lugar.</p>
 
         <!-- Inversión: solo aparece si hay precio en config.js, y solo se abre cuando la persona la pide -->
         <details class="inv" id="pay-on" hidden>
-          <summary data-en="Ready? &lt;span&gt;See the investment and sign up&lt;/span&gt;">¿Ya decidiste? <span>Ver la inversión e inscribirme</span></summary>
+          <summary data-en="Ready to sign up? &lt;span&gt;See the investment&lt;/span&gt;">¿Ya decidiste? <span>Ver la inversión</span></summary>
           <div class="price">
-            <div class="amount js-precio"></div>
-            <div class="per" data-en="full program">programa completo</div>
-            <div class="per" id="cuotas-line" hidden></div>
-            <div class="seg" id="seg" hidden style="margin-top:12px">
-              <button type="button" class="on" data-v="completo" data-en="Pay in full">Pago completo</button>
-              <button type="button" data-v="cuotas" id="btn-cuotas">Cuotas</button>
+            <div class="p-head">
+              <div class="amount js-precio"></div>
+              <div class="per" data-en="full program · 5 weeks">programa completo · 5 semanas</div>
+              <div class="per" id="cuotas-line" hidden></div>
+              <div class="seg" id="seg" hidden>
+                <button type="button" class="on" data-v="completo" data-en="Pay in full">Pago completo</button>
+                <button type="button" data-v="cuotas" id="btn-cuotas">Cuotas</button>
+              </div>
             </div>
-            <a class="btn deep full" id="btn-tarjeta" href="#" target="_blank" rel="noopener" style="margin-top:10px"><span data-en="Sign up · pay by card">Inscribirme · pagar con tarjeta</span></a>
-            <p class="small" id="tarjeta-note"></p>
-            <div class="zelle">
-              <p style="font-size:.94rem" id="zelle-txt"></p>
-              <img src="assets/zelle-qr.jpg" alt="Código QR de Zelle" data-en-alt="Zelle QR code" loading="lazy">
-              <div class="code"><span data-en="In the memo, write">En la nota escribe</span> <b id="z-code">IMPULSO</b> <button type="button" id="z-copy" data-en="Copy">Copiar</button></div>
-              <form class="form" id="zelle-form" autocomplete="on">
+            <div class="pay-grid">
+              <div class="pay-opt">
+                <div class="pay-k" data-en="By card">Con tarjeta</div>
+                <a class="btn lav full" id="btn-tarjeta" href="#" target="_blank" rel="noopener"><span data-en="Pay by card">Pagar con tarjeta</span> <span class="arr">→</span></a>
+                <p class="small" id="tarjeta-note"></p>
+              </div>
+              <div class="pay-opt zelle">
+                <div class="pay-k" data-en="With Zelle">Con Zelle</div>
+                <p id="zelle-txt"></p>
+                <div class="code"><span data-en="Memo:">En la nota:</span> <b id="z-code">IMPULSO</b> <button type="button" id="z-copy" data-en="Copy">Copiar</button></div>
+                <img src="assets/zelle-qr.jpg" alt="Código QR de Zelle" data-en-alt="Zelle QR code" loading="lazy">
+              </div>
+            </div>
+            <form class="form z-form" id="zelle-form" autocomplete="on">
+              <div class="fl" data-en="Paid with Zelle? Send us your receipt:">¿Ya pagaste por Zelle? Envíanos tu comprobante:</div>
+              <div class="f-row f-row3">
                 <label for="z-nombre"><span data-en="Your name">Tu nombre</span><input id="z-nombre" name="nombre" required autocomplete="name"></label>
                 <label for="z-tel"><span data-en="Your WhatsApp">Tu WhatsApp</span><input id="z-tel" name="telefono" type="tel" required autocomplete="tel" inputmode="tel"></label>
-                <button class="btn wa full" type="submit" data-en="I paid · send my receipt">Ya pagué · enviar comprobante</button>
-              </form>
-            </div>
+                <button class="btn lav" type="submit" data-en="Send receipt">Enviar comprobante</button>
+              </div>
+            </form>
           </div>
         </details>
       </div>
