@@ -854,6 +854,28 @@ footer a:hover{color:#f6e3f3}
   .f-row,.pay-grid,.f-row3{grid-template-columns:1fr}
 }
 
+/* v10: estructura como Evolución — preguntas compactas + cierre en franja lavanda */
+.faq{padding-block:64px!important}
+.faq-grid{display:grid;gap:26px}
+@media (min-width:900px){.faq-grid{grid-template-columns:1fr 1.7fr;gap:60px;align-items:start}}
+.faq-intro{position:static!important}
+.faq-note{color:var(--muted);margin-top:12px;font-size:1rem}
+.faq-note a{color:var(--brand);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.faq-list{gap:0!important;border-top:1px solid var(--soft-2)}
+.faq details{background:none!important;border:0!important;border-bottom:1px solid var(--soft-2)!important;border-radius:0!important;box-shadow:none!important;transform:none!important;padding:0 4px!important}
+.faq summary{padding:17px 34px 17px 0!important;font:700 1.05rem var(--sans);color:var(--deep);position:relative}
+.faq summary .fq-n{display:none}
+.faq summary::after{content:"+"!important;position:absolute;right:4px;top:50%;transform:translateY(-50%)!important;border:0!important;width:auto!important;height:auto!important;font:400 1.5rem/1 var(--sans);color:var(--brand)}
+.faq details[open] summary::after{content:"–"!important}
+.faq details[open] summary{color:var(--brand)}
+.faq details p{padding:0 0 18px!important;margin:0}
+/* Cierre */
+.book-sec{background:linear-gradient(135deg,#7c3574,var(--brand) 55%,#a24f98)!important;padding-block:80px!important}
+.close-card{background:none!important;border:0!important;box-shadow:none!important;overflow:visible!important;gap:48px;align-items:stretch}
+.close-photo{border-radius:24px;overflow:hidden;min-height:560px;box-shadow:0 40px 70px -40px rgba(0,0,0,.55)}
+.close-form{background:#fff;border-radius:24px;box-shadow:0 40px 70px -40px rgba(0,0,0,.55)}
+@media (max-width:900px){.close-card{gap:22px}.close-photo{min-height:0}.book-sec{padding-block:48px!important}}
+
 </style>
 </head>
 <body class="no-js">
@@ -1199,6 +1221,25 @@ footer a:hover{color:#f6e3f3}
 </section>
 
 <!-- 8. RESERVA -->
+<!-- PREGUNTAS -->
+<section class="faq pad" id="preguntas">
+  <div class="wrap faq-grid">
+    <div class="faq-intro reveal">
+      <span class="kicker" data-en="FAQ">Preguntas frecuentes</span>
+      <h2 data-en="Before you &lt;em&gt;start&lt;/em&gt;">Antes de <em>empezar</em></h2>
+      <p class="faq-note"><span data-en="Got another question?">¿Otra duda?</span> <a id="wa-faq" href="#" target="_blank" rel="noopener" data-en="Message us on WhatsApp">Escríbenos por WhatsApp</a> <span data-en="and we’ll answer you personally.">y te respondemos personalmente.</span></p>
+    </div>
+    <div class="faq-list">
+<details><summary><span class="fq-n">01</span><span data-en="Do I need to have a business?">¿Necesito tener un negocio?</span></summary><p data-en="Not at all. It can be a business, a book, a habit change or a goal you put on hold. What matters is picking one priority.">No. Puede ser un emprendimiento, un libro, un cambio de hábitos o una meta que dejaste pendiente. Lo importante es elegir una prioridad.</p></details>
+<details><summary><span class="fq-n">02</span><span data-en="What are the sessions like?">¿Cómo son las sesiones?</span></summary><p data-en="Five one-on-one sessions, 60 minutes each, once a week — just you and Mónica, online or in person. In between, you work in your workbook and get follow-up support.">Son 5 sesiones individuales de 60 minutos, una por semana, solo tú y Mónica, virtuales o en persona. Entre sesiones trabajas con tu workbook y tienes seguimiento.</p></details>
+<details><summary><span class="fq-n">03</span><span data-en="Is it in Spanish or English?">¿Es en español o en inglés?</span></summary><p data-en="Both. Sessions can be in Spanish or English — whatever feels most comfortable for you.">En los dos. Las sesiones pueden ser en español o en inglés, como te sientas más cómoda.</p></details>
+<details><summary><span class="fq-n">04</span><span data-en="What if I’ve tried before and gave up?">¿Y si ya lo he intentado antes y lo dejé?</span></summary><p data-en="That’s exactly what IMPULSO is for. In week 2 we figure out what breaks your momentum, and in week 5 you build a system to keep it going on your own.">Justamente para eso es IMPULSO. En la semana 2 descubrimos qué rompe tu impulso, y en la semana 5 creas el sistema para sostenerlo sin depender de nadie.</p></details>
+<details><summary><span class="fq-n">05</span><span data-en="What happens on the free call?">¿Qué pasa en la conversación gratuita?</span></summary><p data-en="It’s 20 minutes to get to know you, hear what you want to work on and see together if IMPULSO is the right fit. If it isn’t, I’ll point you toward what fits you best.">Son 20 minutos para conocerte, escuchar qué quieres retomar y ver juntas si IMPULSO es el camino. Si no lo es, te oriento hacia lo que más te conviene.</p></details>
+<details><summary><span class="fq-n">06</span><span data-en="What if I need to reschedule?">¿Qué pasa si necesito reprogramar?</span></summary><p data-en="Just give me at least 24 hours’ notice. Changes with less notice count as a used session, except for emergencies.">Avísame con al menos 24 horas. Los cambios con menos tiempo cuentan como sesión usada, salvo emergencias.</p></details>
+<details><summary><span class="fq-n">07</span><span data-en="Is this therapy?">¿Es terapia?</span></summary><p data-en="No. IMPULSO is action-focused mentoring and coaching. If something comes up that needs therapeutic care, I’ll help you find the right support.">No. IMPULSO es mentoría y coaching enfocado en la acción. Si aparece algo que necesita atención terapéutica, te ayudo a encontrar el apoyo adecuado.</p></details>
+    </div>
+  </div>
+</section>
 <section class="book-sec" id="agenda">
   <div class="wrap">
     <div class="close-card reveal">
@@ -1280,29 +1321,6 @@ footer a:hover{color:#f6e3f3}
   </div>
 </section>
 
-<!-- PREGUNTAS -->
-<section class="faq pad" id="preguntas">
-  <div class="wrap faq-grid">
-    <div class="faq-intro reveal">
-      <span class="kicker" data-en="FAQ">Preguntas frecuentes</span>
-      <h2 data-en="Before you &lt;em&gt;start&lt;/em&gt;">Antes de <em>empezar</em></h2>
-      <p class="lead" data-en="What people ask most before starting IMPULSO. Got another question? Message us — we’re happy to help.">Lo que más nos preguntan antes de comenzar IMPULSO. ¿Tienes otra pregunta? Escríbenos y te respondemos con gusto.</p>
-      <div class="faq-cta">
-        <a class="btn lav" href="#agenda" data-book><span data-en="Book your mentoring">Reserva tu mentoría</span> <span class="arr">→</span></a>
-        <a class="btn ghost-d" id="wa-faq" href="#" target="_blank" rel="noopener"><span data-en="Message us on WhatsApp">Escríbenos por WhatsApp</span></a>
-      </div>
-    </div>
-    <div class="faq-list">
-<details open><summary><span class="fq-n">01</span><span data-en="Do I need to have a business?">¿Necesito tener un negocio?</span></summary><p data-en="Not at all. It can be a business, a book, a habit change or a goal you put on hold. What matters is picking one priority.">No. Puede ser un emprendimiento, un libro, un cambio de hábitos o una meta que dejaste pendiente. Lo importante es elegir una prioridad.</p></details>
-<details><summary><span class="fq-n">02</span><span data-en="What are the sessions like?">¿Cómo son las sesiones?</span></summary><p data-en="Five one-on-one sessions, 60 minutes each, once a week — just you and Mónica, online or in person. In between, you work in your workbook and get follow-up support.">Son 5 sesiones individuales de 60 minutos, una por semana, solo tú y Mónica, virtuales o en persona. Entre sesiones trabajas con tu workbook y tienes seguimiento.</p></details>
-<details><summary><span class="fq-n">03</span><span data-en="Is it in Spanish or English?">¿Es en español o en inglés?</span></summary><p data-en="Both. Sessions can be in Spanish or English — whatever feels most comfortable for you.">En los dos. Las sesiones pueden ser en español o en inglés, como te sientas más cómoda.</p></details>
-<details><summary><span class="fq-n">04</span><span data-en="What if I’ve tried before and gave up?">¿Y si ya lo he intentado antes y lo dejé?</span></summary><p data-en="That’s exactly what IMPULSO is for. In week 2 we figure out what breaks your momentum, and in week 5 you build a system to keep it going on your own.">Justamente para eso es IMPULSO. En la semana 2 descubrimos qué rompe tu impulso, y en la semana 5 creas el sistema para sostenerlo sin depender de nadie.</p></details>
-<details><summary><span class="fq-n">05</span><span data-en="What happens on the free call?">¿Qué pasa en la conversación gratuita?</span></summary><p data-en="It’s 20 minutes to get to know you, hear what you want to work on and see together if IMPULSO is the right fit. If it isn’t, I’ll point you toward what fits you best.">Son 20 minutos para conocerte, escuchar qué quieres retomar y ver juntas si IMPULSO es el camino. Si no lo es, te oriento hacia lo que más te conviene.</p></details>
-<details><summary><span class="fq-n">06</span><span data-en="What if I need to reschedule?">¿Qué pasa si necesito reprogramar?</span></summary><p data-en="Just give me at least 24 hours’ notice. Changes with less notice count as a used session, except for emergencies.">Avísame con al menos 24 horas. Los cambios con menos tiempo cuentan como sesión usada, salvo emergencias.</p></details>
-<details><summary><span class="fq-n">07</span><span data-en="Is this therapy?">¿Es terapia?</span></summary><p data-en="No. IMPULSO is action-focused mentoring and coaching. If something comes up that needs therapeutic care, I’ll help you find the right support.">No. IMPULSO es mentoría y coaching enfocado en la acción. Si aparece algo que necesita atención terapéutica, te ayudo a encontrar el apoyo adecuado.</p></details>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer>
