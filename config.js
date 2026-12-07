@@ -2,6 +2,11 @@
    CONFIGURACIÓN DE IMPULSO — solo cambia lo que está aquí
    ===================================================== */
 window.CONFIG = {
+  // RESERVA EN GOOGLE CALENDAR: pega aquí el enlace de tu página de citas
+  // (Google Calendar → Crear → Agenda de citas → "Página de reservas" → Compartir → copiar enlace).
+  // Si lo dejas vacío "", los botones "Reserva tu mentoría" llevan al formulario de WhatsApp.
+  reservaUrl: "",
+
   // PRECIO del programa completo (en dólares).
   // Si lo dejas en null, la página invita a reservar tiempo con Mónica en el Wellness Store.
   precio: 375,

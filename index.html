@@ -3,22 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>IMPULSO · 5 semanas para volver a avanzar · Mindful Wellness</title>
-<meta name="description" content="IMPULSO, el programa bandera de Mindful Wellness: coaching individual de 5 semanas para redirigir tu energía, enfocarte en tus metas y volver a avanzar. Agenda tu conversación gratuita con Mónica Villalba.">
-<meta property="og:title" content="IMPULSO · 5 semanas para volver a avanzar">
-<meta property="og:description" content="Tienes el talento y ya lo has logrado antes. Coaching individual de 5 semanas para volver a tu foco y retomar tu impulso, con Mónica Villalba.">
+<title>IMPULSO · Mentoría individual de 5 semanas · Mindful Wellness</title>
+<meta name="description" content="IMPULSO: mentoría individual de 5 semanas con Mónica Villalba para dar forma a esa idea que llevas tiempo posponiendo y avanzar con hábitos que puedas sostener. En español o inglés.">
+<meta property="og:title" content="IMPULSO · Mentoría individual de 5 semanas">
+<meta property="og:description" content="Esta vez no empiezo de cero. Mentoría individual de 5 semanas para dar forma a tu idea y avanzar con hábitos que puedas sostener.">
 <meta property="og:image" content="https://www.mindfulbymonica.com/impulso/assets/og-impulso.jpg">
 <meta property="og:url" content="https://www.mindfulbymonica.com/impulso/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_US">
+<meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#3a1a40">
 <link rel="icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600;1,700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/hero-enfoque.jpg">
+<link rel="preload" as="image" href="assets/historia/01-descubre.webp" media="(min-width:701px)">
+<link rel="preload" as="image" href="assets/historia/01-descubre-800.webp" media="(max-width:700px)">
+<script>try{var l=localStorage.getItem('mw-lang');if(l==='en'||/[?&]lang=en/.test(location.search))document.documentElement.lang='en'}catch(e){}</script>
 <style>
+
 /* =====================================================
    IMPULSO · programa bandera de Mindful Wellness
    Marca: lavanda #b256a7 + menta #75d375
@@ -84,49 +88,31 @@ h2 em{font-family:var(--accent);font-style:italic;font-weight:600;color:var(--la
 .nav .wrap{height:var(--nav);display:flex;align-items:center;gap:14px}
 .nav .prog{font:900 1.05rem var(--serif);letter-spacing:.16em;color:var(--deep);text-decoration:none}
 .nav .prog span{color:var(--lav)}
-.nav ul{display:none;list-style:none;gap:22px;margin-right:auto}
+.nav ul{display:none;list-style:none;gap:18px;margin-right:auto}
 .nav ul a{text-decoration:none;font:700 .86rem var(--sans);color:var(--deep);opacity:.82}
 .nav ul a:hover{opacity:1;color:var(--lav)}
 .nav .right{margin-left:auto;display:flex;align-items:center;gap:14px}
 .nav .brand{display:block;line-height:0}
 .nav .brand img{height:44px;width:auto}
 
-/* ===== HERO ===== */
-.hero{display:grid;background:var(--deep);color:#fff;overflow:hidden}
-.hero-photo{position:relative;min-height:300px;height:44svh;max-height:440px;overflow:hidden}
-.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 30%;animation:zoom 12s ease-out both}
-.hero-photo::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,var(--deep))}
-.hero-photo .chip{position:absolute;right:14px;bottom:18px;z-index:1;background:rgba(255,255,255,.95);color:var(--deep);border-radius:16px;padding:10px 14px;box-shadow:0 14px 30px -12px rgba(0,0,0,.45);max-width:230px;animation:rise .9s 1.1s both}
-.hero-photo .chip b{display:block;font:700 1.12rem/1.15 var(--accent);font-style:italic}
-.hero-photo .chip small{display:block;font:800 .66rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--lav);margin-top:3px}
-.hero-txt{position:relative;padding:8px 20px 40px;background:radial-gradient(90% 70% at 0% 100%,rgba(178,86,167,.45),transparent 70%),var(--deep)}
-.hero .flag{display:inline-flex;align-items:center;gap:9px;font:800 .7rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#f3d9ef;border:1px solid rgba(255,255,255,.3);border-radius:40px;padding:7px 14px;animation:rise .8s .1s both}
-.hero .flag i{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(117,211,117,.25)}
-.hero .hook{font:600 clamp(1.3rem,2.6vw,1.7rem)/1.2 var(--accent);font-style:italic;margin-top:14px;max-width:26ch;color:#fbeef9;animation:rise .9s .2s both}
-.hero h1{position:relative;display:inline-block;font:900 clamp(3.2rem,15vw,5.8rem)/.95 var(--serif);letter-spacing:.03em;margin-top:8px;padding-bottom:12px;animation:rise .9s .35s both}
-.hero h1::after{content:"";position:absolute;left:3px;bottom:0;height:5px;width:0;border-radius:5px;background:linear-gradient(90deg,var(--mint),var(--lav-2));animation:grow 1.2s 1s cubic-bezier(.2,.8,.2,1) forwards}
-.hero .promise{font:600 clamp(1.05rem,2vw,1.28rem)/1.45 var(--sans);max-width:36ch;margin-top:16px;color:#f2e6f0;animation:rise .9s .55s both}
-.hero .promise b{color:var(--mint);font-weight:800}
-.hero .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;animation:rise .9s .7s both}
-.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:22px;animation:rise .9s .85s both}
-.facts div{border-radius:14px;padding:9px 12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
-.facts b{display:block;font:800 1.5rem/1 var(--serif);color:#fff}
-.facts span{display:block;margin-top:4px;font-size:.8rem;line-height:1.3;color:#e3d2e0}
-
-/* ===== RUTA (una dirección cada semana, desde el inicio) ===== */
-.route{background:var(--lav-l);border-bottom:1px solid var(--line)}
-.route .wrap{padding-block:22px}
-.route-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px}
-.route-head b{font:800 .74rem var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--lav)}
-.route-head span{font:600 1.15rem var(--accent);font-style:italic;color:var(--deep)}
-.route ol{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(190px,1fr);gap:10px;margin-top:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}
-.route li{scroll-snap-align:start}
-.route a{position:relative;display:block;height:100%;text-decoration:none;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:12px 14px 13px;transition:all .25s}
-.route a:hover{border-color:var(--lav);transform:translateY(-2px);box-shadow:0 14px 26px -18px rgba(58,26,64,.55)}
-.route a small{font:800 .68rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mint-d)}
-.route a strong{display:block;font:800 1.08rem var(--serif);letter-spacing:.06em;color:var(--deep);margin-top:2px}
-.route a em{display:block;font:600 1.02rem/1.2 var(--accent);font-style:italic;color:var(--lav-d);margin-top:3px}
-.route a::after{content:"→";position:absolute;right:12px;top:10px;color:var(--lav-2);font-weight:800}
+/* ===== HERO: foto completa, texto vivo a la izquierda ===== */
+.hero{position:relative;display:grid;background:var(--paper);overflow:hidden}
+.hero picture{display:block}
+.hero-bg{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:70% 0%;display:block}
+.hero-in{position:relative;z-index:1;order:-1;padding-block:30px 26px}
+.hero h1{font:900 clamp(3.2rem,14vw,5.6rem)/.95 var(--serif);letter-spacing:.04em;color:var(--deep);animation:rise .9s .1s both}
+.hero .sub{margin-top:10px;font:800 .82rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--lav-d);animation:rise .9s .2s both}
+.hero .tag{margin-top:14px;font:600 clamp(1.55rem,3.4vw,2.2rem)/1.15 var(--accent);font-style:italic;color:var(--deep);animation:rise .9s .3s both}
+.hero .promise{margin-top:10px;font:600 clamp(1.02rem,1.6vw,1.18rem)/1.5 var(--sans);color:#3c3140;max-width:40ch;animation:rise .9s .4s both}
+.hero .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;animation:rise .9s .5s both}
+@media (min-width:701px){
+  .hero{display:block;height:clamp(520px,min(66.6vw,calc(100svh - var(--nav) - 40px)),900px)}
+  .hero picture{position:absolute;inset:0}
+  .hero-bg{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-position:68% 10%}
+  .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(255,253,252,.96) 0%,rgba(255,253,252,.9) 28%,rgba(255,253,252,.55) 40%,rgba(255,253,252,0) 52%)}
+  .hero-in{z-index:2;height:100%;display:flex;align-items:center;padding-block:40px}
+  .hero-txt{max-width:min(46%,500px)}
+}
 
 /* ===== EL CICLO (interactivo) ===== */
 .cycle{background:var(--paper)}
@@ -157,55 +143,11 @@ h2 em{font-family:var(--accent);font-style:italic;font-weight:600;color:var(--la
 .breaker{margin-top:26px;background:var(--deep);color:#fff;border-radius:var(--r);padding:20px 22px;font-size:1.04rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
 .breaker p{max-width:62ch}
 .breaker b{color:var(--mint)}
-@media (max-width:640px){.breaker .btn,.hero .actions .btn.mint{white-space:normal;text-align:center}}
-
-/* ===== EL MÉTODO (pestañas) ===== */
-.method{background:linear-gradient(180deg,var(--deep),#2c1331);color:#f3e9f2;overflow:hidden}
-.method::before{content:"";position:absolute;inset:0;background:radial-gradient(45% 40% at 0% 0%,rgba(178,86,167,.35),transparent 70%),radial-gradient(40% 40% at 100% 100%,rgba(117,211,117,.16),transparent 70%);pointer-events:none}
-.method .wrap{position:relative}
-.method h2{color:#fff}.method h2 em{color:var(--lav-2)}
-.method .kicker{color:var(--mint)}
-.method .lead{color:#d9c8d6}
-.tabs{display:flex;gap:8px;margin-top:26px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
-.tab{flex:1 0 auto;min-width:132px;text-align:left;cursor:pointer;border-radius:16px;padding:10px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#e9dbe7;transition:all .3s}
-.tab small{display:block;font:800 .66rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mint)}
-.tab b{display:block;font:800 1rem var(--serif);letter-spacing:.06em}
-.tab:hover{background:rgba(255,255,255,.11)}
-.tab[aria-selected="true"]{background:#fff;color:var(--deep);border-color:#fff;box-shadow:0 14px 30px -14px rgba(0,0,0,.6)}
-.tab[aria-selected="true"] small{color:var(--lav)}
-.m-grid{display:grid;gap:22px;margin-top:18px;align-items:center}
-.m-grid>*{min-width:0}
-.compass-box{display:flex;align-items:center;gap:16px;border-radius:20px;padding:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
-.compass{width:110px;flex:none}
-.compass .needle{transform-origin:100px 100px;transition:transform .9s cubic-bezier(.5,1.6,.4,1)}
-.compass .lbl{font:800 9px var(--sans);letter-spacing:1px;fill:#9c8299;transition:fill .4s}
-.compass .lbl.on{fill:var(--mint)}
-.now small{display:block;font:800 .7rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mint)}
-.now b{display:block;font:800 1.5rem/1.1 var(--serif);letter-spacing:.06em;color:#fff}
-.now span{display:block;font:600 1.1rem/1.2 var(--accent);font-style:italic;color:var(--lav-2)}
-.step{border-radius:var(--r);padding:24px 22px;background:linear-gradient(160deg,rgba(178,86,167,.24),rgba(255,255,255,.04));border:1px solid rgba(217,167,211,.45);position:relative;overflow:hidden}
-.step::after{content:attr(data-n);position:absolute;right:12px;top:-16px;font:900 6.5rem/1 var(--serif);color:rgba(255,255,255,.05);pointer-events:none}
-.js .step.show{animation:rise .45s both}
-.step .wk{font:800 .72rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mint)}
-.step .dir{font:900 clamp(1.8rem,4vw,2.4rem)/1 var(--serif);color:#fff;letter-spacing:.05em;margin-top:4px}
-.step .q{font:600 1.4rem/1.2 var(--accent);font-style:italic;color:#f3d6ef;margin-top:6px}
-.step p{color:#ddcdda;margin-top:8px;font-size:1rem}
-.step .tools{display:grid;gap:8px;margin-top:14px}
-.step .t{display:grid;grid-template-columns:auto 1fr;gap:10px;background:rgba(255,255,255,.07);border-radius:12px;padding:9px 13px;font-size:.95rem;color:#f3e9f2}
-.step .t b{color:var(--mint);font-weight:800}
-.step .t.out b{color:var(--lav-2)}
-.step .nxt{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px}
-.step .nxt button{cursor:pointer;background:transparent;border:1.5px solid rgba(255,255,255,.35);color:#fff;border-radius:30px;padding:9px 16px;font:800 .86rem var(--sans)}
-.step .nxt button:hover{background:rgba(255,255,255,.1)}
-.no-js .step{margin-bottom:12px}
 
 /* ===== ES PARA TI ===== */
 .fit{background:linear-gradient(180deg,var(--lav-l),var(--paper))}
 .fit-grid{display:grid;gap:30px;align-items:center}
 .fit-grid>*{min-width:0}
-.fit-photo{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;box-shadow:0 34px 60px -38px rgba(58,26,64,.6)}
-.fit-photo img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
-.fit-photo .tag{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.93);backdrop-filter:blur(8px);border-radius:14px;padding:11px 14px;font:600 1.2rem/1.2 var(--accent);font-style:italic;color:var(--deep)}
 .checks{display:grid;gap:8px;margin-top:18px}
 .check{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 15px;font:700 .98rem var(--sans);color:var(--ink);cursor:pointer;transition:all .25s}
 .check .box{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--lav-2);display:grid;place-items:center;transition:all .25s}
@@ -221,14 +163,6 @@ h2 em{font-family:var(--accent);font-style:italic;font-weight:600;color:var(--la
 
 /* ===== IMAGÍNATE ===== */
 .vision{background:var(--paper)}
-.v-grid{display:grid;gap:14px;margin-top:30px}
-.v-card{position:relative;border-radius:var(--r);overflow:hidden;min-height:320px;color:#fff;display:flex;align-items:flex-end;isolation:isolate;box-shadow:0 26px 50px -34px rgba(58,26,64,.65)}
-.v-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s ease}
-.v-card:hover img{transform:scale(1.05)}
-.v-card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(43,18,48,.9))}
-.v-card div{padding:20px}
-.v-card small{font:800 .7rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mint)}
-.v-card h3{font:600 1.6rem/1.12 var(--accent);font-style:italic;margin-top:4px}
 .res{display:grid;gap:10px;margin-top:18px;list-style:none}
 .res li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;transition:all .45s}
 .res li.lit{border-color:var(--mint);box-shadow:0 16px 30px -22px rgba(47,122,51,.6)}
@@ -236,6 +170,45 @@ h2 em{font-family:var(--accent);font-style:italic;font-weight:600;color:var(--la
 .res li.lit .n{background:var(--mint);color:#0d2c10}
 .res b{display:block;font:800 1rem var(--sans);color:var(--deep)}
 .res span{color:var(--muted);font-size:.93rem}
+
+/* ===== PARA QUIÉN ES ===== */
+.pains{list-style:none;display:grid;gap:8px;margin-top:18px}
+.pains li{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:11px 14px}
+.pains b{display:block;font:800 .98rem var(--sans);color:var(--deep)}
+.pains span{color:var(--muted);font-size:.93rem}
+.story{margin-top:16px;padding:14px 16px;border-left:3px solid var(--mint);background:var(--mint-l);border-radius:0 14px 14px 0;font:600 1.15rem/1.3 var(--accent);font-style:italic;color:var(--deep)}
+
+/* ===== RECORRIDO SEMANAL ===== */
+.journey{background:var(--paper)}
+.wk-list{display:grid;gap:38px;margin-top:34px}
+.wk-row{display:grid;gap:14px;align-items:center}
+.wk-row>*{min-width:0}
+.wk-img{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px -40px rgba(58,26,64,.6)}
+.wk-img img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.wk-n{position:absolute;left:12px;top:12px;background:var(--deep);color:#fff;font:800 .72rem var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;border-radius:20px}
+.wk-txt h3{font:900 clamp(1.5rem,3vw,2.1rem)/1.15 var(--serif);color:var(--deep)}
+.wk-d{letter-spacing:.05em}
+.wk-q{display:block;font:600 1.35rem/1.2 var(--accent);font-style:italic;color:var(--lav-d);letter-spacing:0;margin-top:4px}
+.wk-work{margin-top:10px;color:#4a404d}
+.wk-work b{color:var(--deep)}
+.wk-dl{display:grid;gap:8px;margin-top:12px}
+.wk-dl div{display:grid;grid-template-columns:118px 1fr;gap:10px;background:var(--lav-l);border-radius:12px;padding:10px 14px;font-size:.96rem}
+.wk-dl dt{font:800 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--lav-d);padding-top:3px}
+.wk-dl dd{color:var(--ink)}
+.wk-dl .out{background:var(--mint-l)}
+.wk-dl .out dt{color:var(--mint-d)}
+.wk-dl .out dd{font-weight:700;color:var(--deep)}
+@media (min-width:900px){
+  .wk-row{grid-template-columns:1.05fr 1fr;gap:44px}
+  .wk-row:nth-child(even) .wk-img{order:2}
+  .wk-list{gap:56px}
+}
+
+/* ===== QUÉ INCLUYE / CIERRE ===== */
+.inc-list{list-style:none;display:grid;gap:8px;margin-top:18px}
+.inc-list li{position:relative;padding:12px 16px 12px 46px;background:#fff;border:1px solid var(--line);border-radius:14px;font-weight:700;color:var(--deep)}
+.inc-list li::before{content:"";position:absolute;left:16px;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M3 7.5l2.5 2.5 5.5-6' fill='none' stroke='%230d2c10' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.closing{background:var(--paper)}
 
 /* ===== QUÉ INCLUYE ===== */
 .incl{background:var(--lav-l)}
@@ -260,7 +233,7 @@ h2 em{font-family:var(--accent);font-style:italic;font-weight:600;color:var(--la
 .portrait::before{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1.5px solid var(--lav-2);border-radius:var(--r);z-index:-1}
 .portrait .sig{position:absolute;right:-6px;bottom:20px;background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 16px 30px -14px rgba(58,26,64,.4);font:800 1.4rem/1 var(--serif);color:var(--deep)}
 .portrait .sig small{display:block;font:700 .7rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:4px}
-.coach h3{font:800 clamp(1.9rem,3.6vw,2.5rem)/1.05 var(--serif);color:var(--deep);margin-top:10px}
+.coach h3,.coach .coach-name{font:800 clamp(1.9rem,3.6vw,2.5rem)/1.05 var(--serif);color:var(--deep);margin-top:10px}
 .coach .role{font:800 .78rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--lav);margin-top:6px}
 .coach p{color:var(--muted);margin-top:12px}
 .coach blockquote{margin-top:16px;padding-left:16px;border-left:3px solid var(--mint);font:600 1.45rem/1.22 var(--accent);font-style:italic;color:var(--deep)}
@@ -360,14 +333,6 @@ h2 em{font-family:var(--accent);font-style:italic;font-weight:600;color:var(--la
 .faq details[open] summary::after{transform:rotate(-135deg) translateY(-3px)}
 .faq details p{padding-bottom:15px;color:var(--muted);font-size:.98rem}
 
-/* ===== CIERRE ===== */
-.final{display:grid;background:var(--deep);color:#fff;overflow:hidden}
-.final .ph{min-height:260px;background:url(assets/acompanamiento.jpg) 18% 30%/cover}
-.final .tx{padding:44px 20px 52px;background:radial-gradient(70% 80% at 0% 100%,rgba(178,86,167,.4),transparent 70%),var(--deep);display:flex;flex-direction:column;justify-content:center}
-.final h2{color:#fff;font-size:clamp(2.2rem,5vw,3.6rem)}
-.final p{font:500 1.5rem/1.25 var(--accent);font-style:italic;color:#f3d6ef;margin:10px 0 24px;max-width:30ch}
-@media (min-width:960px){.final{grid-template-columns:1.1fr 1fr}.final .ph{order:2;min-height:420px}.final .tx{order:1;padding:60px 40px 60px max(20px,calc((100vw - 1180px)/2 + 20px))}}
-
 /* ===== PIE ===== */
 footer{background:#2a1230;color:#dccbd9;padding:50px 0 110px}
 .f-grid{display:grid;gap:28px}
@@ -395,9 +360,10 @@ footer a:hover{color:var(--mint)}
 .js .reveal.d1{transition-delay:.1s}.js .reveal.d2{transition-delay:.2s}
 
 @media (min-width:640px){
+  .pains{grid-template-columns:1fr 1fr}
+  .inc-list{grid-template-columns:1fr 1fr}
   .facts{grid-template-columns:repeat(4,1fr)}
-  .v-grid{grid-template-columns:repeat(3,1fr)}
-  .res{grid-template-columns:1fr 1fr}
+    .res{grid-template-columns:1fr 1fr}
   .mosaic{grid-template-columns:repeat(4,1fr)}
   .inc{grid-template-columns:1fr 1fr}
   .route ol{grid-template-columns:repeat(5,1fr);grid-auto-flow:row;overflow:visible}
@@ -407,19 +373,9 @@ footer a:hover{color:var(--mint)}
   .pad{padding-block:84px}
   .nav ul{display:flex}
   .nav .prog{display:none}
-  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);min-height:min(calc(100svh - var(--nav) - 140px),620px)}
-  .hero-photo{order:2;height:auto;max-height:none;min-height:100%}
-  .hero-photo::after{inset:0 auto 0 0;width:7%;height:auto;background:linear-gradient(90deg,var(--deep),transparent)}
-  .hero-photo .chip{right:22px;bottom:26px}
-  .hero h1{font-size:clamp(3.6rem,6.2vw,5.8rem)}
-  .hero-txt{order:1;padding:30px 28px 32px max(20px,calc((100vw - 1180px)/2 + 20px));display:flex;flex-direction:column;justify-content:center}
   .cy-grid{grid-template-columns:1fr 1.05fr;gap:50px}
-  .m-grid{grid-template-columns:300px 1fr;gap:36px}
-  .compass-box{flex-direction:column;text-align:center;padding:24px}
-  .compass{width:210px}
-  .fit-grid{grid-template-columns:.9fr 1.1fr;gap:56px}
-  .fit-photo{aspect-ratio:4/5}
-  .inc-grid{grid-template-columns:.8fr 1.2fr;gap:56px}
+  .fit-grid{grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+    .inc-grid{grid-template-columns:.8fr 1.2fr;gap:56px}
   .vs{grid-template-columns:1fr 1fr}
   .coach-grid{grid-template-columns:.8fr 1.2fr;gap:60px}
   .comm{padding:34px}
@@ -436,421 +392,928 @@ footer a:hover{color:var(--mint)}
   .loop .node{width:96px;margin-left:-48px;font-size:.74rem}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}html{scroll-behavior:auto}.hero h1::after{width:100%}}
+
+/* ===== EL MÉTODO: lavanda claro, foto de la semana + brújula ===== */
+.method{background:linear-gradient(180deg,#f6ecf5,#fbf6fb);overflow:hidden}
+.method .kicker{color:var(--lav)}
+.tabs{display:flex;gap:8px;margin-top:24px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;min-width:118px;text-align:left;cursor:pointer;border-radius:16px;padding:9px 13px;background:#fff;border:1.5px solid var(--lav-m);color:var(--deep);transition:all .3s}
+.tab small{display:block;font:800 .64rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--lav)}
+.tab b{display:block;font:800 .98rem var(--serif);letter-spacing:.05em}
+.tab:hover{border-color:var(--lav-2)}
+.tab[aria-selected="true"]{background:var(--lav);border-color:var(--lav);color:#fff;box-shadow:0 14px 26px -14px rgba(178,86,167,.8)}
+.tab[aria-selected="true"] small{color:#fbe9f8}
+.m-grid{display:grid;gap:18px;margin-top:16px;align-items:center}
+.m-grid>*{min-width:0}
+.m-visual{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 34px 60px -38px rgba(58,26,64,.55);aspect-ratio:3/2;background:var(--lav-m)}
+.m-fig{position:absolute;inset:0;opacity:0;transition:opacity .6s ease}
+.m-fig.on{opacity:1}
+.m-fig img{width:100%;height:100%;object-fit:cover}
+.compass-badge{position:absolute;right:12px;bottom:12px;width:86px;height:86px;border-radius:50%;background:rgba(255,255,255,.9);padding:5px;box-shadow:0 10px 24px -10px rgba(0,0,0,.35)}
+.compass{width:100%;height:100%;display:block}
+.compass .needle{transform-origin:100px 100px;transition:transform .9s cubic-bezier(.5,1.6,.4,1)}
+.compass .lbl{font:900 22px var(--serif);fill:#cdb3c9;transition:fill .4s}
+.compass .lbl.on{fill:var(--lav)}
+.step{border-radius:var(--r);padding:22px 20px;background:#fff;border:1.5px solid var(--lav-m);position:relative;overflow:hidden}
+.step::after{content:attr(data-n);position:absolute;right:12px;top:-14px;font:900 6rem/1 var(--serif);color:rgba(178,86,167,.07);pointer-events:none}
+.js .step.show{animation:rise .45s both}
+.step .wk{font:800 .7rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mint-d)}
+.step .dir{font:900 clamp(1.7rem,3.6vw,2.3rem)/1 var(--serif);color:var(--deep);letter-spacing:.05em;margin-top:4px}
+.step .q{font:600 1.35rem/1.2 var(--accent);font-style:italic;color:var(--lav-d);margin-top:6px}
+.step p{color:#4a404d;margin-top:8px;font-size:1rem}
+.step .tools{display:grid;gap:8px;margin-top:14px}
+.step .t{display:grid;grid-template-columns:104px 1fr;gap:10px;background:var(--lav-l);border-radius:12px;padding:9px 13px;font-size:.95rem;color:var(--ink)}
+.step .t b{font:800 .7rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--lav-d);padding-top:3px}
+.step .t.out{background:var(--mint-l)}
+.step .t.out b{color:var(--mint-d)}
+.step .t.out span{font-weight:700;color:var(--deep)}
+.step-nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.no-js .step{margin-bottom:12px}
+.method .how3{margin-top:22px}
+@media (min-width:900px){.m-grid{grid-template-columns:1.1fr 1fr;gap:34px}.compass-badge{width:110px;height:110px;right:16px;bottom:16px}}
+
+/* ===== IMAGÍNATE (como estaba) + cómo llegas ===== */
+.vision{background:var(--paper)}
+.v-grid{display:grid;gap:14px;margin-top:30px}
+.v-card{position:relative;border-radius:var(--r);overflow:hidden;min-height:320px;color:#fff;display:flex;align-items:flex-end;isolation:isolate;box-shadow:0 26px 50px -34px rgba(58,26,64,.65)}
+.v-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s ease}
+.v-card:hover img{transform:scale(1.05)}
+.v-card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(43,18,48,.9))}
+.v-card div{padding:20px}
+.v-card small{font:800 .7rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--mint)}
+.v-card h3{font:600 1.6rem/1.12 var(--accent);font-style:italic;margin-top:4px}
+
+.arrive{background:var(--lav-l);border:1px solid var(--lav-m);border-radius:var(--r);padding:20px}
+.arrive ul{list-style:none;display:grid;gap:8px;margin-top:10px}
+.arrive li{position:relative;padding-left:24px;color:var(--deep);font-weight:700;font-size:.98rem}
+.arrive li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--lav-2)}
+.leave-k{margin-top:26px;font:800 .78rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--lav)}
+.vision .res{margin-top:10px}
+@media (min-width:640px){.v-grid{grid-template-columns:repeat(3,1fr)}.arrive ul{grid-template-columns:1fr 1fr}}
+
+/* ===== WORKBOOK: páginas internas ===== */
+.wb{position:relative;display:grid;grid-template-columns:1fr 1fr;max-width:520px;margin-inline:auto;width:100%;border-radius:14px;box-shadow:0 40px 70px -36px rgba(58,26,64,.5);background:#fff;transform:rotate(-1.5deg)}
+.wb::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:18px;margin-left:-9px;background:linear-gradient(90deg,transparent,rgba(178,86,167,.12),transparent)}
+.wb-page{padding:16px 14px 18px;background:linear-gradient(180deg,#fff,#fdf8fc);display:flex;flex-direction:column;gap:9px;min-height:330px}
+.wb-page.left{border-radius:14px 0 0 14px}.wb-page.right{border-radius:0 14px 14px 0}
+.wb-top{display:flex;justify-content:space-between;align-items:center;font:800 .56rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--lav)}
+.wb-top img{width:22px;height:22px}
+.wb-pn{color:#c9b3c6}
+.wb-h{font:700 1.15rem/1.15 var(--accent);font-style:italic;color:var(--deep)}
+.wb-wheel{display:flex;align-items:center;gap:10px}
+.wb-wheel svg{width:92px;height:92px;flex:none}
+.wb-wheel span{font:800 .58rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--mint-d)}
+.wb-field small{display:block;font:700 .62rem var(--sans);color:var(--muted)}
+.wb-field i{display:block;height:20px;border-bottom:1.5px dashed #e3cfe0}
+.wb-days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.wb-days b{font:800 .58rem var(--sans);color:var(--lav-d)}
+.wb-days i{aspect-ratio:1;border-radius:6px;border:1.5px solid var(--lav-m)}
+.wb-days i.ok{background:var(--mint);border-color:var(--mint)}
+.wb-quote{margin-top:auto;font:600 .9rem/1.2 var(--accent);font-style:italic;color:var(--lav-d);text-align:center;padding:8px;border-radius:10px;background:var(--lav-l)}
+.wb .stamp{position:absolute;left:-8px;bottom:-14px;background:var(--lav);color:#fff;border-radius:14px;padding:9px 14px;box-shadow:0 14px 26px -10px rgba(178,86,167,.7);font:700 .78rem/1.3 var(--sans);transform:rotate(-2deg)}
+.wb .stamp b{display:block;font:600 1.2rem var(--accent);font-style:italic}
+
+/* ===== TONO DE MARCA: más lavanda, menos morado oscuro ===== */
+.breaker{background:linear-gradient(120deg,var(--lav-d),var(--lav))}
+.breaker b{color:#eafbe9}
+.book-sec{background:radial-gradient(60% 70% at 100% 0%,rgba(255,255,255,.18),transparent 70%),linear-gradient(150deg,#9b4a92,#b256a7 55%,#c37dba)!important}
+.book-sec .kicker{color:#eafbe9}
+.book-sec .lead,.how span{color:#fbeef9}
+.how li{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.28)}
+.mbar{background:var(--lav-d)}
+footer{background:#5a2a57}
+.wk-n{background:var(--lav)}
+.loop .node.bad.on{background:var(--lav-d);border-color:var(--lav-d)}
+
+/* ===== NAVEGACIÓN BILINGÜE + SECCIONES ===== */
+.lang{display:inline-flex;border:1.5px solid var(--lav-m);border-radius:30px;overflow:hidden}
+.lang button{background:#fff;border:0;padding:6px 10px;font:800 .74rem var(--sans);letter-spacing:.08em;color:var(--muted);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--lav);color:#fff}
+.secnav{border-top:1px solid var(--line);background:rgba(255,253,252,.97)}
+.secnav ol{list-style:none;display:flex;gap:6px;overflow-x:auto;padding:8px 20px;scrollbar-width:none;max-width:1180px;margin:0 auto}
+.secnav ol::-webkit-scrollbar{display:none}
+.secnav a{display:block;white-space:nowrap;text-decoration:none;font:800 .8rem var(--sans);color:var(--deep);padding:7px 13px;border-radius:20px;background:var(--lav-l);border:1px solid var(--lav-m)}
+.secnav a.on{background:var(--lav);color:#fff;border-color:var(--lav)}
+.nav ul a.on{color:var(--lav);opacity:1}
+.nav .btn.sm{padding:9px 14px}
+@media (min-width:1100px){.secnav{display:none}.nav ul{display:flex}.nav .prog{display:none}}
+@media (max-width:1099px){.nav ul{display:none!important}.nav .prog{display:inline}}
+@media (max-width:560px){.nav .prog{display:none!important}.nav .right{gap:8px;width:100%;justify-content:space-between}.nav .right .brand{margin-left:auto}}
+html{scroll-padding-top:calc(var(--nav) + 60px)}
+@media (min-width:1100px){html{scroll-padding-top:calc(var(--nav) + 10px)}}
+
+/* ===== QUÉ ES ===== */
+.what{background:var(--lav-l);border-bottom:1px solid var(--line)}
+.what-grid{display:grid;gap:18px;align-items:center}
+.what-grid>*{min-width:0}
+.what h2{margin-top:6px}
+.what p.lead{margin-top:8px}
+.qf{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.qf div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.qf b{display:block;font:900 1.35rem/1 var(--serif);color:var(--lav-d)}
+.qf span{display:block;font-size:.82rem;line-height:1.3;color:var(--muted);margin-top:4px}
+.route-mini{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(170px,1fr);gap:8px;overflow-x:auto;margin-top:18px;padding-bottom:4px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.route-mini li{scroll-snap-align:start}
+.route-mini a{display:block;height:100%;text-decoration:none;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;transition:border-color .25s}
+.route-mini a:hover{border-color:var(--lav)}
+.route-mini small{font:800 .64rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--mint-d)}
+.route-mini strong{display:block;font:800 1rem var(--serif);letter-spacing:.05em;color:var(--deep)}
+.route-mini em{display:block;font:600 .98rem/1.2 var(--accent);font-style:italic;color:var(--lav-d)}
+.how3{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.how3 li{background:var(--lav-l);border:1px solid var(--lav-m);border-radius:30px;padding:7px 14px;font:700 .86rem var(--sans);color:var(--deep)}
+
+/* ===== LLEGAS Y TE VAS ===== */
+.ba{display:grid;gap:14px;margin-top:28px}
+.ba>div{border-radius:var(--r);padding:22px 20px}
+.ba .from{background:#fff;border:1.5px solid var(--line)}
+.ba .to{background:var(--deep);color:#fff}
+.ba h3{font:800 .78rem var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--lav-d)}
+.ba .to h3{color:var(--mint)}
+.ba ul{list-style:none;display:grid;gap:9px;margin-top:12px}
+.ba li{position:relative;padding-left:26px;font-size:.98rem}
+.ba li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--lav-2)}
+.ba .to li::before{background:var(--mint)}
+.ba .to li b{color:#fff}
+.ba .to li span{color:#e3d2e0}
+.ba .arrow{display:none}
+
+/* reserva */
+.cal-btn{margin-top:16px}
+.or{display:flex;align-items:center;gap:10px;margin:16px 0 4px;color:var(--muted);font:700 .82rem var(--sans)}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+
+@media (min-width:640px){.qf{grid-template-columns:repeat(4,1fr)}.route-mini{grid-template-columns:repeat(5,1fr);grid-auto-flow:row;overflow:visible}}
+@media (min-width:900px){
+  .what-grid{grid-template-columns:1.1fr 1fr;gap:40px}
+  .ba{grid-template-columns:1fr auto 1.15fr;align-items:stretch}
+  .ba .arrow{display:flex;align-items:center;font:900 2rem var(--serif);color:var(--lav-2)}
+}
+@media (max-width:640px){
+  .pad{padding-block:52px}
+  .loop{max-width:310px}
+  .wk-list{gap:30px}
+  .hero .actions .btn{flex:1 1 auto}
+  .pains{grid-template-columns:1fr 1fr;gap:6px}
+  .pains li{padding:9px 11px}
+  .pains b{font-size:.9rem}
+  .pains span{font-size:.82rem;line-height:1.35;display:block}
+  .checks .check{padding:10px 12px;font-size:.92rem}
+}
+.coach .portrait img{object-position:center 12%}
+/* sin barra inferior: el botón Reservar ya está siempre arriba */
+.mbar{display:none!important}
+@media (max-width:959px){:root{--nav:56px}.nav .brand img{height:34px}.secnav ol{padding:6px 16px}.secnav a{padding:6px 11px;font-size:.76rem}}
+.mosaic img{object-position:center 25%}
+
+/* ===== AJUSTES FINALES: elegante, plano, ordenado ===== */
+/* Portada: la mujer a la izquierda, el texto a la derecha */
+.hero-bg{object-position:32% 0%}
+@media (min-width:701px){
+  .hero::before{background:linear-gradient(270deg,rgba(255,253,252,.97) 0%,rgba(255,253,252,.92) 30%,rgba(255,253,252,.5) 44%,rgba(255,253,252,0) 56%)}
+  .hero-bg{object-position:30% 10%}
+  .hero-in{justify-content:flex-end}
+  .hero-txt{max-width:min(44%,500px)}
+}
+/* Colores planos, sin degradados */
+.method{background:#f8f2f7}
+.reframe{background:var(--lav)!important;padding-block:54px}
+.reframe::after{display:none}
+.reframe blockquote b{background:none!important;color:#fff;font-weight:800;border-bottom:1.5px solid rgba(255,255,255,.55)}
+.breaker{background:var(--lav-d)}
+.book-sec{background:#f6edf5!important;color:var(--ink)}
+.book-sec h2{color:var(--deep)}.book-sec h2 em{color:var(--lav)}
+.book-sec .kicker{color:var(--lav)}
+.book-sec .lead{color:var(--muted)}
+.how li{background:#fff;border:1px solid var(--lav-m)}
+.how b{color:var(--deep)}
+.how span{color:var(--muted)!important}
+.how li i{background:var(--lav);color:#fff}
+.card{box-shadow:0 30px 60px -40px rgba(58,26,64,.45);border:1px solid var(--lav-m)}
+footer{background:#4f2a4d}
+/* Ritmo parejo entre secciones */
+.pad{padding-block:76px}
+#que-es{padding-block:56px!important}
+@media (max-width:640px){.pad{padding-block:54px}#que-es{padding-block:40px!important}}
+.fit-grid{align-items:start}
+.fit .checks{margin-top:14px}
+@media (min-width:960px){.fit-grid{grid-template-columns:1.1fr .9fr;gap:48px}.fit-grid>div:last-child{position:sticky;top:calc(var(--nav) + 24px)}}
+.inc-grid{align-items:center}
+/* Agenda interior (diseño de la agenda de Andrea) */
+.wb-img{position:relative;max-width:400px;margin:0 auto 14px;width:100%}
+.wb-img img{width:100%;height:auto;border-radius:18px;box-shadow:0 36px 64px -36px rgba(58,26,64,.5);border:1px solid var(--lav-m)}
+.wb-img .stamp{position:absolute;left:-10px;bottom:22px;background:#fff;color:var(--deep);border:1px solid var(--lav-m);border-radius:14px;padding:9px 14px;box-shadow:0 14px 26px -14px rgba(58,26,64,.45);font:700 .78rem/1.3 var(--sans)}
+.wb-img .stamp b{display:block;font:600 1.2rem var(--accent);font-style:italic;color:var(--lav)}
+/* Imagínate: tarjetas más altas para que se vea la cara completa */
+.v-card{min-height:360px}
+
+/* ===== v5: un solo tono lavanda (#8f3f86), bandas homogéneas, página más compacta ===== */
+:root{--brand:#8f3f86;--brand-2:#b256a7;--soft:#f7f0f6;--soft-2:#efe1ed}
+h2{color:var(--brand)}
+h2 em{color:var(--brand-2)}
+.kicker{color:var(--brand-2)}
+.hero h1{color:var(--brand)}
+.hero .sub{color:var(--brand-2)}
+.btn.lav{background:var(--brand);color:#fff;box-shadow:0 14px 28px -14px rgba(143,63,134,.8)}
+.btn.lav:hover{background:#7a3472}
+.btn.light{background:#fff;color:var(--brand)}
+.btn.ghost-d{background:#fff;color:var(--brand);box-shadow:inset 0 0 0 1.5px var(--soft-2)}
+.btn.mint{background:var(--brand);color:#fff;box-shadow:0 14px 28px -14px rgba(143,63,134,.8)}
+.secnav a.on{background:var(--brand);border-color:var(--brand)}
+.lang button[aria-pressed="true"]{background:var(--brand)}
+.tab[aria-selected="true"]{background:var(--brand);border-color:var(--brand)}
+.loop .node.on{background:var(--brand);border-color:var(--brand)}
+.loop .node.bad.on{background:var(--brand-2);border-color:var(--brand-2)}
+.check[aria-pressed="true"] .box{background:var(--brand);border-color:var(--brand)}
+.check[aria-pressed="true"]{border-color:var(--brand);background:var(--soft)}
+.check[aria-pressed="true"] .box svg path{stroke:#fff}
+.res li.lit{border-color:var(--brand-2)}
+.res li.lit .n{background:var(--brand);color:#fff}
+.inc-list li::before{background:var(--brand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M3 7.5l2.5 2.5 5.5-6' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.step .t.out{background:var(--soft-2)}.step .t.out b{color:var(--brand)}
+.stage .with{background:var(--soft);border-color:var(--soft-2)}.stage .with small{color:var(--brand)}
+.how li i{background:var(--brand)}
+.free{background:var(--soft-2)!important;color:var(--brand)!important}
+.seg2 input:checked+label{background:var(--brand);border-color:var(--brand)}
+.coach blockquote{border-left-color:var(--brand-2)}
+.story{border-left-color:var(--brand-2);background:var(--soft)}
+footer{background:var(--brand)}
+footer h4{color:#f6e3f3}
+footer a:hover{color:#f6e3f3}
+.f-bottom{color:#ecd3e8;border-top-color:rgba(255,255,255,.2)}
+.soc a:hover{background:#fff}.soc a:hover svg{fill:var(--brand)}
+
+/* Ritmo: secciones más compactas */
+.pad{padding-block:64px}
+@media (max-width:640px){.pad{padding-block:48px}}
+.center .lead{margin-top:8px}
+
+/* Bandas homogéneas: mismo ancho, radio y aire */
+.breaker,.reframe,.arrive{border-radius:24px;padding:26px 30px;margin-top:28px}
+.breaker{background:var(--brand)}
+.breaker b{color:#fff}
+.reframe-wrap{padding-block:8px 0;background:var(--paper)}
+.reframe{background:var(--brand)!important;color:#fff;text-align:center;padding:38px 30px!important;margin:0}
+.reframe::after{display:none}
+.reframe blockquote{font-size:clamp(1.4rem,3vw,2.1rem)}
+.reframe blockquote b{background:none!important;color:#fff;border-bottom:1.5px solid rgba(255,255,255,.55)}
+.arrive{background:var(--soft);border:1px solid var(--soft-2);margin-top:0}
+.arrive .kicker{color:var(--brand)}
+.arrive li::before{background:var(--brand-2)}
+@media (max-width:640px){.breaker,.reframe,.arrive{padding:22px 20px}}
+
+/* Dos columnas simétricas */
+@media (min-width:960px){
+  .fit-grid{grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
+  .fit-grid>div:last-child{position:static;background:#fff;border:1px solid var(--soft-2);border-radius:24px;padding:26px;display:flex;flex-direction:column}
+  .fit-grid>div:last-child .verdict{margin-top:auto;padding-top:14px}
+  .cy-grid{grid-template-columns:1fr 1fr;gap:40px}
+  .m-grid{grid-template-columns:1fr 1fr;gap:32px;align-items:stretch}
+  .m-grid .steps{display:flex;flex-direction:column}
+  .m-grid .step{flex:1}
+  .inc-grid{grid-template-columns:1fr 1fr;gap:48px}
+  .coach-grid{grid-template-columns:1fr 1fr;gap:48px}
+  .bk-grid{grid-template-columns:1fr 1fr;gap:32px;align-items:stretch}
+  .how{display:flex;flex-direction:column;gap:12px}
+  .fit-grid>div:last-child .verdict{margin-top:14px;padding-top:0}
+  .fit-grid>div:last-child .story{margin-top:auto}
+}
+.how li{border-radius:18px;padding:18px}
+.how .contact-card{display:block;background:var(--brand)!important;border:0!important;color:#fff}
+.contact-card>b{color:#fff!important;font:700 1.2rem var(--accent);font-style:italic}
+.contact-card ul{list-style:none;display:grid;gap:7px;margin-top:10px}
+.contact-card ul li{display:grid;grid-template-columns:86px 1fr;gap:8px;padding:0;background:none!important;border:0!important;font-size:.92rem}
+.contact-card ul li span{color:#f2dcef!important;font:800 .66rem var(--sans);letter-spacing:.12em;text-transform:uppercase;padding-top:4px}
+.contact-card a,.contact-card ul b{color:#fff!important;font-weight:700;text-decoration:none;font-size:.95rem}
+.fit .story{margin-top:16px}
+
+/* Qué incluye: portada del diario */
+.wb-img{max-width:380px}
+.wb-img img{border-radius:20px}
+.wb-img .stamp b{color:var(--brand)}
+
+/* Preguntas frecuentes: dos columnas, numeradas, con movimiento */
+.faq{background:var(--soft)}
+.faq-grid{display:grid;gap:26px;align-items:start}
+.faq-grid>*{min-width:0}
+.faq-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.faq-list{margin:0;max-width:none;gap:10px}
+.faq details{border:1px solid var(--soft-2);border-radius:18px;padding:0 18px;background:#fff;transition:box-shadow .3s,transform .3s,border-color .3s}
+.faq details:hover{transform:translateY(-2px);box-shadow:0 16px 30px -22px rgba(143,63,134,.6)}
+.faq details[open]{border-color:var(--brand-2);box-shadow:0 18px 34px -24px rgba(143,63,134,.7)}
+.faq summary{gap:14px;justify-content:flex-start}
+.faq summary::after{margin-left:auto;border-color:var(--brand)}
+.fq-n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--soft-2);color:var(--brand);font:800 .8rem var(--sans);transition:all .3s}
+.faq details[open] .fq-n{background:var(--brand);color:#fff}
+.faq details p{padding-left:48px;animation:rise .35s both}
+@media (min-width:960px){.faq-grid{grid-template-columns:.8fr 1.2fr;gap:48px}.faq-intro{position:sticky;top:calc(var(--nav) + 30px)}}
+
+/* Imagínate más compacto */
+.v-card{min-height:320px}
+@media (min-width:960px){.vision .res{grid-template-columns:repeat(3,1fr)}}
+.mosaic figure{aspect-ratio:4/3}
+
+/* ===== v6: menos "diapositiva", más editorial ===== */
+/* Ciclo: encabezado destacado a todo lo ancho */
+.cycle{padding-top:0!important}
+.cy-head{position:relative;overflow:hidden;isolation:isolate;text-align:center;color:#fff;background:var(--brand);
+  margin-inline:calc(50% - 50vw);padding:64px max(24px,calc(50vw - 520px)) 60px;margin-bottom:44px}
+.cy-head .kicker{color:#fff;opacity:.85}
+.cy-head .kicker::before{background:#fff}
+.cy-head h2{color:#fff;font-size:clamp(2.2rem,5vw,3.6rem)}
+.cy-head h2 em{color:#f3dcef}
+.cy-head .lead{color:#fbeef9;max-width:62ch;margin:14px auto 0}
+.cy-head .lead b{color:#fff;display:block;margin-top:10px;font-weight:800}
+.cy-ring{position:absolute;z-index:-1;width:520px;height:520px;left:-160px;top:-150px;animation:spin 38s linear infinite}
+.cy-ring.r2{left:auto;top:auto;right:-170px;bottom:-230px;width:460px;height:460px;animation-duration:52s;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.cy-ring{animation:none}}
+.cy-grid{align-items:center}
+/* Mismo tamaño de letra dentro de los cuadros */
+.stage{min-height:450px;display:flex;flex-direction:column}
+.stage .st-cta{margin-top:auto;padding-top:16px}
+.stage .feel,.stage .with p,.stage .with b{font-size:1rem;line-height:1.55}
+.stage .voice span{font-size:1.25rem;line-height:1.35}
+.stage .st-n,.stage .voice small,.stage .with small{font-size:.68rem;letter-spacing:.16em}
+.checks .check,.res b,.inc-list li,.faq summary,.arrive li{font-size:1rem}
+.res span,.faq details p{font-size:.95rem}
+/* Frase: banda a todo lo ancho */
+.reframe-wrap{display:none}
+.quote-band{background:var(--brand);color:#fff;padding:70px 0;position:relative;overflow:hidden}
+.quote-band::before{content:"";position:absolute;inset:0;background:radial-gradient(40% 80% at 85% 50%,rgba(255,255,255,.10),transparent 70%)}
+.qb{position:relative;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:28px 40px}
+.qb-mark{font:700 9rem/0.7 var(--serif);color:rgba(255,255,255,.35);align-self:start}
+.qb blockquote{font:500 clamp(1.5rem,2.8vw,2.3rem)/1.3 var(--accent);font-style:italic;color:#fff;margin:0}
+.qb blockquote b{font-family:var(--serif);font-style:normal;font-weight:700;color:#fff;background:none!important;border-bottom:1.5px solid rgba(255,255,255,.6)}
+.qb-by{display:flex;align-items:center;gap:14px;padding-left:34px;border-left:1px solid rgba(255,255,255,.35);white-space:nowrap}
+.qb-by img{width:68px;height:68px;border-radius:50%;object-fit:cover;object-position:center 30%;border:2px solid rgba(255,255,255,.8)}
+.qb-by b{display:block;font:700 1.15rem var(--serif)}
+.qb-by small{display:block;font:700 .68rem var(--sans);letter-spacing:.16em;text-transform:uppercase;opacity:.85;margin-top:3px}
+@media (max-width:900px){
+  .quote-band{padding:48px 0}
+  .qb{grid-template-columns:1fr;text-align:center;gap:18px}
+  .qb-mark{font-size:6rem;justify-self:center;margin-bottom:-30px}
+  .qb-by{justify-content:center;border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.35);padding-top:18px;white-space:normal}
+}
+/* Comunidad: sin caja, mosaico con foto principal */
+.comm{background:none!important;padding:0!important;margin-top:56px}
+.mosaic{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.mosaic figure{aspect-ratio:4/3;margin:0}
+.mosaic figure:first-child{grid-column:1/-1}
+@media (min-width:900px){
+  .mosaic{grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:220px 220px}
+  .mosaic figure{aspect-ratio:auto}
+  .mosaic figure:first-child{grid-column:1;grid-row:1/3}
+  .mosaic figure:last-child{grid-column:2/4}
+}
+.mosaic figure:first-child figcaption{font-size:.95rem;padding:40px 16px 14px}
+/* Reserva: dos columnas iguales */
+.book-sec{background:var(--soft)!important;color:var(--ink);padding-block:72px}
+.bk-grid{display:grid;gap:22px;margin-top:0;align-items:stretch}
+@media (min-width:900px){.bk-grid{grid-template-columns:1fr 1fr;gap:28px}}
+.bk-panel{background:var(--brand);color:#fff;border-radius:24px;padding:40px 36px;display:flex;flex-direction:column;justify-content:center}
+.bk-panel .kicker{color:#fff;opacity:.85}.bk-panel .kicker::before{background:#fff}
+.bk-panel h2{color:#fff!important}.bk-panel h2 em{color:#f3dcef!important}
+.bk-panel .lead{color:#fbeef9!important;margin-top:10px}
+.bk-facts{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:0}
+.bk-facts li{padding:13px 0 13px 28px;border-top:1px solid rgba(255,255,255,.25);position:relative;font-weight:700;font-size:1rem}
+.bk-facts li::before{content:"";position:absolute;left:0;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;border:2px solid #fff}
+.book-sec .card{margin:0;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--soft-2);box-shadow:0 30px 60px -40px rgba(143,63,134,.5)}
+.book-sec .card .ttl{color:var(--brand);font-size:1.7rem;margin-bottom:6px}
+@media (max-width:640px){.bk-panel{padding:30px 22px}.breaker .btn{width:100%;justify-content:center;text-align:center}}
+
+/* v7 */
+.qb{grid-template-columns:auto 1fr auto}
+.qb-by{padding-left:30px}
+.cy-head{display:grid;grid-template-columns:1fr 1fr;padding:0!important;text-align:left;align-items:stretch}
+.cy-photo{margin:0;min-height:420px;position:relative}
+.cy-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 0%}
+.cy-text{position:relative;overflow:hidden;isolation:isolate;padding:60px max(24px,calc(50vw - 600px)) 56px 56px;display:flex;flex-direction:column;justify-content:center}
+.cy-text .lead{margin:14px 0 0}
+.cy-head .cy-ring{left:auto;right:-200px;top:-180px}
+.cy-head .cy-ring.r2{right:auto;left:-140px;bottom:-260px}
+@media (max-width:900px){
+  .cy-head{grid-template-columns:1fr;text-align:center}
+  .cy-photo{min-height:0;aspect-ratio:3/2}
+  .cy-text{padding:40px 22px 44px}
+  .cy-text .lead{margin:14px auto 0}
+}
+.mosaic{display:grid!important;grid-template-columns:repeat(2,1fr)!important;grid-template-rows:none!important;gap:12px}
+.mosaic figure,.mosaic figure:first-child,.mosaic figure:last-child{grid-column:auto!important;grid-row:auto!important;aspect-ratio:1386/1135!important}
+.mosaic figure figcaption,.mosaic figure:first-child figcaption{font:700 .8rem var(--sans)!important;padding:24px 12px 9px!important}
+@media (max-width:900px){.cy-head .cy-ring{display:none}}
+@media (min-width:900px){.mosaic{grid-template-columns:repeat(4,1fr)!important}}
+
+/* v8: reserva solo con el formulario, centrado */
+.book-sec .bk-grid{grid-template-columns:1fr!important;max-width:680px;margin-inline:auto}
+
+/* v9: cierre de venta */
+.book-sec{background:var(--soft)!important;padding-block:72px}
+.close-card{display:grid;grid-template-columns:1fr 1.15fr;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -50px rgba(143,63,134,.55);border:1px solid var(--soft-2)}
+.close-photo{margin:0;position:relative;min-height:560px}
+.close-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 20%}
+.close-form{padding:44px 46px;display:flex;flex-direction:column;justify-content:center}
+.close-form .ttl{font:700 clamp(1.9rem,3vw,2.5rem)/1.1 var(--serif);color:var(--brand);margin:0 0 6px}
+.close-form .form{gap:14px;margin-top:14px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f-row>*{min-width:0}
+.close-form .fl{font:800 .8rem var(--sans);color:var(--deep);margin-bottom:7px}
+.close-form .opt{font-weight:400;color:var(--muted)}
+.close-form textarea{min-height:58px}
+.close-form .seg2 label{padding:7px 12px;font-size:.82rem}
+.btn.big{padding-block:16px;font-size:1.05rem;margin-top:4px}
+.close-form .small{margin-top:0}
+.inv{margin-top:22px;border-top:1px solid var(--soft-2);padding-top:16px}
+.inv summary{display:flex;justify-content:center;gap:6px;align-items:center;border:1.5px solid var(--soft-2);border-radius:40px;padding:12px 18px;font:800 .92rem var(--sans);color:var(--deep);transition:border-color .3s,background .3s}
+.inv summary:hover{border-color:var(--brand-2);background:var(--soft)}
+.inv summary span,.inv summary::after{color:var(--brand)!important}
+.price{padding-top:20px;text-align:left}
+.p-head{text-align:center;padding-bottom:16px}
+.price .amount{font:700 2.8rem/1 var(--serif);color:var(--brand)}
+.price .per{margin-top:4px}
+.pay-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pay-opt{border:1px solid var(--soft-2);border-radius:18px;padding:18px;background:var(--paper);display:flex;flex-direction:column;gap:10px}
+.pay-opt.zelle{margin:0;border-top:1px solid var(--soft-2)}
+.pay-k{font:800 .7rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--brand)}
+.pay-opt p{font-size:.9rem;color:var(--muted);margin:0;text-align:left}
+.pay-opt .small{text-align:left}
+.pay-opt .code{justify-content:flex-start;margin:0}
+.pay-opt img{width:120px;margin:4px 0 0;border-radius:10px}
+.z-form{margin-top:16px!important;border-top:1px dashed var(--soft-2);padding-top:16px}
+.f-row3{grid-template-columns:1fr 1fr auto;align-items:end}
+.f-pref{grid-template-columns:auto 1fr;gap:22px}
+.pay-opt .btn{justify-content:center;white-space:nowrap}
+.f-row3 .btn{padding-block:12px;white-space:nowrap}
+@media (max-width:900px){
+  .close-card{grid-template-columns:1fr}
+  .close-photo{min-height:0;aspect-ratio:3/2}
+  .close-form{padding:28px 22px 30px}
+}
+@media (max-width:560px){
+  .f-row,.pay-grid,.f-row3{grid-template-columns:1fr}
+}
+
+/* v10: estructura como Evolución — preguntas compactas + cierre en franja lavanda */
+.faq{padding-block:64px!important}
+.faq-grid{display:grid;gap:26px}
+@media (min-width:900px){.faq-grid{grid-template-columns:1fr 1.7fr;gap:60px;align-items:start}}
+.faq-intro{position:static!important}
+.faq-note{color:var(--muted);margin-top:12px;font-size:1rem}
+.faq-note a{color:var(--brand);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.faq-list{gap:0!important;border-top:1px solid var(--soft-2)}
+.faq details{background:none!important;border:0!important;border-bottom:1px solid var(--soft-2)!important;border-radius:0!important;box-shadow:none!important;transform:none!important;padding:0 4px!important}
+.faq summary{padding:17px 34px 17px 0!important;font:700 1.05rem var(--sans);color:var(--deep);position:relative}
+.faq summary .fq-n{display:none}
+.faq summary::after{content:"+"!important;position:absolute;right:4px;top:50%;transform:translateY(-50%)!important;border:0!important;width:auto!important;height:auto!important;font:400 1.5rem/1 var(--sans);color:var(--brand)}
+.faq details[open] summary::after{content:"–"!important}
+.faq details[open] summary{color:var(--brand)}
+.faq details p{padding:0 0 18px!important;margin:0}
+/* Cierre */
+.book-sec{background:linear-gradient(135deg,#7c3574,var(--brand) 55%,#a24f98)!important;padding-block:80px!important}
+.close-card{background:none!important;border:0!important;box-shadow:none!important;overflow:visible!important;gap:48px;align-items:stretch}
+.close-photo{border-radius:24px;overflow:hidden;min-height:560px;box-shadow:0 40px 70px -40px rgba(0,0,0,.55)}
+.close-form{background:#fff;border-radius:24px;box-shadow:0 40px 70px -40px rgba(0,0,0,.55)}
+@media (max-width:900px){.close-card{gap:22px}.close-photo{min-height:0}.book-sec{padding-block:48px!important}}
+
 </style>
 </head>
 <body class="no-js">
 <div class="readbar" id="readbar"></div>
 
-<!-- NAVEGACIÓN: logo a la derecha -->
+<!-- NAVEGACIÓN: logo siempre a la derecha -->
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="prog" href="#top" aria-label="IMPULSO, inicio">IMPUL<span>SO</span></a>
+    <a class="prog" href="#top" aria-label="IMPULSO">IMPUL<span>SO</span></a>
     <ul>
-      <li><a href="#ruta">Tu ruta</a></li>
-      <li><a href="#ciclo">El ciclo</a></li>
-      <li><a href="#metodo">El método</a></li>
-      <li><a href="#incluye">Qué incluye</a></li>
-      <li><a href="#coach">Tu coach</a></li>
-      <li><a href="#preguntas">Preguntas</a></li>
+      <li><a href="#que-es" data-en="What it is">Qué es</a></li>
+      <li><a href="#para-ti" data-en="Who it’s for">Para quién</a></li>
+      <li><a href="#metodo" data-en="How it works">Cómo funciona</a></li>
+      <li><a href="#llegas" data-en="Before &amp; after">Llegas y te vas</a></li>
+      <li><a href="#incluye" data-en="What’s included">Qué incluye</a></li>
+      <li><a href="#coach" data-en="Your coach">Tu coach</a></li>
+      <li><a href="#preguntas" data-en="FAQ">Preguntas</a></li>
     </ul>
     <div class="right">
-      <a class="btn mint sm" href="#agenda">Agenda tu cita</a>
-      <a class="brand" href="https://www.mindfulbymonica.com/" aria-label="Mindful Wellness, inicio"><img src="assets/logo-color.png" alt="Mindful Wellness" width="106" height="44"></a>
+      <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+      <a class="btn lav sm" href="#agenda" data-book><span data-en="Book">Reservar</span></a>
+      <a class="brand" href="https://www.mindfulbymonica.com/" aria-label="Mindful Wellness"><img src="assets/logo-color.png" alt="Mindful Wellness" width="106" height="44"></a>
     </div>
   </div>
+  <nav class="secnav" aria-label="Secciones">
+    <ol>
+      <li><a href="#que-es" data-en="What it is">Qué es</a></li>
+      <li><a href="#para-ti" data-en="Who it’s for">Para quién</a></li>
+      <li><a href="#metodo" data-en="How it works">Cómo funciona</a></li>
+      <li><a href="#llegas" data-en="Before &amp; after">Llegas y te vas</a></li>
+      <li><a href="#incluye" data-en="What’s included">Incluye</a></li>
+      <li><a href="#coach" data-en="Your coach">Tu coach</a></li>
+      <li><a href="#agenda" data-en="Book">Reservar</a></li>
+      <li><a href="#preguntas" data-en="FAQ">Preguntas</a></li>
+    </ol>
+  </nav>
 </header>
 
 <main>
-<!-- HERO -->
+<!-- 1. HERO -->
 <section class="hero" id="top">
-  <div class="hero-photo">
-    <img src="assets/hero-enfoque.jpg" alt="Mujer profesional organizando sus metas en notas frente a una ventana, enfocada y serena" width="1800" height="1800" fetchpriority="high">
-    <div class="chip"><b>“Sé que puedo. Hoy vuelvo a mi foco.”</b><small>Coaching individual · 5 semanas</small></div>
-  </div>
-  <div class="hero-txt">
-    <span class="flag"><i></i>Programa bandera · Coaching individual</span>
-    <p class="hook">Tienes el talento. Ya lo has logrado antes. Es momento de volver a tu foco.</p>
-    <h1>IMPULSO</h1>
-    <p class="promise">Coaching individual de 5 semanas para <b>redirigir tu energía</b>, enfocarte en las metas que de verdad importan y <b>retomar tu impulso</b> para seguir avanzando.</p>
-    <div class="actions">
-      <a class="btn mint pulse" href="#agenda">Agenda tu conversación gratuita <span class="arr">→</span></a>
-      <a class="btn ghost" href="#ciclo">¿Es para mí?</a>
-    </div>
-    <div class="facts">
-      <div><b>1:1</b><span>coaching individual con Mónica</span></div>
-      <div><b>5</b><span>sesiones de 60 minutos</span></div>
-      <div><b>1</b><span>workbook IMPULSO exclusivo</span></div>
-      <div><b>90</b><span>días de plan para sostenerlo</span></div>
+  <picture>
+    <source media="(max-width:700px)" srcset="assets/historia/01-descubre-800.webp">
+    <img class="hero-bg" src="assets/historia/01-descubre.webp" alt="Mujer sonriente frente a su mesa de trabajo, con arcilla y bocetos de cuencos." data-en-alt="A smiling woman at her worktable with clay and bowl sketches." width="1536" height="1024" fetchpriority="high" loading="eager">
+  </picture>
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <h1>IMPULSO</h1>
+      <p class="sub" data-en="5-week one-on-one mentoring · Focus and action">Mentoría individual de 5 semanas · Enfoque y acción</p>
+      <p class="tag" data-en="This time, I’m not starting from scratch.">Esta vez no empiezo de cero.</p>
+      <p class="promise" data-en="Turn that idea you keep putting off into something real — and keep moving with habits that actually stick.">Dale forma a esa idea que llevas tiempo posponiendo y avanza con hábitos que puedas sostener.</p>
+      <div class="actions">
+        <a class="btn lav" id="cta-hero" href="#agenda" data-book><span data-en="Book your mentoring">Reserva tu mentoría</span> <span class="arr">→</span></a>
+        <a class="btn ghost-d" href="#metodo"><span data-en="See how it works">Cómo funciona</span></a>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- RUTA: una dirección cada semana, visible desde el inicio -->
-<nav class="route" id="ruta" aria-label="Tu ruta de 5 semanas">
+<!-- 2. QUÉ ES -->
+<section class="what pad" id="que-es" style="padding-block:44px">
   <div class="wrap">
-    <div class="route-head"><b>Tu ruta · una dirección cada semana</b><span>Esto es lo que vas a vivir, semana a semana</span></div>
-    <ol>
-      <li><a href="#metodo" data-go="0"><small>Semana 1</small><strong>DESCUBRE</strong><em>¿Hacia dónde quiero ir?</em></a></li>
-      <li><a href="#metodo" data-go="1"><small>Semana 2</small><strong>COMPRENDE</strong><em>¿Qué me desvía del camino?</em></a></li>
-      <li><a href="#metodo" data-go="2"><small>Semana 3</small><strong>CONSTRUYE</strong><em>¿Qué hábitos me acercan a mi meta?</em></a></li>
-      <li><a href="#metodo" data-go="3"><small>Semana 4</small><strong>AVANZA</strong><em>¿Qué acción valiente daré hoy?</em></a></li>
-      <li><a href="#metodo" data-go="4"><small>Semana 5</small><strong>SOSTÉN</strong><em>¿Cómo mantendré el rumbo?</em></a></li>
-    </ol>
+    <div class="what-grid">
+      <div class="reveal">
+        <span class="kicker" data-en="What it is">Qué es</span>
+        <h2 data-en="One-on-one mentoring to go &lt;em&gt;from idea to action&lt;/em&gt;">Una mentoría uno a uno para pasar <em>de la idea a la acción</em></h2>
+        <p class="lead" data-en="IMPULSO is five weeks of one-on-one support with Mónica Villalba. You pick one priority, focus on one direction each week, and walk away with your own system to keep going.">IMPULSO es un acompañamiento individual de cinco semanas con Mónica Villalba. Eliges una prioridad, trabajas una dirección cada semana y terminas con un sistema propio para seguir avanzando.</p>
+      </div>
+      <div class="qf reveal d1">
+        <div><b>1:1</b><span data-en="just you and Mónica">solo tú y Mónica</span></div>
+        <div><b>5</b><span data-en="60-minute sessions">sesiones de 60 minutos</span></div>
+        <div><b>ES · EN</b><span data-en="online or in person">virtual o en persona</span></div>
+        <div><b>90</b><span data-en="-day plan to keep it going">días de plan para sostenerlo</span></div>
+      </div>
+    </div>
+    <ol class="route-mini" aria-label="Las 5 semanas"><li><a href="#metodo" data-go="0"><small data-en="Week 1">Semana 1</small><strong data-en="DISCOVER">DESCUBRE</strong><em data-en="Where do I want to go?">¿Hacia dónde quiero ir?</em></a></li><li><a href="#metodo" data-go="1"><small data-en="Week 2">Semana 2</small><strong data-en="UNDERSTAND">COMPRENDE</strong><em data-en="What pulls me off track?">¿Qué me desvía del camino?</em></a></li><li><a href="#metodo" data-go="2"><small data-en="Week 3">Semana 3</small><strong data-en="BUILD">CONSTRUYE</strong><em data-en="Which habits get me closer?">¿Qué hábitos me acercan a mi meta?</em></a></li><li><a href="#metodo" data-go="3"><small data-en="Week 4">Semana 4</small><strong data-en="MOVE FORWARD">AVANZA</strong><em data-en="What brave step will I take today?">¿Qué acción valiente daré hoy?</em></a></li><li><a href="#metodo" data-go="4"><small data-en="Week 5">Semana 5</small><strong data-en="SUSTAIN">SOSTÉN</strong><em data-en="How will I stay on course?">¿Cómo mantendré el rumbo?</em></a></li></ol>
   </div>
-</nav>
+</section>
+
+<!-- 3. PARA QUIÉN ES -->
+<section class="fit pad" id="para-ti">
+  <div class="wrap fit-grid">
+    <div class="reveal">
+      <span class="kicker" data-en="Who it’s for">Para quién es</span>
+      <h2 data-en="You know what you want. &lt;em&gt;Now you want to keep the momentum.&lt;/em&gt;">Tienes una meta clara. <em>Ahora quieres sostener el impulso.</em></h2>
+      <p class="lead" data-en="Maybe it’s a project, a personal goal or a change you’ve been putting off for a while. You start out excited, but when motivation dips, the doubts creep in — what will people think, maybe you’re not ready yet. In five weeks you’ll focus on one priority, take real steps and build a system that keeps you moving.">Quizás tienes un proyecto, una meta personal o un cambio que llevas tiempo posponiendo. Empiezas con entusiasmo, pero cuando baja la motivación, aparecen las dudas, el miedo al qué dirán o la sensación de que todavía no estás lista. En cinco semanas trabajarás en una prioridad, darás pasos concretos y construirás un sistema para seguir avanzando.</p>
+      <ul class="pains">
+<li><b data-en="Fear of getting started">Miedo a empezar</b><span data-en="You take the first step, even before you feel ready.">Das el primer paso aunque todavía no te sientas lista.</span></li>
+<li><b data-en="Self-sabotage">Autosabotaje</b><span data-en="You spot the pattern before it stops you.">Reconoces el patrón que te frena antes de que te detenga.</span></li>
+<li><b data-en="Perfectionism">Perfeccionismo</b><span data-en="You move with what you’ve got — no waiting for the perfect moment.">Avanzas con lo que tienes, sin esperar el momento perfecto.</span></li>
+<li><b data-en="Losing steam">Inconstancia</b><span data-en="You build habits that hold up when motivation drops.">Creas hábitos que se sostienen cuando baja la motivación.</span></li>
+<li><b data-en="Confidence">Confianza</b><span data-en="You collect proof of everything you can already do.">Reúnes evidencia de todo lo que ya eres capaz de hacer.</span></li>
+<li><b data-en="Starting over (again)">Volver a empezar</b><span data-en="This time you build on what you have, not from zero.">Esta vez construyes sobre lo que ya tienes, no desde cero.</span></li>
+      </ul>
+    </div>
+    <div>
+      <div class="reveal"><span class="kicker" data-en="Check what feels true today">Marca lo que sientes hoy</span></div>
+      <div class="checks" id="checks">
+<button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5l3 3 7-7" fill="none" stroke="#0d2c10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span data-en="You want to start a business or have a project in mind">Quieres emprender o tienes un proyecto en mente</span></button>
+<button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5l3 3 7-7" fill="none" stroke="#0d2c10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span data-en="You want to trust yourself again">Quieres recuperar la confianza en ti</span></button>
+<button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5l3 3 7-7" fill="none" stroke="#0d2c10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span data-en="You have goals you’ve put on hold">Tienes metas que has dejado pendientes</span></button>
+<button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5l3 3 7-7" fill="none" stroke="#0d2c10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span data-en="You want to change habits and finally move forward">Quieres cambiar hábitos y por fin avanzar</span></button>
+<button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5l3 3 7-7" fill="none" stroke="#0d2c10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span data-en="You’re looking for clarity and purpose">Buscas claridad y propósito</span></button>
+<button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5l3 3 7-7" fill="none" stroke="#0d2c10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span data-en="You want to build the life you dream of">Deseas construir la vida que sueñas</span></button>
+      </div>
+      <p class="verdict" id="verdict" aria-live="polite"></p>
+      <a class="btn lav after" id="fit-cta" href="#agenda" data-book><span data-en="Yes, I want this">Sí, quiero mi mentoría</span> <span class="arr">→</span></a>
+      <p class="story" data-en="The photos follow a woman turning her love of pottery into a project of her own. Your goal might look different — a business idea, a personal goal or any change that matters to you. The path is the same.">En las imágenes acompañamos a una mujer que convierte su gusto por la cerámica en un proyecto propio. Tu meta puede ser otra: un emprendimiento, una meta personal o cualquier cambio importante para ti. El camino es el mismo.</p>
+    </div>
+  </div>
+</section>
 
 <!-- EL CICLO (interactivo) -->
 <section class="cycle pad" id="ciclo">
   <div class="wrap">
-    <div class="center reveal">
-      <span class="kicker">¿Te suena familiar?</span>
-      <h2>El ciclo que <em>te detiene</em></h2>
-      <p class="lead">Tienes la idea. Empiezas con fuerza. Aparece un obstáculo, haces una pausa… y la frustración te deja esperando “el momento perfecto”. Después vuelves a empezar desde cero. <b style="color:var(--deep)">Toca cada etapa y descubre dónde estás hoy.</b></p>
+    <div class="cy-head reveal">
+      <figure class="cy-photo"><img src="assets/historia/02-comprende-800.webp" alt="La misma mujer, pensativa, mirando un cuenco que está creando." data-en-alt="The same woman, thoughtful, looking at a bowl she’s making." loading="lazy"></figure>
+      <div class="cy-text">
+      <svg class="cy-ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="90" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.2" stroke-dasharray="3 6"/><circle cx="100" cy="10" r="5" fill="#fff"/></svg>
+      <svg class="cy-ring r2" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="90" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="1" stroke-dasharray="2 8"/><circle cx="190" cy="100" r="4" fill="#fff"/></svg>
+      <span class="kicker" data-en="Sound familiar?">¿Te suena familiar?</span>
+      <h2 data-en="The cycle that &lt;em&gt;holds you back&lt;/em&gt;">El ciclo que <em>te detiene</em></h2>
+      <p class="lead" data-en="You’ve got the idea. You start strong. Then something gets in the way, you hit pause… and frustration has you waiting for “the perfect moment.” Then you start over from zero. &lt;b&gt;Tap each stage and see where you are today.&lt;/b&gt;">Tienes la idea. Empiezas con fuerza. Aparece un obstáculo, haces una pausa… y la frustración te deja esperando “el momento perfecto”. Después vuelves a empezar desde cero. <b>Toca cada etapa y descubre dónde estás hoy.</b></p>
+      </div>
     </div>
     <div class="cy-grid">
-      <div class="loop reveal" id="loop" role="group" aria-label="Ciclo: ilusión, acción, obstáculo, pausa, frustración, nuevo intento">
+      <div class="loop reveal" id="loop" role="group" aria-label="Ciclo / Cycle">
         <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="37" fill="none" stroke="#d9a7d3" stroke-width=".7" stroke-dasharray="2 2"/></svg>
-        <button type="button" class="node on" data-k="0" style="left:50%;top:13%" aria-pressed="true">Ilusión</button>
-        <button type="button" class="node" data-k="1" style="left:83%;top:31%" aria-pressed="false">Acción</button>
-        <button type="button" class="node bad" data-k="2" style="left:83%;top:69%" aria-pressed="false">Obstáculo</button>
-        <button type="button" class="node bad" data-k="3" style="left:50%;top:88%" aria-pressed="false">Pausa</button>
-        <button type="button" class="node bad" data-k="4" style="left:17%;top:69%" aria-pressed="false">Frustración</button>
-        <button type="button" class="node" data-k="5" style="left:17%;top:31%" aria-pressed="false">Nuevo intento</button>
-        <div class="core">¿Cuántas veces has dado esta vuelta?</div>
+        <button type="button" class="node on" data-k="0" style="left:50%;top:13%" aria-pressed="true" data-en="Excitement">Ilusión</button>
+<button type="button" class="node" data-k="1" style="left:83%;top:31%" aria-pressed="false" data-en="Action">Acción</button>
+<button type="button" class="node bad" data-k="2" style="left:83%;top:69%" aria-pressed="false" data-en="Roadblock">Obstáculo</button>
+<button type="button" class="node bad" data-k="3" style="left:50%;top:88%" aria-pressed="false" data-en="Pause">Pausa</button>
+<button type="button" class="node bad" data-k="4" style="left:17%;top:69%" aria-pressed="false" data-en="Frustration">Frustración</button>
+<button type="button" class="node" data-k="5" style="left:17%;top:31%" aria-pressed="false" data-en="Starting over">Nuevo intento</button>
+        <div class="core" data-en="How many times have you gone around this loop?">¿Cuántas veces has dado esta vuelta?</div>
       </div>
-
       <article class="stage reveal d1" id="stage" aria-live="polite">
-        <div class="st-top"><span class="st-n" id="st-n">Etapa 1 de 6</span></div>
-        <h3 id="st-t">Ilusión</h3>
-        <p class="feel" id="st-f">Tienes una idea que te enciende: un negocio, un libro, una meta, un cambio. Esa chispa es tu mayor fortaleza, y es justo donde empieza todo.</p>
-        <div class="voice"><small>Lo que te dices</small><span id="st-v">“¡Esta vez sí lo voy a lograr!”</span></div>
-        <div class="with">
-          <small>Con IMPULSO</small>
-          <b id="st-w">Semana 1 · DESCUBRE</b>
-          <p id="st-p">Convertimos esa ilusión en una sola prioridad clara y en tu primer paso concreto, para que la energía no se disperse.</p>
-        </div>
+        <div class="st-top"><span class="st-n" id="st-n"></span></div>
+        <h3 id="st-t"></h3>
+        <p class="feel" id="st-f"></p>
+        <div class="voice"><small id="st-vl"></small><span id="st-v"></span></div>
+        <div class="with"><small id="st-wl"></small><b id="st-w"></b><p id="st-p"></p></div>
         <div class="st-cta">
-          <a class="btn lav" href="#agenda">Esto es para mí <span class="arr">→</span></a>
-          <a class="lk" href="#metodo" id="st-go" data-go="0">Ver esa semana →</a>
+          <a class="btn lav" href="#agenda" data-book><span data-en="This is for me">Esto es para mí</span> <span class="arr">→</span></a>
+          <a class="lk" href="#metodo" id="st-go" data-go="0"></a>
         </div>
       </article>
     </div>
     <div class="breaker reveal">
-      <p>No te falta talento ni ganas. <b>Te falta un sistema que te sostenga cuando la motivación baja.</b> Eso es IMPULSO.</p>
-      <a class="btn mint" href="#agenda">Quiero mi conversación gratuita <span class="arr">→</span></a>
+      <p data-en="You’re not short on talent or drive. &lt;b&gt;What’s missing is a system that holds you up when motivation dips.&lt;/b&gt; That’s IMPULSO.">No te falta talento ni ganas. <b>Te falta un sistema que te sostenga cuando la motivación baja.</b> Eso es IMPULSO.</p>
+      <a class="btn light" href="#agenda" data-book><span data-en="I want my free call">Quiero mi conversación gratuita</span> <span class="arr">→</span></a>
     </div>
   </div>
 </section>
 
-<!-- EL MÉTODO -->
+<!-- 4. CÓMO FUNCIONA: EL MÉTODO (brújula + historia semana a semana) -->
 <section class="method pad" id="metodo">
   <div class="wrap">
     <div class="center reveal">
-      <span class="kicker">El método · tu brújula de 5 semanas</span>
-      <h2>Una dirección <em>cada semana</em></h2>
-      <p class="lead">IMPULSO no es empezar con mucha energía. Es aprender a mantener el rumbo, incluso cuando la motivación cambia. Elige una semana y mira lo que vas a trabajar.</p>
+      <span class="kicker" data-en="The method · your 5-week compass">El método · tu brújula de 5 semanas</span>
+      <h2 data-en="One direction &lt;em&gt;each week&lt;/em&gt;">Una dirección <em>cada semana</em></h2>
+      <p class="lead" data-en="IMPULSO isn’t about starting with a burst of energy. It’s about staying on course, even when motivation comes and goes. Pick a week and see what you’ll work on.">IMPULSO no es empezar con mucha energía. Es aprender a mantener el rumbo, incluso cuando la motivación cambia. Elige una semana y mira lo que vas a trabajar.</p>
     </div>
-
-    <div class="tabs" role="tablist" aria-label="Semanas del programa">
-      <button type="button" class="tab" role="tab" id="tab-0" aria-controls="step-0" aria-selected="true" data-i="0"><small>Semana 1</small><b>DESCUBRE</b></button>
-      <button type="button" class="tab" role="tab" id="tab-1" aria-controls="step-1" aria-selected="false" data-i="1" tabindex="-1"><small>Semana 2</small><b>COMPRENDE</b></button>
-      <button type="button" class="tab" role="tab" id="tab-2" aria-controls="step-2" aria-selected="false" data-i="2" tabindex="-1"><small>Semana 3</small><b>CONSTRUYE</b></button>
-      <button type="button" class="tab" role="tab" id="tab-3" aria-controls="step-3" aria-selected="false" data-i="3" tabindex="-1"><small>Semana 4</small><b>AVANZA</b></button>
-      <button type="button" class="tab" role="tab" id="tab-4" aria-controls="step-4" aria-selected="false" data-i="4" tabindex="-1"><small>Semana 5</small><b>SOSTÉN</b></button>
-    </div>
-
+    <div class="tabs" role="tablist" aria-label="Semanas"><button type="button" class="tab" role="tab" id="tab-0" aria-controls="step-0" aria-selected="true" data-i="0"><small data-en="Week 1">Semana 1</small><b data-en="DISCOVER">DESCUBRE</b></button><button type="button" class="tab" role="tab" id="tab-1" aria-controls="step-1" aria-selected="false" data-i="1" tabindex="-1"><small data-en="Week 2">Semana 2</small><b data-en="UNDERSTAND">COMPRENDE</b></button><button type="button" class="tab" role="tab" id="tab-2" aria-controls="step-2" aria-selected="false" data-i="2" tabindex="-1"><small data-en="Week 3">Semana 3</small><b data-en="BUILD">CONSTRUYE</b></button><button type="button" class="tab" role="tab" id="tab-3" aria-controls="step-3" aria-selected="false" data-i="3" tabindex="-1"><small data-en="Week 4">Semana 4</small><b data-en="MOVE FORWARD">AVANZA</b></button><button type="button" class="tab" role="tab" id="tab-4" aria-controls="step-4" aria-selected="false" data-i="4" tabindex="-1"><small data-en="Week 5">Semana 5</small><b data-en="SUSTAIN">SOSTÉN</b></button></div>
     <div class="m-grid">
-      <div class="compass-box" aria-hidden="true">
-        <svg class="compass" viewBox="0 0 200 200">
-          <circle cx="100" cy="100" r="96" fill="#2a1230" stroke="#b256a7" stroke-width="2"/>
-          <circle cx="100" cy="100" r="80" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1"/>
-          <g stroke="rgba(255,255,255,.25)" stroke-width="1.4">
-            <line x1="100" y1="22" x2="100" y2="32"/><line x1="100" y1="168" x2="100" y2="178"/>
-            <line x1="22" y1="100" x2="32" y2="100"/><line x1="168" y1="100" x2="178" y2="100"/>
-          </g>
-          <text class="lbl" data-i="0" x="100" y="48" text-anchor="middle">DESCUBRE</text>
-          <text class="lbl" data-i="1" x="150" y="84" text-anchor="middle">COMPRENDE</text>
-          <text class="lbl" data-i="2" x="134" y="146" text-anchor="middle">CONSTRUYE</text>
-          <text class="lbl" data-i="3" x="66" y="146" text-anchor="middle">AVANZA</text>
-          <text class="lbl" data-i="4" x="50" y="84" text-anchor="middle">SOSTÉN</text>
-          <g class="needle" id="needle">
-            <polygon points="100,34 108,100 100,106 92,100" fill="#75d375"/>
-            <polygon points="100,166 108,100 100,94 92,100" fill="#d9a7d3"/>
-          </g>
-          <circle cx="100" cy="100" r="7" fill="#fff" stroke="#2a1230" stroke-width="2"/>
-        </svg>
-        <div class="now"><small id="now-w">Semana 1</small><b id="now-d">DESCUBRE</b><span id="now-q">¿Hacia dónde quiero ir?</span></div>
+      <div class="m-visual">
+        <figure class="m-fig on" data-i="0"><img src="assets/historia/01-descubre.webp" srcset="assets/historia/01-descubre-800.webp 800w, assets/historia/01-descubre.webp 1536w" sizes="(max-width:900px) 100vw, 620px" alt="Mujer eligiendo el boceto de un cuenco entre tres diseños." data-en-alt="A woman choosing one bowl sketch out of three designs." width="1536" height="1024" loading="eager"></figure><figure class="m-fig" data-i="1"><img src="assets/historia/02-comprende.webp" srcset="assets/historia/02-comprende-800.webp 800w, assets/historia/02-comprende.webp 1536w" sizes="(max-width:900px) 100vw, 620px" alt="Mujer observando el borde irregular de un cuenco que dejó sin terminar." data-en-alt="A woman looking at the uneven rim of a bowl she left unfinished." width="1536" height="1024" loading="lazy"></figure><figure class="m-fig" data-i="2"><img src="assets/historia/03-construye.webp" srcset="assets/historia/03-construye-800.webp 800w, assets/historia/03-construye.webp 1536w" sizes="(max-width:900px) 100vw, 620px" alt="Mujer moldeando un cuenco de arcilla con un temporizador al lado." data-en-alt="A woman shaping a clay bowl with a timer next to her." width="1536" height="1024" loading="lazy"></figure><figure class="m-fig" data-i="3"><img src="assets/historia/04-avanza.webp" srcset="assets/historia/04-avanza-800.webp 800w, assets/historia/04-avanza.webp 1536w" sizes="(max-width:900px) 100vw, 620px" alt="Mujer mostrando su cuenco de cerámica a una visitante en un mercado local." data-en-alt="A woman showing her ceramic bowl to a visitor at a local market." width="1536" height="1024" loading="lazy"></figure><figure class="m-fig" data-i="4"><img src="assets/historia/05-sosten.webp" srcset="assets/historia/05-sosten-800.webp 800w, assets/historia/05-sosten.webp 1536w" sizes="(max-width:900px) 100vw, 620px" alt="Mujer anotando sus próximos pasos en una agenda junto a sus cuencos terminados." data-en-alt="A woman writing her next steps in a planner next to her finished bowls." width="1536" height="1024" loading="lazy"></figure>
+        <div class="compass-badge" aria-hidden="true"><svg class="compass" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="#fff" stroke="#d9a7d3" stroke-width="3"/><circle cx="100" cy="100" r="80" fill="none" stroke="#efdcec" stroke-width="2"/>
+<text class="lbl" data-i="0" x="100" y="46" text-anchor="middle">1</text><text class="lbl" data-i="1" x="158" y="88" text-anchor="middle">2</text><text class="lbl" data-i="2" x="136" y="156" text-anchor="middle">3</text><text class="lbl" data-i="3" x="64" y="156" text-anchor="middle">4</text><text class="lbl" data-i="4" x="42" y="88" text-anchor="middle">5</text>
+<g class="needle" id="needle"><polygon points="100,34 109,100 100,107 91,100" fill="#b256a7"/><polygon points="100,166 109,100 100,93 91,100" fill="#75d375"/></g><circle cx="100" cy="100" r="8" fill="#fff" stroke="#b256a7" stroke-width="3"/></svg></div>
       </div>
-
       <div class="steps">
-        <article class="step" id="step-0" role="tabpanel" aria-labelledby="tab-0" data-i="0" data-n="01" data-q="¿Hacia dónde quiero ir?">
-          <span class="wk">Semana 1</span>
-          <div class="dir">DESCUBRE</div>
-          <p class="q">¿Hacia dónde quiero ir?</p>
-          <p>Hacemos tu radiografía de vida, reconocemos tus fortalezas y eliges una sola prioridad para estas cinco semanas.</p>
+        <article class="step show" id="step-0" role="tabpanel" aria-labelledby="tab-0" data-i="0" data-n="01">
+          <span class="wk" data-en="Week 1">Semana 1</span>
+          <div class="dir" data-en="DISCOVER">DESCUBRE</div>
+          <p class="q" data-en="Where do I want to go?">¿Hacia dónde quiero ir?</p>
+          <p data-en="We take an honest look at your life, name your strengths and you pick one single priority for these five weeks.">Hacemos tu radiografía de vida, reconocemos tus fortalezas y eliges una sola prioridad para estas cinco semanas.</p>
           <div class="tools">
-            <div class="t"><b>Herramienta</b><span>Mi Brújula de IMPULSO y el Diario de Impulso.</span></div>
-            <div class="t out"><b>Te llevas</b><span>tu prioridad clara y tu primer paso concreto.</span></div>
+            <div class="t"><b data-en="Tool">Herramienta</b><span data-en="Your IMPULSO Compass and Momentum Journal.">Mi Brújula de IMPULSO y el Diario de Impulso.</span></div>
+            <div class="t out"><b data-en="You leave with">Te llevas</b><span data-en="a clear priority and a concrete first step.">tu prioridad clara y tu primer paso concreto.</span></div>
           </div>
         </article>
-        <article class="step" id="step-1" role="tabpanel" aria-labelledby="tab-1" data-i="1" data-n="02" data-q="¿Qué me desvía del camino?">
-          <span class="wk">Semana 2</span>
-          <div class="dir">COMPRENDE</div>
-          <p class="q">¿Qué me desvía del camino?</p>
-          <p>Descubrimos el patrón que rompe tu impulso: qué pasa, qué piensas y qué sientes justo antes de soltar.</p>
+        <article class="step" id="step-1" role="tabpanel" aria-labelledby="tab-1" data-i="1" data-n="02" hidden>
+          <span class="wk" data-en="Week 2">Semana 2</span>
+          <div class="dir" data-en="UNDERSTAND">COMPRENDE</div>
+          <p class="q" data-en="What pulls me off track?">¿Qué me desvía del camino?</p>
+          <p data-en="We uncover the pattern that breaks your momentum — what happens, what you think and what you feel right before you let go.">Descubrimos el patrón que rompe tu impulso: qué pasa, qué piensas y qué sientes justo antes de soltar.</p>
           <div class="tools">
-            <div class="t"><b>Herramienta</b><span>El ciclo de la inconstancia y tu registro semanal.</span></div>
-            <div class="t out"><b>Te llevas</b><span>conciencia de tu patrón y cómo reconocerlo a tiempo.</span></div>
+            <div class="t"><b data-en="Tool">Herramienta</b><span data-en="The inconsistency cycle and your weekly check-in.">El ciclo de la inconstancia y tu registro semanal.</span></div>
+            <div class="t out"><b data-en="You leave with">Te llevas</b><span data-en="awareness of your pattern and how to catch it in time.">conciencia de tu patrón y cómo reconocerlo a tiempo.</span></div>
           </div>
         </article>
-        <article class="step" id="step-2" role="tabpanel" aria-labelledby="tab-2" data-i="2" data-n="03" data-q="¿Qué hábitos me acercan a mi meta?">
-          <span class="wk">Semana 3</span>
-          <div class="dir">CONSTRUYE</div>
-          <p class="q">¿Qué hábitos me acercan a mi meta?</p>
-          <p>Le damos forma concreta a tu proyecto y creamos hábitos que no dependen de la motivación.</p>
+        <article class="step" id="step-2" role="tabpanel" aria-labelledby="tab-2" data-i="2" data-n="03" hidden>
+          <span class="wk" data-en="Week 3">Semana 3</span>
+          <div class="dir" data-en="BUILD">CONSTRUYE</div>
+          <p class="q" data-en="Which habits get me closer?">¿Qué hábitos me acercan a mi meta?</p>
+          <p data-en="We give your project real shape and build habits that don’t depend on motivation.">Le damos forma concreta a tu proyecto y creamos hábitos que no dependen de la motivación.</p>
           <div class="tools">
-            <div class="t"><b>Herramienta</b><span>La regla de los 20 minutos, todos los días.</span></div>
-            <div class="t out"><b>Te llevas</b><span>el objetivo final de tu proyecto y un hábito diario.</span></div>
+            <div class="t"><b data-en="Tool">Herramienta</b><span data-en="The 20-minute rule, every single day.">La regla de los 20 minutos, todos los días.</span></div>
+            <div class="t out"><b data-en="You leave with">Te llevas</b><span data-en="your project’s end goal and a daily habit.">el objetivo final de tu proyecto y un hábito diario.</span></div>
           </div>
         </article>
-        <article class="step" id="step-3" role="tabpanel" aria-labelledby="tab-3" data-i="3" data-n="04" data-q="¿Qué acción valiente daré hoy?">
-          <span class="wk">Semana 4</span>
-          <div class="dir">AVANZA</div>
-          <p class="q">¿Qué acción valiente daré hoy?</p>
-          <p>Actúas sin esperar sentirte lista. Reunimos la evidencia de todo lo que ya eres capaz de lograr.</p>
+        <article class="step" id="step-3" role="tabpanel" aria-labelledby="tab-3" data-i="3" data-n="04" hidden>
+          <span class="wk" data-en="Week 4">Semana 4</span>
+          <div class="dir" data-en="MOVE FORWARD">AVANZA</div>
+          <p class="q" data-en="What brave step will I take today?">¿Qué acción valiente daré hoy?</p>
+          <p data-en="You act without waiting to feel ready. We gather proof of everything you’re already capable of.">Actúas sin esperar sentirte lista. Reunimos la evidencia de todo lo que ya eres capaz de lograr.</p>
           <div class="tools">
-            <div class="t"><b>Herramienta</b><span>Tus listas de logros, fortalezas y recursos.</span></div>
-            <div class="t out"><b>Te llevas</b><span>acciones valientes hechas y avances reales.</span></div>
+            <div class="t"><b data-en="Tool">Herramienta</b><span data-en="Your lists of wins, strengths and resources.">Tus listas de logros, fortalezas y recursos.</span></div>
+            <div class="t out"><b data-en="You leave with">Te llevas</b><span data-en="brave steps taken and real progress.">acciones valientes hechas y avances reales.</span></div>
           </div>
         </article>
-        <article class="step" id="step-4" role="tabpanel" aria-labelledby="tab-4" data-i="4" data-n="05" data-q="¿Cómo mantendré el rumbo?">
-          <span class="wk">Semana 5</span>
-          <div class="dir">SOSTÉN</div>
-          <p class="q">¿Cómo mantendré el rumbo cuando termine el programa?</p>
-          <p>La mentoría termina, pero tu proceso continúa. Creamos el sistema que te sostiene cuando ya no tengas acompañamiento.</p>
+        <article class="step" id="step-4" role="tabpanel" aria-labelledby="tab-4" data-i="4" data-n="05" hidden>
+          <span class="wk" data-en="Week 5">Semana 5</span>
+          <div class="dir" data-en="SUSTAIN">SOSTÉN</div>
+          <p class="q" data-en="How will I stay on course once the program ends?">¿Cómo mantendré el rumbo cuando termine el programa?</p>
+          <p data-en="The mentoring ends, but your process keeps going. We build the system that holds you up once you’re on your own.">La mentoría termina, pero tu proceso continúa. Creamos el sistema que te sostiene cuando ya no tengas acompañamiento.</p>
           <div class="tools">
-            <div class="t"><b>Herramienta</b><span>Plan de 90 días: metas, hábitos, revisión semanal y celebraciones.</span></div>
-            <div class="t out"><b>Te llevas</b><span>tu propio sistema para mantener el impulso.</span></div>
+            <div class="t"><b data-en="Tool">Herramienta</b><span data-en="A 90-day plan: goals, habits, a weekly check-in and celebrations.">Plan de 90 días: metas, hábitos, revisión semanal y celebraciones.</span></div>
+            <div class="t out"><b data-en="You leave with">Te llevas</b><span data-en="your own system to keep the momentum going.">tu propio sistema para mantener el impulso.</span></div>
           </div>
         </article>
-        <div class="step-nav" id="step-nav" hidden style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px">
-          <button type="button" class="btn ghost sm" id="next-week">Siguiente semana →</button>
-          <a class="btn mint sm" href="#agenda">Quiero vivir estas 5 semanas</a>
+        <div class="step-nav" id="step-nav" hidden>
+          <button type="button" class="btn ghost-d sm" id="next-week" data-en="Next week →">Siguiente semana →</button>
+          <a class="btn lav sm" href="#agenda" data-book data-en="I want these 5 weeks">Quiero vivir estas 5 semanas</a>
         </div>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ES PARA TI -->
-<section class="fit pad" id="para-ti">
-  <div class="wrap fit-grid">
-    <figure class="fit-photo reveal">
-      <img src="assets/sonrisa.jpg" alt="Mujer sonriendo con seguridad" loading="lazy" width="1400" height="966">
-      <figcaption class="tag">Este espacio es para ti, tal como eres hoy.</figcaption>
-    </figure>
-    <div>
-      <div class="reveal">
-        <span class="kicker">IMPULSO es para ti si…</span>
-        <h2>Marca lo que <em>sientes hoy</em></h2>
-      </div>
-      <div class="checks" id="checks">
-        <button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5l3 3 7-7" fill="none" stroke="#0d2c10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Quieres emprender o tienes un proyecto en mente</button>
-        <button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5l3 3 7-7" fill="none" stroke="#0d2c10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Quieres recuperar la confianza en ti</button>
-        <button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5l3 3 7-7" fill="none" stroke="#0d2c10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Tienes metas que has dejado pendientes</button>
-        <button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5l3 3 7-7" fill="none" stroke="#0d2c10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Quieres cambiar hábitos y por fin avanzar</button>
-        <button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5l3 3 7-7" fill="none" stroke="#0d2c10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Buscas claridad y propósito</button>
-        <button type="button" class="check" aria-pressed="false"><span class="box"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5l3 3 7-7" fill="none" stroke="#0d2c10" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Deseas construir la vida que sueñas</button>
-      </div>
-      <p class="verdict" id="verdict" aria-live="polite">Toca las frases con las que te identificas.</p>
-      <a class="btn lav after" id="fit-cta" href="#agenda">Sí, quiero mi cita con Mónica <span class="arr">→</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- IMAGÍNATE -->
-<section class="vision pad">
-  <div class="wrap">
-    <div class="center reveal">
-      <span class="kicker">Cierra los ojos un momento</span>
-      <h2>Imagínate dentro de <em>5 semanas</em></h2>
-    </div>
-    <div class="v-grid">
-      <article class="v-card reveal">
-        <img src="assets/confianza.jpg" alt="Mujer profesional sonriendo con seguridad" loading="lazy" style="object-position:center 20%">
-        <div><small>Confianza</small><h3>Das el paso sin esperar sentirte lista.</h3></div>
-      </article>
-      <article class="v-card reveal d1">
-        <img src="assets/proyecto.jpg" alt="Emprendedora en su propio espacio de trabajo" loading="lazy" style="object-position:center 25%">
-        <div><small>Tu proyecto</small><h3>Ya tiene avances que puedes ver y contar.</h3></div>
-      </article>
-      <article class="v-card reveal d2">
-        <img src="assets/seguridad.jpg" alt="Mujer profesional de pie, segura y sonriente" loading="lazy" style="object-position:70% center">
-        <div><small>Rumbo</small><h3>Sabes hacia dónde vas, y cómo sostenerlo.</h3></div>
-      </article>
-    </div>
-    <ul class="res">
-      <li><span class="n">1</span><div><b>Claridad sobre tu prioridad</b><span>Sabes en qué poner tu energía y en qué no.</span></div></li>
-      <li><span class="n">2</span><div><b>Un plan de acción realista</b><span>Pasos concretos, con tiempo y medida.</span></div></li>
-      <li><span class="n">3</span><div><b>Hábitos que no dependen del ánimo</b><span>Avanzas aunque no tengas ganas.</span></div></li>
-      <li><span class="n">4</span><div><b>Más confianza para actuar</b><span>Te reconoces capaz, con evidencia en la mano.</span></div></li>
-      <li><span class="n">5</span><div><b>Un proyecto con avances concretos</b><span>Resultados que puedes ver y compartir.</span></div></li>
-      <li><span class="n">6</span><div><b>Herramientas para seguir sola</b><span>Mantienes el impulso sin depender de nadie.</span></div></li>
+    <ul class="how3">
+      <li data-en="1 one-on-one session a week · 60 min">1 sesión individual por semana · 60 min</li>
+      <li data-en="Short exercises in your workbook">Ejercicios cortos en tu workbook</li>
+      <li data-en="Support between sessions">Acompañamiento entre sesiones</li>
     </ul>
   </div>
 </section>
 
-<!-- QUÉ INCLUYE -->
-<section class="incl pad" id="incluye">
-  <div class="wrap inc-grid">
-    <div class="book reveal">
-      <img src="assets/impulso.jpg" alt="Workbook IMPULSO: Confía contigo. Creo en ti. Avanza con propósito." loading="lazy">
-      <div class="stamp"><b>Tu workbook</b>Una página nueva cada semana</div>
+<!-- 5. CÓMO LLEGAS Y CÓMO TE VAS -->
+<section class="vision pad" id="llegas">
+  <div class="wrap">
+    <div class="arrive reveal">
+      <span class="kicker" data-en="Where you start">Cómo llegas</span>
+      <ul>
+<li><span data-en="An idea or goal that really matters to you.">Una idea o meta que te importa.</span></li>
+<li><span data-en="Talent and experience — you’ve pulled off hard things before.">Talento y experiencia: ya lo has logrado antes.</span></li>
+<li><span data-en="The drive to move forward, even if motivation comes and goes.">Ganas de avanzar, aunque la motivación vaya y venga.</span></li>
+<li><span data-en="A lot on your mind and not much time.">Muchas cosas en la cabeza y poco tiempo.</span></li>
+      </ul>
     </div>
-    <div>
+    <div class="center reveal" style="margin-top:44px">
+      <span class="kicker" data-en="Close your eyes for a moment">Cierra los ojos un momento</span>
+      <h2 data-en="Picture yourself &lt;em&gt;5 weeks from now&lt;/em&gt;">Imagínate dentro de <em>5 semanas</em></h2>
+    </div>
+    <div class="v-grid">
+      <article class="v-card reveal">
+        <img src="assets/historia/04-avanza-800.webp" alt="La misma mujer, segura, mostrando su cuenco a una visitante en un mercado." data-en-alt="The same woman, confident, showing her bowl to a visitor at a market." loading="lazy" style="object-position:38% 30%">
+        <div><small data-en="Confidence">Confianza</small><h3 data-en="You make your move without waiting to feel ready.">Das el paso sin esperar sentirte lista.</h3></div>
+      </article>
+      <article class="v-card reveal d1">
+        <img src="assets/historia/00-impulso-portada-800.webp" alt="La misma mujer en su taller, orgullosa de su trabajo." data-en-alt="The same woman in her studio, proud of her work." loading="lazy" style="object-position:58% 20%">
+        <div><small data-en="Your project">Tu proyecto</small><h3 data-en="It’s moving — and you can see it and share it.">Ya tiene avances que puedes ver y contar.</h3></div>
+      </article>
+      <article class="v-card reveal d2">
+        <img src="assets/historia/05-sosten-800.webp" alt="La misma mujer anotando sus próximos pasos en su agenda." data-en-alt="The same woman writing her next steps in her planner." loading="lazy" style="object-position:62% 30%">
+        <div><small data-en="Direction">Rumbo</small><h3 data-en="You know where you’re headed — and how to keep going.">Sabes hacia dónde vas, y cómo sostenerlo.</h3></div>
+      </article>
+    </div>
+    <p class="leave-k" data-en="Where you land:">Cómo te vas:</p>
+    <ul class="res">
+<li><span class="n">1</span><div><b data-en="Clarity on your priority">Claridad sobre tu prioridad</b><span data-en="You know where to put your energy — and where not to.">Sabes en qué poner tu energía y en qué no.</span></div></li>
+<li><span class="n">2</span><div><b data-en="A realistic action plan">Un plan de acción realista</b><span data-en="Concrete steps, with timing you can actually keep.">Pasos concretos, con tiempo y medida.</span></div></li>
+<li><span class="n">3</span><div><b data-en="Habits that don’t depend on your mood">Hábitos que no dependen del ánimo</b><span data-en="You keep going, even on the days you don’t feel like it.">Avanzas aunque no tengas ganas.</span></div></li>
+<li><span class="n">4</span><div><b data-en="More confidence to act">Más confianza para actuar</b><span data-en="You know you can — and you’ve got the proof.">Te reconoces capaz, con evidencia en la mano.</span></div></li>
+<li><span class="n">5</span><div><b data-en="Real progress on your project">Un proyecto con avances concretos</b><span data-en="Results you can see and share.">Resultados que puedes ver y compartir.</span></div></li>
+<li><span class="n">6</span><div><b data-en="Tools to keep going on your own">Herramientas para seguir sola</b><span data-en="You keep the momentum without depending on anyone.">Mantienes el impulso sin depender de nadie.</span></div></li>
+    </ul>
+    <div class="center" style="margin-top:26px"><a class="btn lav" id="cta-cierre" href="#agenda" data-book><span data-en="Book your mentoring">Reserva tu mentoría</span> <span class="arr">→</span></a></div>
+  </div>
+</section>
+
+<!-- 6. QUÉ INCLUYE -->
+<section class="incl pad" id="incluye" style="background:var(--paper)">
+  <div class="wrap inc-grid">
+    <figure class="wb-img reveal">
+      <img src="assets/diario-crecimiento.webp" alt="Mi Diario de Crecimiento: un espacio para escucharme, comprenderme y avanzar con intención." data-en-alt="My Growth Journal: a space to listen to myself, understand myself and move forward with intention." width="900" height="1125" loading="lazy">
+      <figcaption class="stamp" data-en="&lt;b&gt;Your workbook&lt;/b&gt;A new page every week"><b>Tu workbook</b>Una página nueva cada semana</figcaption>
+    </figure>
+        <div>
       <div class="reveal">
-        <span class="kicker">Qué incluye</span>
-        <h2>Todo para que <em>no vuelvas a soltar</em></h2>
+        <span class="kicker" data-en="What’s included">Qué incluye</span>
+        <h2 data-en="Everything you need &lt;em&gt;to keep it going&lt;/em&gt;">Todo lo que necesitas <em>para sostenerlo</em></h2>
       </div>
-      <div class="inc reveal d1">
-        <div><b>5 sesiones individuales</b><span>Una por semana, de 60 minutos, uno a uno, enfocadas en ti y en tu proyecto.</span></div>
-        <div><b>Workbook IMPULSO exclusivo</b><span>Recibes las páginas de cada semana para avanzar sin abrumarte.</span></div>
-        <div><b>Ejercicios prácticos y reflexiones</b><span>Tu Diario de Impulso y tareas pensadas para hacerse, no para quedarse en papel.</span></div>
-        <div><b>Herramientas de transformación</b><span>La brújula, el ciclo de la inconstancia y la regla de los 20 minutos.</span></div>
-        <div><b>Seguimiento personalizado</b><span>Acompañamiento entre sesiones para que no pierdas el rumbo.</span></div>
-        <div><b>Tu plan de 90 días</b><span>Para que el impulso siga mucho después del programa.</span></div>
-      </div>
+      <ul class="inc-list reveal d1">
+<li data-en="Five one-on-one sessions, 60 minutes each.">Cinco sesiones individuales de 60 minutos.</li>
+<li data-en="The IMPULSO workbook, with a new page every week.">Workbook IMPULSO, con una página nueva cada semana.</li>
+<li data-en="Your Momentum Journal (Diario de Impulso).">Diario de Impulso.</li>
+<li data-en="Support between sessions.">Acompañamiento entre sesiones.</li>
+<li data-en="A 90-day plan.">Plan de 90 días.</li>
+<li data-en="The Mujeres con Propósito community.">Comunidad Mujeres con Propósito.</li>
+      </ul>
     </div>
   </div>
 </section>
 
 <!-- FRASE -->
-<section class="reframe">
-  <div class="wrap reveal">
-    <blockquote>No buscamos que nunca te detengas.<br>Construimos a <b>la mujer que cumple</b> lo que se promete, incluso cuando la motivación baja.</blockquote>
-    <p class="by">Mónica Villalba</p>
+<section class="quote-band">
+  <div class="wrap qb reveal">
+    <span class="qb-mark" aria-hidden="true">“</span>
+    <blockquote data-en="We’re not aiming for you to never stop.&lt;br&gt;We’re building &lt;b&gt;the woman who keeps her word to herself&lt;/b&gt; — even when motivation dips.">No buscamos que nunca te detengas.<br>Construimos a <b>la mujer que cumple</b> lo que se promete, incluso cuando la motivación baja.</blockquote>
+    <div class="qb-by"><span><b>Mónica Villalba</b><small data-en="Your IMPULSO coach">Tu coach de IMPULSO</small></span></div>
   </div>
 </section>
 
-<!-- COACH + COMUNIDAD -->
+<!-- 7. TU COACH -->
 <section class="coach pad" id="coach">
   <div class="wrap">
     <div class="coach-grid">
       <div class="portrait reveal">
         <img src="assets/monica-retrato.jpg" alt="Mónica Villalba" loading="lazy">
-        <div class="sig">25+ años<small>acompañando personas</small></div>
+        <div class="sig" data-en="25+ years&lt;small&gt;walking alongside people&lt;/small&gt;">25+ años<small>acompañando personas</small></div>
       </div>
       <div class="reveal d1">
-        <span class="kicker">Conoce a tu coach</span>
-        <h3>Mónica Villalba</h3>
-        <div class="role">Coach de bienestar y crecimiento personal</div>
-        <p>Coach de Salud y Bienestar certificada en EE. UU., con más de 25 años acompañando a personas y comunidades en desarrollo humano, liderazgo y hábitos de transformación. Fundadora de Mindful Wellness y de la comunidad Mujeres con Propósito.</p>
-        <p>Mónica ha estado del otro lado: sabe lo que es empezar de nuevo, en otro país y en otro idioma. Por eso acompaña con calidez, con método y con la certeza de que todo es posible.</p>
-        <blockquote>“Mi propósito es ayudarte a creer en ti, descubrir tu camino y avanzar con confianza.”</blockquote>
+        <span class="kicker" data-en="Meet your coach">Conoce a tu coach</span>
+        <h2 class="coach-name">Mónica Villalba</h2>
+        <div class="role" data-en="Wellness &amp;amp; personal growth coach">Coach de bienestar y crecimiento personal</div>
+        <p data-en="Certified Health &amp;amp; Wellness Coach in the U.S. with 25+ years helping people and communities grow — in leadership, wellbeing and habits that change lives. Founder of Mindful Wellness and the Mujeres con Propósito community.">Coach de Salud y Bienestar certificada en EE. UU., con más de 25 años acompañando a personas y comunidades en desarrollo humano, liderazgo y hábitos de transformación. Fundadora de Mindful Wellness y de la comunidad Mujeres con Propósito.</p>
+        <p data-en="Mónica has been there: she knows what it’s like to start over in a new country and a new language. That’s why she coaches with warmth, with a clear method, and with the conviction that anything is possible.">Mónica ha estado del otro lado: sabe lo que es empezar de nuevo, en otro país y en otro idioma. Por eso acompaña con calidez, con método y con la certeza de que todo es posible.</p>
+        <blockquote data-en="“My purpose is to help you believe in yourself, find your path and move forward with confidence.”">“Mi propósito es ayudarte a creer en ti, descubrir tu camino y avanzar con confianza.”</blockquote>
       </div>
     </div>
-
     <div class="comm reveal">
       <div class="comm-head">
-        <div><span class="kicker">La experiencia que te acompaña</span><h3>Más de 25 años <em>impulsando mujeres</em></h3></div>
-        <p>IMPULSO es un proceso individual: tus sesiones son solo tuyas, a tu ritmo y con total confidencialidad. Detrás está la experiencia de Mónica acompañando a mujeres en talleres, encuentros y comunidades como Mujeres con Propósito.</p>
+        <div><span class="kicker" data-en="The experience behind you">La experiencia que te acompaña</span><h3 data-en="25+ years &lt;em&gt;helping women move forward&lt;/em&gt;">Más de 25 años <em>impulsando mujeres</em></h3></div>
+        <p data-en="IMPULSO is a one-on-one process: your sessions are just for you, at your pace and fully confidential. Behind it is Mónica’s experience supporting women through workshops, gatherings and communities like Mujeres con Propósito.">IMPULSO es un proceso individual: tus sesiones son solo tuyas, a tu ritmo y con total confidencialidad. Detrás está la experiencia de Mónica acompañando a mujeres en talleres, encuentros y comunidades como Mujeres con Propósito.</p>
       </div>
       <div class="mosaic">
-        <figure><img src="assets/mujeres-proposito.jpg" alt="Comunidad Mujeres con Propósito" loading="lazy"><figcaption>Mujeres con Propósito</figcaption></figure>
-        <figure><img src="assets/jardin-encuentro.jpg" alt="Mónica guiando un encuentro de mujeres en El Jardín" loading="lazy"><figcaption>Encuentros en El Jardín</figcaption></figure>
-        <figure><img src="assets/taller.jpg" alt="Mónica dando un taller" loading="lazy"><figcaption>Talleres y capacitaciones</figcaption></figure>
-        <figure><img src="assets/logros.jpg" alt="Mónica celebrando logros con su equipo" loading="lazy" style="object-position:center 30%"><figcaption>Celebrando logros</figcaption></figure>
+        <figure><img src="assets/mujeres-proposito-grupo.jpg" style="object-position:center 68%" alt="Comunidad Mujeres con Propósito" data-en-alt="The Mujeres con Propósito community" loading="lazy"><figcaption>Mujeres con Propósito</figcaption></figure>
+        <figure><img src="assets/jardin-noche.jpg" style="object-position:center 50%" alt="Mujeres sonrientes con flores en El Jardín, de noche, bajo luces" data-en-alt="Smiling women holding flowers at El Jardín at night, under string lights" loading="lazy"><figcaption data-en="Gatherings at El Jardín">Encuentros en El Jardín</figcaption></figure>
+        <figure><img src="assets/taller.jpg" alt="Mónica dando un taller" data-en-alt="Mónica leading a workshop" loading="lazy"><figcaption data-en="Workshops &amp; trainings">Talleres y capacitaciones</figcaption></figure>
+        <figure><img src="assets/logros.jpg" alt="Mónica celebrando logros con su equipo" data-en-alt="Mónica celebrating wins with her team" loading="lazy" style="object-position:center 30%"><figcaption data-en="Celebrating wins">Celebrando logros</figcaption></figure>
       </div>
     </div>
   </div>
 </section>
 
-<!-- IMPULSO O EVOLUCIÓN (oculta mientras Evolución no esté lista: activar en config.js) -->
-<section class="which pad" id="evolucion-sec" hidden>
-  <div class="wrap">
-    <div class="center reveal">
-      <span class="kicker">¿Cuál es para ti?</span>
-      <h2>¿IMPULSO o <em>Evolución?</em></h2>
+<!-- 8. RESERVA -->
+<!-- PREGUNTAS -->
+<section class="faq pad" id="preguntas">
+  <div class="wrap faq-grid">
+    <div class="faq-intro reveal">
+      <span class="kicker" data-en="FAQ">Preguntas frecuentes</span>
+      <h2 data-en="Before you &lt;em&gt;start&lt;/em&gt;">Antes de <em>empezar</em></h2>
+      <p class="faq-note"><span data-en="Got another question?">¿Otra duda?</span> <a id="wa-faq" href="#" target="_blank" rel="noopener" data-en="Message us on WhatsApp">Escríbenos por WhatsApp</a> <span data-en="and we’ll answer you personally.">y te respondemos personalmente.</span></p>
     </div>
-    <div class="vs">
-      <div class="me reveal">
-        <h3>IMPULSO</h3><div class="len">5 semanas · enfoque y acción</div>
-        <p>Para cuando ya sabes qué quieres, pero te cuesta empezar o sostenerlo.</p>
-        <ul><li>Una prioridad, un plan y hábitos</li><li>Romper el ciclo de la inconstancia</li><li>Avances concretos en tu proyecto</li></ul>
-        <a href="#agenda" style="color:var(--mint)">Agenda tu cita →</a>
-      </div>
-      <div class="reveal d1">
-        <h3>EVOLUCIÓN</h3><div class="len">8 semanas · transformación completa</div>
-        <p>Para cuando quieres replantear tu vida: visión, propósito, liderazgo y estrategia.</p>
-        <ul><li>Visión, valores y metas de 90 días</li><li>Mentalidad, liderazgo y comunicación</li><li>Encuentros en El Jardín</li></ul>
-        <a id="link-evo" href="https://www.mindfulbymonica.com/evolucion/">Conoce Evolución →</a>
-      </div>
+    <div class="faq-list">
+<details><summary><span class="fq-n">01</span><span data-en="When can I start?">¿Cuándo puedo empezar?</span></summary><p data-en="We’re opening spots to start in January 2027. Since every mentoring process is one-on-one, spots are limited. Save yours and we’ll confirm the date of your first session.">Estamos abriendo los cupos para empezar en enero de 2027. Como cada mentoría es individual, los lugares son limitados. Reserva el tuyo y te confirmamos la fecha de tu primera sesión.</p></details>
+<details><summary><span class="fq-n">02</span><span data-en="Do I need to have a business?">¿Necesito tener un negocio?</span></summary><p data-en="Not at all. It can be a business, a book, a habit change or a goal you put on hold. What matters is picking one priority.">No. Puede ser un emprendimiento, un libro, un cambio de hábitos o una meta que dejaste pendiente. Lo importante es elegir una prioridad.</p></details>
+<details><summary><span class="fq-n">03</span><span data-en="What are the sessions like?">¿Cómo son las sesiones?</span></summary><p data-en="Five one-on-one sessions, 60 minutes each, once a week — just you and Mónica, online or in person. In between, you work in your workbook and get follow-up support.">Son 5 sesiones individuales de 60 minutos, una por semana, solo tú y Mónica, virtuales o en persona. Entre sesiones trabajas con tu workbook y tienes seguimiento.</p></details>
+<details><summary><span class="fq-n">04</span><span data-en="Is it in Spanish or English?">¿Es en español o en inglés?</span></summary><p data-en="Both. Sessions can be in Spanish or English — whatever feels most comfortable for you.">En los dos. Las sesiones pueden ser en español o en inglés, como te sientas más cómoda.</p></details>
+<details><summary><span class="fq-n">05</span><span data-en="What if I’ve tried before and gave up?">¿Y si ya lo he intentado antes y lo dejé?</span></summary><p data-en="That’s exactly what IMPULSO is for. In week 2 we figure out what breaks your momentum, and in week 5 you build a system to keep it going on your own.">Justamente para eso es IMPULSO. En la semana 2 descubrimos qué rompe tu impulso, y en la semana 5 creas el sistema para sostenerlo sin depender de nadie.</p></details>
+<details><summary><span class="fq-n">06</span><span data-en="What happens on the free call?">¿Qué pasa en la conversación gratuita?</span></summary><p data-en="It’s 20 minutes to get to know you, hear what you want to work on and see together if IMPULSO is the right fit. If it isn’t, I’ll point you toward what fits you best.">Son 20 minutos para conocerte, escuchar qué quieres retomar y ver juntas si IMPULSO es el camino. Si no lo es, te oriento hacia lo que más te conviene.</p></details>
+<details><summary><span class="fq-n">07</span><span data-en="What if I need to reschedule?">¿Qué pasa si necesito reprogramar?</span></summary><p data-en="Just give me at least 24 hours’ notice. Changes with less notice count as a used session, except for emergencies.">Avísame con al menos 24 horas. Los cambios con menos tiempo cuentan como sesión usada, salvo emergencias.</p></details>
+<details><summary><span class="fq-n">08</span><span data-en="Is this therapy?">¿Es terapia?</span></summary><p data-en="No. IMPULSO is action-focused mentoring and coaching. If something comes up that needs therapeutic care, I’ll help you find the right support.">No. IMPULSO es mentoría y coaching enfocado en la acción. Si aparece algo que necesita atención terapéutica, te ayudo a encontrar el apoyo adecuado.</p></details>
     </div>
   </div>
 </section>
-
-<!-- AGENDA TU CITA -->
 <section class="book-sec" id="agenda">
   <div class="wrap">
-    <div class="reveal">
-      <span class="kicker">¡Tu momento es ahora!</span>
-      <h2>Agenda tu <em>conversación gratuita</em></h2>
-      <p class="lead">20 minutos con Mónica para conocer tu proyecto y confirmar juntas que IMPULSO es lo que necesitas. Sin compromiso.</p>
-    </div>
-    <div class="bk-grid">
-      <ol class="how reveal">
-        <li><i>1</i><b>Deja tus datos</b><span>Toma menos de un minuto. Te escribimos por WhatsApp.</span></li>
-        <li><i>2</i><b>Conversamos 20 minutos</b><span>Virtual o en persona en Wallington, NJ. Hablamos de ti y de lo que quieres retomar.</span></li>
-        <li><i>3</i><b>Empiezas tu Semana 1</b><span>Si es para ti, reservamos tu lugar y recibes tu workbook IMPULSO.</span></li>
-      </ol>
-
-      <div class="card reveal d1">
-        <div class="ttl">Quiero mi cita con Mónica</div>
-        <span class="free">Conversación gratuita · 20 min</span>
+    <div class="close-card reveal">
+      <figure class="close-photo">
+        <img src="assets/historia/05-sosten-800.webp" alt="La misma mujer anotando sus próximos pasos en su agenda." data-en-alt="The same woman writing her next steps in her planner." loading="lazy">
+      </figure>
+      <div class="close-form">
+        <h2 class="ttl" data-en="Save your spot">Reserva tu lugar</h2>
+        <div id="cal-on" hidden>
+          <a class="btn lav full cal-btn" id="btn-cal" href="#" target="_blank" rel="noopener"><span data-en="See available times">Ver horarios disponibles</span> <span class="arr">→</span></a>
+          <div class="or" data-en="or leave your info">o déjanos tus datos</div>
+        </div>
         <form class="form" id="cita-form" autocomplete="on">
-          <label for="c-nombre">Tu nombre<input id="c-nombre" name="nombre" required autocomplete="name" placeholder="¿Cómo te llamas?"></label>
-          <label for="c-tel">Tu WhatsApp<input id="c-tel" name="telefono" type="tel" required autocomplete="tel" inputmode="tel" placeholder="(201) 000-0000"></label>
-          <label for="c-proy">¿Qué te gustaría retomar? <span style="font-weight:400;color:var(--muted)">(opcional)</span><textarea id="c-proy" name="proyecto" placeholder="Un negocio, una meta, un hábito…"></textarea></label>
-          <div class="fl" id="lbl-mod">¿Cómo prefieres?</div>
-          <div class="seg2" role="radiogroup" aria-labelledby="lbl-mod">
-            <input type="radio" name="modalidad" id="m1" value="Virtual" checked><label for="m1">Virtual</label>
-            <input type="radio" name="modalidad" id="m2" value="En persona"><label for="m2">En persona</label>
+          <div class="f-row">
+            <label for="c-nombre"><span data-en="Your name">Tu nombre</span><input id="c-nombre" name="nombre" required autocomplete="name" placeholder="¿Cómo te llamas?" data-en-ph="What’s your name?"></label>
+            <label for="c-tel"><span data-en="Your WhatsApp">Tu WhatsApp</span><input id="c-tel" name="telefono" type="tel" required autocomplete="tel" inputmode="tel" placeholder="(201) 000-0000"></label>
           </div>
-          <div class="fl" id="lbl-hor">¿Qué horario te queda mejor?</div>
-          <div class="seg2" role="radiogroup" aria-labelledby="lbl-hor">
-            <input type="radio" name="horario" id="h1" value="Mañana" checked><label for="h1">Mañana</label>
-            <input type="radio" name="horario" id="h2" value="Tarde"><label for="h2">Tarde</label>
-            <input type="radio" name="horario" id="h3" value="Noche"><label for="h3">Noche</label>
-            <input type="radio" name="horario" id="h4" value="Fin de semana"><label for="h4">Fin de semana</label>
+          <label for="c-proy"><span data-en="What would you like to work on? &lt;span class=&amp;quot;opt&amp;quot;&gt;(optional)&lt;/span&gt;">¿Qué te gustaría trabajar? <span class="opt">(opcional)</span></span><textarea id="c-proy" name="proyecto" rows="2" placeholder="Un negocio, una meta, un hábito…" data-en-ph="A business, a goal, a habit…"></textarea></label>
+          <div class="f-row f-pref">
+            <div>
+              <div class="fl" id="lbl-mod" data-en="How would you like to meet?">¿Cómo prefieres?</div>
+              <div class="seg2" role="radiogroup" aria-labelledby="lbl-mod">
+                <input type="radio" name="modalidad" id="m1" value="Virtual" checked><label for="m1" data-en="Online">Virtual</label>
+                <input type="radio" name="modalidad" id="m2" value="En persona"><label for="m2" data-en="In person">En persona</label>
+              </div>
+            </div>
+            <div>
+              <div class="fl" id="lbl-hor" data-en="Best time for you?">¿Qué horario prefieres?</div>
+              <div class="seg2" role="radiogroup" aria-labelledby="lbl-hor">
+                <input type="radio" name="horario" id="h1" value="Mañana" checked><label for="h1" data-en="Morning">Mañana</label>
+                <input type="radio" name="horario" id="h2" value="Tarde"><label for="h2" data-en="Afternoon">Tarde</label>
+                <input type="radio" name="horario" id="h3" value="Noche"><label for="h3" data-en="Evening">Noche</label>
+                <input type="radio" name="horario" id="h4" value="Fin de semana"><label for="h4" data-en="Weekend">Fin de semana</label>
+              </div>
+            </div>
           </div>
-          <button class="btn mint full" type="submit" style="margin-top:6px">Agendar mi cita por WhatsApp <span class="arr">→</span></button>
+          <button class="btn lav full big" type="submit"><span data-en="Save my spot">Reservar mi lugar</span> <span class="arr">→</span></button>
+          <p class="small" data-en="WhatsApp opens with your info ready, and we’ll confirm your spot.">Se abre WhatsApp con tus datos listos y te confirmamos tu lugar.</p>
         </form>
-        <p class="small">Al tocar el botón se abre WhatsApp con tus datos listos para enviar.</p>
-        <div class="alt-links"><a id="wa-direct" href="#" target="_blank" rel="noopener">Prefiero escribir directo</a><a href="mailto:info@mindfulbymonica.com?subject=Quiero%20mi%20cita%20para%20IMPULSO">info@mindfulbymonica.com</a></div>
 
         <!-- Inversión: solo aparece si hay precio en config.js, y solo se abre cuando la persona la pide -->
         <details class="inv" id="pay-on" hidden>
-          <summary>¿Ya decidiste? <span>Ver la inversión e inscribirme</span></summary>
+          <summary data-en="Ready to sign up? &lt;span&gt;See the investment&lt;/span&gt;">¿Ya decidiste? <span>Ver la inversión</span></summary>
           <div class="price">
-            <div class="amount js-precio"></div>
-            <div class="per">programa completo</div>
-            <div class="per" id="cuotas-line" hidden></div>
-            <div class="seg" id="seg" hidden style="margin-top:12px">
-              <button type="button" class="on" data-v="completo">Pago completo</button>
-              <button type="button" data-v="cuotas" id="btn-cuotas">Cuotas</button>
+            <div class="p-head">
+              <div class="amount js-precio"></div>
+              <div class="per" data-en="full program · 5 weeks">programa completo · 5 semanas</div>
+              <div class="per" id="cuotas-line" hidden></div>
+              <div class="seg" id="seg" hidden>
+                <button type="button" class="on" data-v="completo" data-en="Pay in full">Pago completo</button>
+                <button type="button" data-v="cuotas" id="btn-cuotas">Cuotas</button>
+              </div>
             </div>
-            <a class="btn deep full" id="btn-tarjeta" href="#" target="_blank" rel="noopener" style="margin-top:10px">Inscribirme · pagar con tarjeta</a>
-            <p class="small" id="tarjeta-note"></p>
-            <div class="zelle">
-              <p style="font-size:.94rem"><b>¿Prefieres Zelle?</b> Envía <b class="js-monto"></b> a <b class="js-zelle-nombre">Mindful Wellness &amp; Coaching LLC</b> al <b class="js-zelle-num">201-679-9969</b></p>
-              <img src="assets/zelle-qr.jpg" alt="Código QR de Zelle" loading="lazy">
-              <div class="code">En la nota escribe <b id="z-code">IMPULSO</b> <button type="button" id="z-copy">Copiar</button></div>
-              <form class="form" id="zelle-form" autocomplete="on">
-                <label for="z-nombre">Tu nombre<input id="z-nombre" name="nombre" required autocomplete="name"></label>
-                <label for="z-tel">Tu WhatsApp<input id="z-tel" name="telefono" type="tel" required autocomplete="tel" inputmode="tel"></label>
-                <button class="btn wa full" type="submit">Ya pagué · enviar comprobante</button>
-              </form>
+            <div class="pay-grid">
+              <div class="pay-opt">
+                <div class="pay-k" data-en="By card">Con tarjeta</div>
+                <a class="btn lav full" id="btn-tarjeta" href="#" target="_blank" rel="noopener"><span data-en="Pay by card">Pagar con tarjeta</span> <span class="arr">→</span></a>
+                <p class="small" id="tarjeta-note"></p>
+              </div>
+              <div class="pay-opt zelle">
+                <div class="pay-k" data-en="With Zelle">Con Zelle</div>
+                <p id="zelle-txt"></p>
+                <div class="code"><span data-en="Memo:">En la nota:</span> <b id="z-code">IMPULSO</b> <button type="button" id="z-copy" data-en="Copy">Copiar</button></div>
+                <img src="assets/zelle-qr.jpg" alt="Código QR de Zelle" data-en-alt="Zelle QR code" loading="lazy">
+              </div>
             </div>
+            <form class="form z-form" id="zelle-form" autocomplete="on">
+              <div class="fl" data-en="Paid with Zelle? Send us your receipt:">¿Ya pagaste por Zelle? Envíanos tu comprobante:</div>
+              <div class="f-row f-row3">
+                <label for="z-nombre"><span data-en="Your name">Tu nombre</span><input id="z-nombre" name="nombre" required autocomplete="name"></label>
+                <label for="z-tel"><span data-en="Your WhatsApp">Tu WhatsApp</span><input id="z-tel" name="telefono" type="tel" required autocomplete="tel" inputmode="tel"></label>
+                <button class="btn lav" type="submit" data-en="Send receipt">Enviar comprobante</button>
+              </div>
+            </form>
           </div>
         </details>
       </div>
@@ -858,32 +1321,6 @@ footer a:hover{color:var(--mint)}
   </div>
 </section>
 
-<!-- PREGUNTAS -->
-<section class="faq pad" id="preguntas">
-  <div class="wrap">
-    <div class="center reveal">
-      <span class="kicker">Preguntas frecuentes</span>
-      <h2>Antes de <em>empezar</em></h2>
-    </div>
-    <div class="faq-list">
-      <details><summary>¿Necesito tener un negocio?</summary><p>No. Puede ser un emprendimiento, un libro, un cambio de hábitos o una meta que dejaste pendiente. Lo importante es elegir una prioridad.</p></details>
-      <details><summary>¿Cómo son las sesiones?</summary><p>Son 5 sesiones individuales de 60 minutos, una por semana, solo tú y Mónica, virtuales o en persona. Entre sesiones trabajas con tu workbook y tienes seguimiento.</p></details>
-      <details><summary>¿Y si ya lo he intentado antes y lo dejé?</summary><p>Justamente para eso es IMPULSO. En la semana 2 descubrimos qué rompe tu impulso, y en la semana 5 creas el sistema para sostenerlo sin depender de nadie.</p></details>
-      <details><summary>¿Qué pasa en la conversación gratuita?</summary><p>Son 20 minutos para conocerte, escuchar qué quieres retomar y ver juntas si IMPULSO es el camino. Si no lo es, te oriento hacia lo que más te conviene.</p></details>
-      <details><summary>¿Qué pasa si necesito reprogramar?</summary><p>Avísame con al menos 24 horas. Los cambios con menos tiempo cuentan como sesión usada, salvo emergencias.</p></details>
-      <details><summary>¿Es terapia?</summary><p>No. IMPULSO es mentoría y coaching enfocado en la acción. Si aparece algo que necesita atención terapéutica, te ayudo a encontrar el apoyo adecuado.</p></details>
-    </div>
-  </div>
-</section>
-
-<section class="final">
-  <div class="ph" role="img" aria-label="Mujer sonriendo durante una conversación de acompañamiento"></div>
-  <div class="tx reveal">
-    <h2>¡Tu momento es ahora!</h2>
-    <p>Confía en ti. Avanza con propósito. Mantén el impulso.</p>
-    <div><a class="btn mint pulse" href="#agenda">Agenda tu conversación gratuita <span class="arr">→</span></a></div>
-  </div>
-</section>
 </main>
 
 <footer>
@@ -891,28 +1328,29 @@ footer a:hover{color:var(--mint)}
     <div class="f-grid">
       <div class="f-brand">
         <img src="assets/logo-light.png" alt="Mindful Wellness">
-        <p>Conecta tu corazón con tus pensamientos y tu propósito de vida.</p>
+        <p data-en="Connect your heart with your thoughts and your life’s purpose.">Conecta tu corazón con tus pensamientos y tu propósito de vida.</p>
       </div>
       <div>
-        <h4>Programas</h4>
+        <h4 data-en="Programs">Programas</h4>
         <ul>
           <li><a href="#top">IMPULSO</a></li>
           <li id="evo-footer" hidden><a href="https://www.mindfulbymonica.com/evolucion/">Evolución</a></li>
-          <li><a href="https://www.mindfulbymonica.com/cajita/">Cajita ¿Qué necesitas escuchar hoy?</a></li>
-          <li><a href="https://www.mindfulbymonica.com/">Todos los servicios</a></li>
+          <li><a href="https://www.mindfulbymonica.com/cajita/" data-en="The “¿Qué necesitas escuchar hoy?” card box">Cajita ¿Qué necesitas escuchar hoy?</a></li>
+          <li><a href="https://www.mindfulbymonica.com/" data-en="All services">Todos los servicios</a></li>
         </ul>
       </div>
       <div>
-        <h4>Contacto</h4>
+        <h4 data-en="Contact">Contacto</h4>
         <ul>
-          <li><a id="wa-footer" href="#" target="_blank" rel="noopener">WhatsApp 201-679-9969</a></li>
+          <li><span data-en="Phone:">Teléfono:</span> <a href="tel:+12016799969">(201) 679-9969</a></li>
+          <li><a id="wa-footer" href="#" target="_blank" rel="noopener">WhatsApp (201) 679-9969</a></li>
           <li><a href="mailto:info@mindfulbymonica.com">info@mindfulbymonica.com</a></li>
-          <li>Wallington, New Jersey</li>
+          <li>Wallington · Bergen County, NJ 07057</li>
           <li>Español · English</li>
         </ul>
       </div>
       <div>
-        <h4>Síguenos</h4>
+        <h4 data-en="Follow us">Síguenos</h4>
         <div class="soc">
           <a href="https://www.instagram.com/mindfulwellnessnyc" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38A5.9 5.9 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.9 5.9 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.9 5.9 0 0 0 2.13-1.38 5.9 5.9 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.38-2.13A5.9 5.9 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
           <a href="https://www.facebook.com/mindfulwellnessnyc" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></svg></a>
@@ -924,177 +1362,17 @@ footer a:hover{color:var(--mint)}
     </div>
     <div class="f-bottom">
       <span>© <span id="yr"></span> Mindful Wellness &amp; Coaching LLC · <a href="https://www.mindfulbymonica.com/">mindfulbymonica.com</a></span>
-      <span>IMPULSO es coaching y mentoría; no sustituye atención médica ni psicológica.</span>
+      <span data-en="IMPULSO is coaching and mentoring; it doesn’t replace medical or mental health care.">IMPULSO es coaching y mentoría; no sustituye atención médica ni psicológica.</span>
     </div>
   </div>
 </footer>
 
 <div class="mbar" id="mbar">
-  <div><b>IMPULSO</b><small>Coaching individual · cita gratuita</small></div>
-  <a href="#agenda">Agenda tu cita</a>
+  <div><b>IMPULSO</b><small data-en="1:1 mentoring · 5 weeks">Mentoría individual · 5 semanas</small></div>
+  <a href="#agenda" data-book data-en="Book">Reservar</a>
 </div>
 
 <script src="config.js"></script>
-<script>
-document.body.classList.replace("no-js", "js");
-const C = window.CONFIG || {};
-const $ = s => document.querySelector(s);
-const $$ = s => Array.from(document.querySelectorAll(s));
-const money = n => "$" + Number(n).toLocaleString("en-US");
-const wa = msg => "https://wa.me/" + (C.whatsapp || "12016799969") + "?text=" + encodeURIComponent(msg);
-const log = d => { if (!C.sheetUrl) return; try { navigator.sendBeacon(C.sheetUrl, new Blob([JSON.stringify(Object.assign({ programa: "impulso" }, d))], { type: "text/plain" })); } catch (_) {} };
-const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-// enlaces de WhatsApp, Evolución y año
-const waHola = wa("Hola Mónica 💜 Vi la página de IMPULSO y me gustaría conversar contigo.");
-["#wa-footer", "#wa-soc", "#wa-direct"].forEach(id => { const a = $(id); if (a) a.href = waHola; });
-if (C.mostrarEvolucion) {
-  $("#evolucion-sec").hidden = false; $("#evo-footer").hidden = false;
-  if (C.evolucion) { $("#link-evo").href = C.evolucion; $("#evo-footer a").href = C.evolucion; }
-}
-$("#yr").textContent = new Date().getFullYear();
-
-/* ---------- EL MÉTODO: pestañas + brújula ---------- */
-const angles = [0, 72, 144, 216, 288];
-const steps = $$(".step"), tabs = $$(".tab"), lbls = $$(".compass .lbl");
-let cur = 0;
-function setStep(i, focusTab) {
-  cur = i;
-  $("#needle").style.transform = `rotate(${angles[i]}deg)`;
-  lbls.forEach(l => l.classList.toggle("on", Number(l.dataset.i) === i));
-  tabs.forEach((t, j) => { t.setAttribute("aria-selected", j === i); t.tabIndex = j === i ? 0 : -1; });
-  steps.forEach((s, j) => { s.hidden = j !== i; s.classList.toggle("show", j === i); });
-  $("#now-w").textContent = "Semana " + (i + 1);
-  $("#now-d").textContent = steps[i].querySelector(".dir").textContent;
-  $("#now-q").textContent = steps[i].dataset.q;
-  $("#next-week").textContent = i < 4 ? "Siguiente semana →" : "Volver a la Semana 1 ↺";
-  if (focusTab) tabs[i].focus();
-}
-tabs.forEach((t, i) => {
-  t.addEventListener("click", () => setStep(i));
-  t.addEventListener("keydown", e => {
-    if (e.key === "ArrowRight") { e.preventDefault(); setStep((i + 1) % 5, true); }
-    if (e.key === "ArrowLeft") { e.preventDefault(); setStep((i + 4) % 5, true); }
-  });
-});
-$("#step-nav").hidden = false;
-$("#next-week").addEventListener("click", () => setStep((cur + 1) % 5));
-setStep(0);
-// la ruta de arriba y el ciclo abren la semana elegida
-$$("[data-go]").forEach(a => a.addEventListener("click", () => setStep(Number(a.dataset.go))));
-
-/* ---------- EL CICLO: cada etapa da más información ---------- */
-const etapas = [
-  { t: "Ilusión", f: "Tienes una idea que te enciende: un negocio, un libro, una meta, un cambio. Esa chispa es tu mayor fortaleza, y es justo donde empieza todo.", v: "“¡Esta vez sí lo voy a lograr!”", w: 0, p: "Convertimos esa ilusión en una sola prioridad clara y en tu primer paso concreto, para que la energía no se disperse." },
-  { t: "Acción", f: "Empiezas con fuerza y demuestras que sí puedes. Quieres hacerlo todo, todo a la vez, y por unos días nada te detiene.", v: "“Voy a hacerlo todo de una vez.”", w: 2, p: "Le damos forma a tu proyecto con hábitos pequeños y diarios —la regla de los 20 minutos— que no dependen de la motivación." },
-  { t: "Obstáculo", f: "Llega lo inesperado: falta de tiempo, de dinero, el cansancio o una opinión que te hace dudar. No es una señal para soltar; es parte del camino.", v: "“Quizás esto no es para mí.”", w: 1, p: "Descubres el patrón exacto que rompe tu impulso —qué pasa, qué piensas y qué sientes— y aprendes a reconocerlo a tiempo." },
-  { t: "Pausa", f: "Lo dejas “solo por unos días”… y los días se vuelven semanas. El proyecto sigue en tu corazón, pero sin un lugar en tu agenda.", v: "“Lo retomo cuando tenga más tiempo.”", w: 4, p: "Creas tu plan de 90 días con revisión semanal, para que una pausa sea solo eso: una pausa, y no el final." },
-  { t: "Frustración", f: "Te comparas, te cuestionas y sientes que otras avanzan mientras tú te quedas. Olvidas todo lo que ya has logrado.", v: "“Siempre me pasa lo mismo.”", w: 3, p: "Reunimos la evidencia de lo que ya eres capaz: tus logros, fortalezas y recursos. Y das acciones valientes sin esperar sentirte lista." },
-  { t: "Nuevo intento", f: "Vuelves a empezar con la ilusión intacta… pero desde cero, otra vez, y sola. Esta vez puede ser distinto.", v: "“El lunes empiezo… esta vez sí.”", w: -1, p: "Las 5 semanas completas: esta vez no empiezas de cero. Empiezas con método y con tu coach a tu lado, en sesiones individuales pensadas solo para ti." }
-];
-const wkNames = ["DESCUBRE", "COMPRENDE", "CONSTRUYE", "AVANZA", "SOSTÉN"];
-const nodes = $$("#loop .node"), stage = $("#stage");
-let k = 0, timer = null, userTouched = false;
-function showStage(i) {
-  k = i; const e = etapas[i];
-  nodes.forEach((n, j) => { n.classList.toggle("on", j === i); n.setAttribute("aria-pressed", j === i); });
-  $("#st-n").textContent = `Etapa ${i + 1} de 6`;
-  $("#st-t").textContent = e.t; $("#st-f").textContent = e.f; $("#st-v").textContent = e.v; $("#st-p").textContent = e.p;
-  const go = $("#st-go");
-  if (e.w >= 0) { $("#st-w").textContent = `Semana ${e.w + 1} · ${wkNames[e.w]}`; go.dataset.go = e.w; go.textContent = "Ver esa semana →"; }
-  else { $("#st-w").textContent = "Semanas 1 a 5 · IMPULSO completo"; go.dataset.go = 0; go.textContent = "Ver las 5 semanas →"; }
-  if (!reduce) { stage.classList.remove("swap"); void stage.offsetWidth; stage.classList.add("swap"); }
-}
-nodes.forEach((n, i) => n.addEventListener("click", () => { userTouched = true; clearInterval(timer); timer = null; showStage(i); }));
-
-/* ---------- ¿ES PARA TI? ---------- */
-const checks = $$(".check");
-const verdict = () => {
-  const n = checks.filter(c => c.getAttribute("aria-pressed") === "true").length;
-  const v = $("#verdict");
-  if (n === 0) v.textContent = "Toca las frases con las que te identificas.";
-  else if (n < 3) v.innerHTML = `<b>${n} de 6</b><br>Ya sientes el llamado. IMPULSO te ayuda a dar el siguiente paso.`;
-  else v.innerHTML = `<b>${n} de 6</b><br>IMPULSO fue creado pensando en ti.`;
-  $("#fit-cta").classList.toggle("ready", n > 0);
-};
-checks.forEach(c => c.addEventListener("click", () => { c.setAttribute("aria-pressed", c.getAttribute("aria-pressed") !== "true"); verdict(); }));
-
-/* ---------- formulario de cita → WhatsApp ---------- */
-$("#cita-form").addEventListener("submit", e => {
-  e.preventDefault();
-  const d = Object.fromEntries(new FormData(e.target));
-  const marcadas = checks.filter(c => c.getAttribute("aria-pressed") === "true").map(c => c.textContent.trim());
-  log(Object.assign({ tipo: "cita", etapa: etapas[k].t }, d));
-  const lines = [
-    "Hola Mónica 💜 Quiero agendar mi conversación gratuita de IMPULSO.",
-    `• Nombre: ${d.nombre}`,
-    `• WhatsApp: ${d.telefono}`,
-    `• Prefiero: ${d.modalidad}, en la ${d.horario.toLowerCase()}`.replace("en la fin de semana", "el fin de semana")
-  ];
-  if (d.proyecto && d.proyecto.trim()) lines.push(`• Quiero retomar: ${d.proyecto.trim()}`);
-  if (userTouched) lines.push(`• Hoy me siento en la etapa: ${etapas[k].t}`);
-  if (marcadas.length) lines.push(`• Me identifico con: ${marcadas.join("; ")}`);
-  window.location.href = wa(lines.join("\n"));
-});
-
-/* ---------- inversión y pagos (config.js), solo si la persona la abre ---------- */
-const precio = C.precio, cu = C.cuotas || {};
-let plan = "completo";
-const planTxt = () => plan === "cuotas" ? `en ${cu.numero} cuotas de ${money(cu.monto)}` : `pago completo de ${money(precio)}`;
-if (precio) {
-  $("#pay-on").hidden = false;
-  $$(".js-precio").forEach(e => e.textContent = money(precio));
-  if (C.zelle) { $$(".js-zelle-nombre").forEach(e => e.textContent = C.zelle.nombre); $$(".js-zelle-num").forEach(e => e.textContent = C.zelle.numero); }
-  if (cu.activo) { $("#seg").hidden = false; $("#btn-cuotas").textContent = `${cu.numero} cuotas de ${money(cu.monto)}`; $("#cuotas-line").hidden = false; $("#cuotas-line").textContent = `o ${cu.numero} cuotas de ${money(cu.monto)}`; }
-  const refresh = () => {
-    const link = (C.stripe || {})[plan];
-    $("#btn-tarjeta").href = link || wa(`Hola Mónica 💜 Quiero inscribirme en IMPULSO (${planTxt()}) y pagar con tarjeta.`);
-    $("#tarjeta-note").textContent = link ? "Pago seguro con tarjeta (Stripe)." : "Te escribo por WhatsApp con tu enlace de pago seguro.";
-    $$(".js-monto").forEach(e => e.textContent = plan === "cuotas" ? money(cu.monto) : money(precio));
-  };
-  $$("#seg button").forEach(b => b.addEventListener("click", () => { $$("#seg button").forEach(x => x.classList.toggle("on", x === b)); plan = b.dataset.v; refresh(); }));
-  refresh();
-  $("#pay-on").addEventListener("toggle", e => { if (e.target.open) log({ tipo: "ver_inversion" }); });
-  $("#btn-tarjeta").addEventListener("click", () => log({ tipo: "tarjeta_inicio", plan }));
-  const ZID = "IMP-" + Date.now().toString(36).toUpperCase().slice(-5);
-  $("#z-code").textContent = ZID;
-  $("#z-copy").addEventListener("click", () => {
-    const done = () => $("#z-copy").textContent = "¡Copiado!";
-    try { navigator.clipboard.writeText(ZID).then(done, () => window.getSelection().selectAllChildren($("#z-code"))); } catch (_) { window.getSelection().selectAllChildren($("#z-code")); }
-  });
-  $("#zelle-form").addEventListener("submit", e => {
-    e.preventDefault();
-    const d = Object.fromEntries(new FormData(e.target));
-    log(Object.assign({ tipo: "zelle", plan, codigo: ZID }, d));
-    window.location.href = wa([`Hola Mónica 💜 Acabo de pagar por Zelle mi inscripción en IMPULSO (${planTxt()}). Código ${ZID}.`, `• Nombre: ${d.nombre}`, `• WhatsApp: ${d.telefono}`, "Te adjunto el comprobante 👇"].join("\n"));
-  });
-}
-
-/* ---------- barra de lectura ---------- */
-const rb = $("#readbar");
-const onScroll = () => { const h = document.documentElement; rb.style.width = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight) * 100) + "%"; };
-addEventListener("scroll", onScroll, { passive: true }); onScroll();
-
-if ("IntersectionObserver" in window) {
-  const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); ro.unobserve(e.target); } }), { threshold: .1 });
-  $$(".reveal").forEach(el => ro.observe(el));
-
-  const lo = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle("lit", e.isIntersecting)), { rootMargin: "-30% 0px -30% 0px" });
-  $$(".res li").forEach(li => lo.observe(li));
-
-  // el ciclo gira solo hasta que ella toca una etapa
-  new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting && !timer && !userTouched && !reduce) timer = setInterval(() => showStage((k + 1) % 6), 4200);
-    if (!e.isIntersecting && timer) { clearInterval(timer); timer = null; }
-  }), { threshold: .4 }).observe($("#loop"));
-
-  const bar = $("#mbar"), seen = { hero: true, book: false };
-  const upd = () => bar.classList.toggle("show", !seen.hero && !seen.book);
-  new IntersectionObserver(es => es.forEach(e => { seen.hero = e.isIntersecting; upd(); })).observe($(".hero"));
-  new IntersectionObserver(es => es.forEach(e => { seen.book = e.isIntersecting; upd(); })).observe($("#agenda"));
-} else {
-  $$(".reveal").forEach(el => el.classList.add("in"));
-}
-</script>
+<script src="impulso.js"></script>
 </body>
 </html>
