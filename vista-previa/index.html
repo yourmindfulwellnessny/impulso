@@ -783,6 +783,28 @@ footer a:hover{color:#f6e3f3}
 .book-sec .card .ttl{color:var(--brand);font-size:1.7rem;margin-bottom:6px}
 @media (max-width:640px){.bk-panel{padding:30px 22px}.breaker .btn{width:100%;justify-content:center;text-align:center}}
 
+/* v7 */
+.qb{grid-template-columns:auto 1fr auto}
+.qb-by{padding-left:30px}
+.cy-head{display:grid;grid-template-columns:1fr 1fr;padding:0!important;text-align:left;align-items:stretch}
+.cy-photo{margin:0;min-height:420px;position:relative}
+.cy-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 0%}
+.cy-text{position:relative;overflow:hidden;isolation:isolate;padding:60px max(24px,calc(50vw - 600px)) 56px 56px;display:flex;flex-direction:column;justify-content:center}
+.cy-text .lead{margin:14px 0 0}
+.cy-head .cy-ring{left:auto;right:-200px;top:-180px}
+.cy-head .cy-ring.r2{right:auto;left:-140px;bottom:-260px}
+@media (max-width:900px){
+  .cy-head{grid-template-columns:1fr;text-align:center}
+  .cy-photo{min-height:0;aspect-ratio:3/2}
+  .cy-text{padding:40px 22px 44px}
+  .cy-text .lead{margin:14px auto 0}
+}
+.mosaic{display:grid!important;grid-template-columns:repeat(2,1fr)!important;grid-template-rows:none!important;gap:12px}
+.mosaic figure,.mosaic figure:first-child,.mosaic figure:last-child{grid-column:auto!important;grid-row:auto!important;aspect-ratio:1386/1135!important}
+.mosaic figure figcaption,.mosaic figure:first-child figcaption{font:700 .8rem var(--sans)!important;padding:24px 12px 9px!important}
+@media (max-width:900px){.cy-head .cy-ring{display:none}}
+@media (min-width:900px){.mosaic{grid-template-columns:repeat(4,1fr)!important}}
+
 </style>
 </head>
 <body class="no-js">
@@ -899,11 +921,14 @@ footer a:hover{color:#f6e3f3}
 <section class="cycle pad" id="ciclo">
   <div class="wrap">
     <div class="cy-head reveal">
+      <figure class="cy-photo"><img src="assets/historia/02-comprende-800.webp" alt="La misma mujer, pensativa, mirando un cuenco que está creando." data-en-alt="The same woman, thoughtful, looking at a bowl she’s making." loading="lazy"></figure>
+      <div class="cy-text">
       <svg class="cy-ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="90" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.2" stroke-dasharray="3 6"/><circle cx="100" cy="10" r="5" fill="#fff"/></svg>
       <svg class="cy-ring r2" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="90" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="1" stroke-dasharray="2 8"/><circle cx="190" cy="100" r="4" fill="#fff"/></svg>
       <span class="kicker" data-en="Sound familiar?">¿Te suena familiar?</span>
       <h2 data-en="The cycle that &lt;em&gt;holds you back&lt;/em&gt;">El ciclo que <em>te detiene</em></h2>
       <p class="lead" data-en="You’ve got the idea. You start strong. Then something gets in the way, you hit pause… and frustration has you waiting for “the perfect moment.” Then you start over from zero. &lt;b&gt;Tap each stage and see where you are today.&lt;/b&gt;">Tienes la idea. Empiezas con fuerza. Aparece un obstáculo, haces una pausa… y la frustración te deja esperando “el momento perfecto”. Después vuelves a empezar desde cero. <b>Toca cada etapa y descubre dónde estás hoy.</b></p>
+      </div>
     </div>
     <div class="cy-grid">
       <div class="loop reveal" id="loop" role="group" aria-label="Ciclo / Cycle">
@@ -1088,7 +1113,7 @@ footer a:hover{color:#f6e3f3}
   <div class="wrap qb reveal">
     <span class="qb-mark" aria-hidden="true">“</span>
     <blockquote data-en="We’re not aiming for you to never stop.&lt;br&gt;We’re building &lt;b&gt;the woman who keeps her word to herself&lt;/b&gt; — even when motivation dips.">No buscamos que nunca te detengas.<br>Construimos a <b>la mujer que cumple</b> lo que se promete, incluso cuando la motivación baja.</blockquote>
-    <div class="qb-by"><img src="assets/monica-retrato.jpg" alt="" loading="lazy"><span><b>Mónica Villalba</b><small data-en="Your IMPULSO coach">Tu coach de IMPULSO</small></span></div>
+    <div class="qb-by"><span><b>Mónica Villalba</b><small data-en="Your IMPULSO coach">Tu coach de IMPULSO</small></span></div>
   </div>
 </section>
 
