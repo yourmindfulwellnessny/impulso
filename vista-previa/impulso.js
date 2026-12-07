@@ -41,7 +41,7 @@ if (CAL) {
   $$("[data-book]").forEach(a => { a.href = CAL; a.target = "_blank"; a.rel = "noopener"; a.addEventListener("click", () => log({ tipo: "calendario" })); });
 }
 const waHola = () => wa(L("Hola Mónica 💜 Vi la página de IMPULSO y me gustaría conversar contigo.", "Hi Mónica 💜 I saw the IMPULSO page and I’d love to chat with you."));
-["#wa-footer", "#wa-soc", "#wa-direct"].forEach(id => { const a = $(id); if (!a) return; a.href = waHola(); a.addEventListener("click", () => { a.href = waHola(); }); });
+["#wa-footer", "#wa-soc", "#wa-direct", "#wa-faq", "#wa-card"].forEach(id => { const a = $(id); if (!a) return; a.href = waHola(); a.addEventListener("click", () => { a.href = waHola(); }); });
 if (C.mostrarEvolucion) { $("#evo-footer").hidden = false; if (C.evolucion) $("#evo-footer a").href = C.evolucion; }
 $("#yr").textContent = new Date().getFullYear();
 

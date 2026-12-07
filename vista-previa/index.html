@@ -608,6 +608,112 @@ footer{background:#4f2a4d}
 /* Imagínate: tarjetas más altas para que se vea la cara completa */
 .v-card{min-height:360px}
 
+/* ===== v5: un solo tono lavanda (#8f3f86), bandas homogéneas, página más compacta ===== */
+:root{--brand:#8f3f86;--brand-2:#b256a7;--soft:#f7f0f6;--soft-2:#efe1ed}
+h2{color:var(--brand)}
+h2 em{color:var(--brand-2)}
+.kicker{color:var(--brand-2)}
+.hero h1{color:var(--brand)}
+.hero .sub{color:var(--brand-2)}
+.btn.lav{background:var(--brand);color:#fff;box-shadow:0 14px 28px -14px rgba(143,63,134,.8)}
+.btn.lav:hover{background:#7a3472}
+.btn.light{background:#fff;color:var(--brand)}
+.btn.ghost-d{background:#fff;color:var(--brand);box-shadow:inset 0 0 0 1.5px var(--soft-2)}
+.btn.mint{background:var(--brand);color:#fff;box-shadow:0 14px 28px -14px rgba(143,63,134,.8)}
+.secnav a.on{background:var(--brand);border-color:var(--brand)}
+.lang button[aria-pressed="true"]{background:var(--brand)}
+.tab[aria-selected="true"]{background:var(--brand);border-color:var(--brand)}
+.loop .node.on{background:var(--brand);border-color:var(--brand)}
+.loop .node.bad.on{background:var(--brand-2);border-color:var(--brand-2)}
+.check[aria-pressed="true"] .box{background:var(--brand);border-color:var(--brand)}
+.check[aria-pressed="true"]{border-color:var(--brand);background:var(--soft)}
+.check[aria-pressed="true"] .box svg path{stroke:#fff}
+.res li.lit{border-color:var(--brand-2)}
+.res li.lit .n{background:var(--brand);color:#fff}
+.inc-list li::before{background:var(--brand) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M3 7.5l2.5 2.5 5.5-6' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.step .t.out{background:var(--soft-2)}.step .t.out b{color:var(--brand)}
+.stage .with{background:var(--soft);border-color:var(--soft-2)}.stage .with small{color:var(--brand)}
+.how li i{background:var(--brand)}
+.free{background:var(--soft-2)!important;color:var(--brand)!important}
+.seg2 input:checked+label{background:var(--brand);border-color:var(--brand)}
+.coach blockquote{border-left-color:var(--brand-2)}
+.story{border-left-color:var(--brand-2);background:var(--soft)}
+footer{background:var(--brand)}
+footer h4{color:#f6e3f3}
+footer a:hover{color:#f6e3f3}
+.f-bottom{color:#ecd3e8;border-top-color:rgba(255,255,255,.2)}
+.soc a:hover{background:#fff}.soc a:hover svg{fill:var(--brand)}
+
+/* Ritmo: secciones más compactas */
+.pad{padding-block:64px}
+@media (max-width:640px){.pad{padding-block:48px}}
+.center .lead{margin-top:8px}
+
+/* Bandas homogéneas: mismo ancho, radio y aire */
+.breaker,.reframe,.arrive{border-radius:24px;padding:26px 30px;margin-top:28px}
+.breaker{background:var(--brand)}
+.breaker b{color:#fff}
+.reframe-wrap{padding-block:8px 0;background:var(--paper)}
+.reframe{background:var(--brand)!important;color:#fff;text-align:center;padding:38px 30px!important;margin:0}
+.reframe::after{display:none}
+.reframe blockquote{font-size:clamp(1.4rem,3vw,2.1rem)}
+.reframe blockquote b{background:none!important;color:#fff;border-bottom:1.5px solid rgba(255,255,255,.55)}
+.arrive{background:var(--soft);border:1px solid var(--soft-2);margin-top:0}
+.arrive .kicker{color:var(--brand)}
+.arrive li::before{background:var(--brand-2)}
+@media (max-width:640px){.breaker,.reframe,.arrive{padding:22px 20px}}
+
+/* Dos columnas simétricas */
+@media (min-width:960px){
+  .fit-grid{grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
+  .fit-grid>div:last-child{position:static;background:#fff;border:1px solid var(--soft-2);border-radius:24px;padding:26px;display:flex;flex-direction:column}
+  .fit-grid>div:last-child .verdict{margin-top:auto;padding-top:14px}
+  .cy-grid{grid-template-columns:1fr 1fr;gap:40px}
+  .m-grid{grid-template-columns:1fr 1fr;gap:32px;align-items:stretch}
+  .m-grid .steps{display:flex;flex-direction:column}
+  .m-grid .step{flex:1}
+  .inc-grid{grid-template-columns:1fr 1fr;gap:48px}
+  .coach-grid{grid-template-columns:1fr 1fr;gap:48px}
+  .bk-grid{grid-template-columns:1fr 1fr;gap:32px;align-items:stretch}
+  .how{display:flex;flex-direction:column;gap:12px}
+  .fit-grid>div:last-child .verdict{margin-top:14px;padding-top:0}
+  .fit-grid>div:last-child .story{margin-top:auto}
+}
+.how li{border-radius:18px;padding:18px}
+.how .contact-card{display:block;background:var(--brand)!important;border:0!important;color:#fff}
+.contact-card>b{color:#fff!important;font:700 1.2rem var(--accent);font-style:italic}
+.contact-card ul{list-style:none;display:grid;gap:7px;margin-top:10px}
+.contact-card ul li{display:grid;grid-template-columns:86px 1fr;gap:8px;padding:0;background:none!important;border:0!important;font-size:.92rem}
+.contact-card ul li span{color:#f2dcef!important;font:800 .66rem var(--sans);letter-spacing:.12em;text-transform:uppercase;padding-top:4px}
+.contact-card a,.contact-card ul b{color:#fff!important;font-weight:700;text-decoration:none;font-size:.95rem}
+.fit .story{margin-top:16px}
+
+/* Qué incluye: portada del diario */
+.wb-img{max-width:380px}
+.wb-img img{border-radius:20px}
+.wb-img .stamp b{color:var(--brand)}
+
+/* Preguntas frecuentes: dos columnas, numeradas, con movimiento */
+.faq{background:var(--soft)}
+.faq-grid{display:grid;gap:26px;align-items:start}
+.faq-grid>*{min-width:0}
+.faq-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.faq-list{margin:0;max-width:none;gap:10px}
+.faq details{border:1px solid var(--soft-2);border-radius:18px;padding:0 18px;background:#fff;transition:box-shadow .3s,transform .3s,border-color .3s}
+.faq details:hover{transform:translateY(-2px);box-shadow:0 16px 30px -22px rgba(143,63,134,.6)}
+.faq details[open]{border-color:var(--brand-2);box-shadow:0 18px 34px -24px rgba(143,63,134,.7)}
+.faq summary{gap:14px;justify-content:flex-start}
+.faq summary::after{margin-left:auto;border-color:var(--brand)}
+.fq-n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--soft-2);color:var(--brand);font:800 .8rem var(--sans);transition:all .3s}
+.faq details[open] .fq-n{background:var(--brand);color:#fff}
+.faq details p{padding-left:48px;animation:rise .35s both}
+@media (min-width:960px){.faq-grid{grid-template-columns:.8fr 1.2fr;gap:48px}.faq-intro{position:sticky;top:calc(var(--nav) + 30px)}}
+
+/* Imagínate más compacto */
+.v-card{min-height:320px}
+@media (min-width:960px){.vision .res{grid-template-columns:repeat(3,1fr)}}
+.mosaic figure{aspect-ratio:4/3}
+
 </style>
 </head>
 <body class="no-js">
@@ -628,7 +734,7 @@ footer{background:#4f2a4d}
     </ul>
     <div class="right">
       <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
-      <a class="btn mint sm" href="#agenda" data-book><span data-en="Book">Reservar</span></a>
+      <a class="btn lav sm" href="#agenda" data-book><span data-en="Book">Reservar</span></a>
       <a class="brand" href="https://www.mindfulbymonica.com/" aria-label="Mindful Wellness"><img src="assets/logo-color.png" alt="Mindful Wellness" width="106" height="44"></a>
     </div>
   </div>
@@ -702,7 +808,6 @@ footer{background:#4f2a4d}
 <li><b data-en="Confidence">Confianza</b><span data-en="You collect proof of everything you can already do.">Reúnes evidencia de todo lo que ya eres capaz de hacer.</span></li>
 <li><b data-en="Starting over (again)">Volver a empezar</b><span data-en="This time you build on what you have, not from zero.">Esta vez construyes sobre lo que ya tienes, no desde cero.</span></li>
       </ul>
-      <p class="story" data-en="The photos follow a woman turning her love of pottery into a project of her own. Your goal might look different — a business idea, a personal goal or any change that matters to you. The path is the same.">En las imágenes acompañamos a una mujer que convierte su gusto por la cerámica en un proyecto propio. Tu meta puede ser otra: un emprendimiento, una meta personal o cualquier cambio importante para ti. El camino es el mismo.</p>
     </div>
     <div>
       <div class="reveal"><span class="kicker" data-en="Check what feels true today">Marca lo que sientes hoy</span></div>
@@ -716,6 +821,7 @@ footer{background:#4f2a4d}
       </div>
       <p class="verdict" id="verdict" aria-live="polite"></p>
       <a class="btn lav after" id="fit-cta" href="#agenda" data-book><span data-en="Yes, I want this">Sí, quiero mi mentoría</span> <span class="arr">→</span></a>
+      <p class="story" data-en="The photos follow a woman turning her love of pottery into a project of her own. Your goal might look different — a business idea, a personal goal or any change that matters to you. The path is the same.">En las imágenes acompañamos a una mujer que convierte su gusto por la cerámica en un proyecto propio. Tu meta puede ser otra: un emprendimiento, una meta personal o cualquier cambio importante para ti. El camino es el mismo.</p>
     </div>
   </div>
 </section>
@@ -753,7 +859,7 @@ footer{background:#4f2a4d}
     </div>
     <div class="breaker reveal">
       <p data-en="You’re not short on talent or drive. &lt;b&gt;What’s missing is a system that holds you up when motivation dips.&lt;/b&gt; That’s IMPULSO.">No te falta talento ni ganas. <b>Te falta un sistema que te sostenga cuando la motivación baja.</b> Eso es IMPULSO.</p>
-      <a class="btn mint" href="#agenda" data-book><span data-en="I want my free call">Quiero mi conversación gratuita</span> <span class="arr">→</span></a>
+      <a class="btn light" href="#agenda" data-book><span data-en="I want my free call">Quiero mi conversación gratuita</span> <span class="arr">→</span></a>
     </div>
   </div>
 </section>
@@ -827,7 +933,7 @@ footer{background:#4f2a4d}
         </article>
         <div class="step-nav" id="step-nav" hidden>
           <button type="button" class="btn ghost-d sm" id="next-week" data-en="Next week →">Siguiente semana →</button>
-          <a class="btn mint sm" href="#agenda" data-book data-en="I want these 5 weeks">Quiero vivir estas 5 semanas</a>
+          <a class="btn lav sm" href="#agenda" data-book data-en="I want these 5 weeks">Quiero vivir estas 5 semanas</a>
         </div>
       </div>
     </div>
@@ -878,7 +984,7 @@ footer{background:#4f2a4d}
 <li><span class="n">5</span><div><b data-en="Real progress on your project">Un proyecto con avances concretos</b><span data-en="Results you can see and share.">Resultados que puedes ver y compartir.</span></div></li>
 <li><span class="n">6</span><div><b data-en="Tools to keep going on your own">Herramientas para seguir sola</b><span data-en="You keep the momentum without depending on anyone.">Mantienes el impulso sin depender de nadie.</span></div></li>
     </ul>
-    <div class="center" style="margin-top:26px"><a class="btn mint pulse" id="cta-cierre" href="#agenda" data-book><span data-en="Book your mentoring">Reserva tu mentoría</span> <span class="arr">→</span></a></div>
+    <div class="center" style="margin-top:26px"><a class="btn lav" id="cta-cierre" href="#agenda" data-book><span data-en="Book your mentoring">Reserva tu mentoría</span> <span class="arr">→</span></a></div>
   </div>
 </section>
 
@@ -886,7 +992,7 @@ footer{background:#4f2a4d}
 <section class="incl pad" id="incluye" style="background:var(--paper)">
   <div class="wrap inc-grid">
     <figure class="wb-img reveal">
-      <img src="assets/agenda-interior.webp" alt="Página interior de la agenda Mujeres con Propósito: tarea del día y reflexión." data-en-alt="Inside page of the Women with Purpose planner: today’s task and reflection." width="900" height="1124" loading="lazy">
+      <img src="assets/diario-crecimiento.webp" alt="Mi Diario de Crecimiento: un espacio para escucharme, comprenderme y avanzar con intención." data-en-alt="My Growth Journal: a space to listen to myself, understand myself and move forward with intention." width="900" height="1125" loading="lazy">
       <figcaption class="stamp" data-en="&lt;b&gt;Your workbook&lt;/b&gt;A new page every week"><b>Tu workbook</b>Una página nueva cada semana</figcaption>
     </figure>
         <div>
@@ -907,11 +1013,11 @@ footer{background:#4f2a4d}
 </section>
 
 <!-- FRASE -->
-<section class="reframe">
-  <div class="wrap reveal">
+<section class="reframe-wrap">
+  <div class="wrap"><div class="reframe reveal">
     <blockquote data-en="We’re not aiming for you to never stop.&lt;br&gt;We’re building &lt;b&gt;the woman who keeps her word to herself&lt;/b&gt; — even when motivation dips.">No buscamos que nunca te detengas.<br>Construimos a <b>la mujer que cumple</b> lo que se promete, incluso cuando la motivación baja.</blockquote>
     <p class="by">Mónica Villalba</p>
-  </div>
+  </div></div>
 </section>
 
 <!-- 7. TU COACH -->
@@ -937,10 +1043,10 @@ footer{background:#4f2a4d}
         <p data-en="IMPULSO is a one-on-one process: your sessions are just for you, at your pace and fully confidential. Behind it is Mónica’s experience supporting women through workshops, gatherings and communities like Mujeres con Propósito.">IMPULSO es un proceso individual: tus sesiones son solo tuyas, a tu ritmo y con total confidencialidad. Detrás está la experiencia de Mónica acompañando a mujeres en talleres, encuentros y comunidades como Mujeres con Propósito.</p>
       </div>
       <div class="mosaic">
-        <figure><img src="assets/mujeres-blanco.jpg" style="object-position:center 18%" alt="Comunidad Mujeres con Propósito" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" loading="lazy"><figcaption>Mujeres con Propósito</figcaption></figure>
-        <figure><img src="assets/jardin-encuentro.jpg" alt="Mónica guiando un encuentro de mujeres en El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" loading="lazy"><figcaption data-en="Gatherings at El Jardín">Encuentros en El Jardín</figcaption></figure>
-        <figure><img src="assets/taller.jpg" alt="Mónica dando un taller" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" loading="lazy"><figcaption data-en="Workshops &amp; trainings">Talleres y capacitaciones</figcaption></figure>
-        <figure><img src="assets/logros.jpg" alt="Mónica celebrando logros con su equipo" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" loading="lazy" style="object-position:center 30%"><figcaption data-en="Celebrating wins">Celebrando logros</figcaption></figure>
+        <figure><img src="assets/mujeres-blanco.jpg" style="object-position:center 18%" alt="Comunidad Mujeres con Propósito" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" data-en-alt="The Mujeres con Propósito community" loading="lazy"><figcaption>Mujeres con Propósito</figcaption></figure>
+        <figure><img src="assets/jardin-noche.jpg" style="object-position:center 50%" alt="Mujeres sonrientes con flores en El Jardín, de noche, bajo luces" data-en-alt="Smiling women holding flowers at El Jardín at night, under string lights" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" data-en-alt="Mónica leading a women’s gathering at El Jardín" loading="lazy"><figcaption data-en="Gatherings at El Jardín">Encuentros en El Jardín</figcaption></figure>
+        <figure><img src="assets/taller.jpg" alt="Mónica dando un taller" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" data-en-alt="Mónica leading a workshop" loading="lazy"><figcaption data-en="Workshops &amp; trainings">Talleres y capacitaciones</figcaption></figure>
+        <figure><img src="assets/logros.jpg" alt="Mónica celebrando logros con su equipo" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" data-en-alt="Mónica celebrating wins with her team" loading="lazy" style="object-position:center 30%"><figcaption data-en="Celebrating wins">Celebrando logros</figcaption></figure>
       </div>
     </div>
   </div>
@@ -959,6 +1065,15 @@ footer{background:#4f2a4d}
         <li><i>1</i><b data-en="Pick a time">Elige tu horario</b><span data-en="Book straight into Mónica’s calendar, or message us on WhatsApp.">Reserva directo en el calendario de Mónica o escríbenos por WhatsApp.</span></li>
         <li><i>2</i><b data-en="We chat for 20 minutes">Conversamos 20 minutos</b><span data-en="Online or in person in Wallington, NJ. We talk about you and what you want to make happen.">Virtual o en persona en Wallington, NJ. Hablamos de ti y de lo que quieres lograr.</span></li>
         <li><i>3</i><b data-en="You start Week 1">Empiezas tu Semana 1</b><span data-en="If it’s a fit, we save your spot and you get your IMPULSO workbook.">Si es para ti, reservamos tu lugar y recibes tu workbook IMPULSO.</span></li>
+        <li class="contact-card">
+          <b data-en="Rather talk to someone directly?">¿Prefieres hablar directamente?</b>
+          <ul>
+            <li><span data-en="Phone">Teléfono</span><a href="tel:+12016799969">(201) 679-9969</a></li>
+            <li><span>WhatsApp</span><a id="wa-card" href="#" target="_blank" rel="noopener">(201) 679-9969</a></li>
+            <li><span data-en="Email">Correo</span><a href="mailto:info@mindfulbymonica.com">info@mindfulbymonica.com</a></li>
+            <li><span data-en="Where">Dónde</span><b data-en="Wallington · Bergen County, NJ 07057 · and online">Wallington · Bergen County, NJ 07057 · y virtual</b></li>
+          </ul>
+        </li>
       </ol>
 
       <div class="card reveal d1">
@@ -985,7 +1100,7 @@ footer{background:#4f2a4d}
             <input type="radio" name="horario" id="h3" value="Noche"><label for="h3" data-en="Evening">Noche</label>
             <input type="radio" name="horario" id="h4" value="Fin de semana"><label for="h4" data-en="Weekend">Fin de semana</label>
           </div>
-          <button class="btn mint full" type="submit" style="margin-top:6px"><span data-en="Send on WhatsApp">Enviar por WhatsApp</span> <span class="arr">→</span></button>
+          <button class="btn lav full" type="submit" style="margin-top:6px"><span data-en="Send on WhatsApp">Enviar por WhatsApp</span> <span class="arr">→</span></button>
         </form>
         <p class="small" data-en="WhatsApp opens with your info ready to send.">Se abre WhatsApp con tus datos listos para enviar.</p>
         <div class="alt-links"><a id="wa-direct" href="#" target="_blank" rel="noopener" data-en="I’d rather just text">Prefiero escribir directo</a><a href="mailto:info@mindfulbymonica.com?subject=IMPULSO">info@mindfulbymonica.com</a></div>
@@ -1022,19 +1137,24 @@ footer{background:#4f2a4d}
 
 <!-- PREGUNTAS -->
 <section class="faq pad" id="preguntas">
-  <div class="wrap">
-    <div class="center reveal">
+  <div class="wrap faq-grid">
+    <div class="faq-intro reveal">
       <span class="kicker" data-en="FAQ">Preguntas frecuentes</span>
       <h2 data-en="Before you &lt;em&gt;start&lt;/em&gt;">Antes de <em>empezar</em></h2>
+      <p class="lead" data-en="What people ask most before starting IMPULSO. Got another question? Message us — we’re happy to help.">Lo que más nos preguntan antes de comenzar IMPULSO. ¿Tienes otra pregunta? Escríbenos y te respondemos con gusto.</p>
+      <div class="faq-cta">
+        <a class="btn lav" href="#agenda" data-book><span data-en="Book your mentoring">Reserva tu mentoría</span> <span class="arr">→</span></a>
+        <a class="btn ghost-d" id="wa-faq" href="#" target="_blank" rel="noopener"><span data-en="Message us on WhatsApp">Escríbenos por WhatsApp</span></a>
+      </div>
     </div>
     <div class="faq-list">
-<details><summary data-en="Do I need to have a business?">¿Necesito tener un negocio?</summary><p data-en="Not at all. It can be a business, a book, a habit change or a goal you put on hold. What matters is picking one priority.">No. Puede ser un emprendimiento, un libro, un cambio de hábitos o una meta que dejaste pendiente. Lo importante es elegir una prioridad.</p></details>
-<details><summary data-en="What are the sessions like?">¿Cómo son las sesiones?</summary><p data-en="Five one-on-one sessions, 60 minutes each, once a week — just you and Mónica, online or in person. In between, you work in your workbook and get follow-up support.">Son 5 sesiones individuales de 60 minutos, una por semana, solo tú y Mónica, virtuales o en persona. Entre sesiones trabajas con tu workbook y tienes seguimiento.</p></details>
-<details><summary data-en="Is it in Spanish or English?">¿Es en español o en inglés?</summary><p data-en="Both. Sessions can be in Spanish or English — whatever feels most comfortable for you.">En los dos. Las sesiones pueden ser en español o en inglés, como te sientas más cómoda.</p></details>
-<details><summary data-en="What if I’ve tried before and gave up?">¿Y si ya lo he intentado antes y lo dejé?</summary><p data-en="That’s exactly what IMPULSO is for. In week 2 we figure out what breaks your momentum, and in week 5 you build a system to keep it going on your own.">Justamente para eso es IMPULSO. En la semana 2 descubrimos qué rompe tu impulso, y en la semana 5 creas el sistema para sostenerlo sin depender de nadie.</p></details>
-<details><summary data-en="What happens on the free call?">¿Qué pasa en la conversación gratuita?</summary><p data-en="It’s 20 minutes to get to know you, hear what you want to work on and see together if IMPULSO is the right fit. If it isn’t, I’ll point you toward what fits you best.">Son 20 minutos para conocerte, escuchar qué quieres retomar y ver juntas si IMPULSO es el camino. Si no lo es, te oriento hacia lo que más te conviene.</p></details>
-<details><summary data-en="What if I need to reschedule?">¿Qué pasa si necesito reprogramar?</summary><p data-en="Just give me at least 24 hours’ notice. Changes with less notice count as a used session, except for emergencies.">Avísame con al menos 24 horas. Los cambios con menos tiempo cuentan como sesión usada, salvo emergencias.</p></details>
-<details><summary data-en="Is this therapy?">¿Es terapia?</summary><p data-en="No. IMPULSO is action-focused mentoring and coaching. If something comes up that needs therapeutic care, I’ll help you find the right support.">No. IMPULSO es mentoría y coaching enfocado en la acción. Si aparece algo que necesita atención terapéutica, te ayudo a encontrar el apoyo adecuado.</p></details>
+<details open><summary><span class="fq-n">01</span><span data-en="Do I need to have a business?">¿Necesito tener un negocio?</span></summary><p data-en="Not at all. It can be a business, a book, a habit change or a goal you put on hold. What matters is picking one priority.">No. Puede ser un emprendimiento, un libro, un cambio de hábitos o una meta que dejaste pendiente. Lo importante es elegir una prioridad.</p></details>
+<details><summary><span class="fq-n">02</span><span data-en="What are the sessions like?">¿Cómo son las sesiones?</span></summary><p data-en="Five one-on-one sessions, 60 minutes each, once a week — just you and Mónica, online or in person. In between, you work in your workbook and get follow-up support.">Son 5 sesiones individuales de 60 minutos, una por semana, solo tú y Mónica, virtuales o en persona. Entre sesiones trabajas con tu workbook y tienes seguimiento.</p></details>
+<details><summary><span class="fq-n">03</span><span data-en="Is it in Spanish or English?">¿Es en español o en inglés?</span></summary><p data-en="Both. Sessions can be in Spanish or English — whatever feels most comfortable for you.">En los dos. Las sesiones pueden ser en español o en inglés, como te sientas más cómoda.</p></details>
+<details><summary><span class="fq-n">04</span><span data-en="What if I’ve tried before and gave up?">¿Y si ya lo he intentado antes y lo dejé?</span></summary><p data-en="That’s exactly what IMPULSO is for. In week 2 we figure out what breaks your momentum, and in week 5 you build a system to keep it going on your own.">Justamente para eso es IMPULSO. En la semana 2 descubrimos qué rompe tu impulso, y en la semana 5 creas el sistema para sostenerlo sin depender de nadie.</p></details>
+<details><summary><span class="fq-n">05</span><span data-en="What happens on the free call?">¿Qué pasa en la conversación gratuita?</span></summary><p data-en="It’s 20 minutes to get to know you, hear what you want to work on and see together if IMPULSO is the right fit. If it isn’t, I’ll point you toward what fits you best.">Son 20 minutos para conocerte, escuchar qué quieres retomar y ver juntas si IMPULSO es el camino. Si no lo es, te oriento hacia lo que más te conviene.</p></details>
+<details><summary><span class="fq-n">06</span><span data-en="What if I need to reschedule?">¿Qué pasa si necesito reprogramar?</span></summary><p data-en="Just give me at least 24 hours’ notice. Changes with less notice count as a used session, except for emergencies.">Avísame con al menos 24 horas. Los cambios con menos tiempo cuentan como sesión usada, salvo emergencias.</p></details>
+<details><summary><span class="fq-n">07</span><span data-en="Is this therapy?">¿Es terapia?</span></summary><p data-en="No. IMPULSO is action-focused mentoring and coaching. If something comes up that needs therapeutic care, I’ll help you find the right support.">No. IMPULSO es mentoría y coaching enfocado en la acción. Si aparece algo que necesita atención terapéutica, te ayudo a encontrar el apoyo adecuado.</p></details>
     </div>
   </div>
 </section>
